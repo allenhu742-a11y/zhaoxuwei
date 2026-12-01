@@ -11,8 +11,8 @@
     "https://www.apple.com/it/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/it/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true",
-    "https://www.apple.com/shop/shld/work/v3/q?jr=30"
+    "https://www.apple.com/shop/shld/work/v3/q?jr=30",
+    "https://www.apple.com/it/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-duo",
@@ -26,16 +26,17 @@
    "price_texts": [
     "€ 69,00",
     "€ 149,00",
+    "€ 269,00",
+    "€ 75,00",
     "€ 49,95",
     "€ 49,95",
     "€ 89,00",
-    "€ 45,00",
     "€ 29,00",
     "€ 59,00",
-    "€ 349,95"
+    "€ 45,00"
    ],
    "items_by_source": {},
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 240 Nota ◊ acquistando un prodotto idoneo. Scegli il pagamento rateale a tasso zero per acquistare il tuo nuovo iPhone con le opzioni di finanziamento flessibile. Nota ① E se fai la permuta, le rate saranno più basse. Nota ② Scopri di più sulle rate mensili Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 240 Nota ◊ acquistando un prodotto idoneo. Precedente Avanti Scegli il tuo iPhone Parla con il team di Specialist (Si apre in una nuova finestra) Trova un Apple Store (si apre una nuova finestra) Tutti i modelli Offerta limitata Accessori per iPhone Modi per risparmiare Solo da Apple Setup e supporto Il mondo iPhone Store speciali Tutti i modelli. Trova il tuo. NOVITÀ iPhone Duo - NOVITÀ Dai un’occhiata da vicino - iPhone Duo Da € 2.369,00o€ 98,71 al mese per 24 mesi, TAN fisso 0% Nota ① Acquista - iPhone Duo NOVITÀ iPhone 18 Pro e iPhone 18 Pro Max - NOVITÀ Dai un’occhiata da vicino - iPhone 18 Pro e iPhone 18 Pro Max Da € 1.489,00o€ 62,04 al mese per 24 mesi, TAN fisso 0% Nota ① Acquista - iPhone 18 Pro e iPhone 18 Pro Max iPhone Air Dai un’occhiata da vicino - iPhone Air Da € 1.339,00o€ 55,79 al mese per 24 mesi, TAN fisso 0% Nota ① Acquista - iPhone Air iPhone 17 Dai un’occhiata da vicino - iPhone 17 Da € 1.129,00o€ 47,04 al mese per 24 mesi, TAN fisso 0% Nota ① Acquista - iPhone 17 iPhone 17e D",
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Scegli il pagamento rateale a tasso zero per acquistare il tuo nuovo iPhone con le opzioni di finanziamento flessibile. Nota ② E se fai la permuta, le rate saranno più basse. Nota ◊ Per ogni acquisto da Apple pagato con Apple Pay, facciamo una donazione al Global Fund per la lotta contro l’AIDS. Fino al 4 dicembre. Nota ① Scegli il pagamento rateale a tasso zero per acquistare il tuo nuovo iPhone con le opzioni di finanziamento flessibile. Nota ② E se fai la permuta, le rate saranno più basse. Nota ◊ Precedente Avanti Scegli il tuo iPhone Parla con il team di Specialist (Si apre in una nuova finestra) Trova un Apple Store (si apre una nuova finestra) Tutti i modelli Accessori per iPhone Modi per risparmiare Solo da Apple Setup e supporto Il mondo iPhone Store speciali Tutti i modelli. Trova il tuo. NOVITÀ iPhone Duo - NOVITÀ Dai un’occhiata da vicino - iPhone Duo Da € 2.369,00o€ 98,71 al mese per 24 mesi, TAN fisso 0% Nota ② Acquista - iPhone Duo NOVITÀ iPhone 18 Pro e iPhone 18 Pro Max - NOVITÀ Dai un’occhiata da vicino - iPhone 18 Pro e iPhone 18 Pro Max Da € 1.489,00o€ 62,04 al mese per 24 mesi, TAN fisso 0% Nota ② Acquista - iPhone 18 Pro e iPhone 18 Pro Max iPhone Air Dai un’occhiata da vicino - iPhone Air Da € 1.339,00o€ 55,79 al mese per 24 mesi, TAN fisso 0% Nota ② Acquista - iPhone Air iPhone 17 Dai un’occhiata da vicino - iPhone 17 Da € 1.129,00o€ 47,04 al mese pe",
    "json_samples": [
     {
      "url": "https://www.apple.com/it/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
@@ -43,15 +44,15 @@
     },
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"ffaa0da1\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"54091900\", \"text\": \"Black Friday all’Apple Store\", \"url\": \"/it/shop/goto/gifts/black_friday_event\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple store black friday event\"}], \"ariaLabel\": \"\"}, {\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text"
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"88282aa5\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text\": \"Acquista i tuoi regali\", \"url\": \"/it/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"32ea423e\", \"text\": \"Mac\", \"url\": \"/it/shop/goto/buy_mac\", \"an"
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"_4PyPqABT8Ck6k_5LPN_fg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Black Friday all’Apple Store\", \"url\": \"https://www.apple.com/it/shop/goto/gifts/black_friday_event\"}, {\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"WMpNRgxcRFuHUXZJA1hWhQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
-     "url": "https://www.apple.com/it/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"representativeExample\": \"\\n\\n<div class=\\\"as-l-container as-dynamicrep-illustrative-container\\\">\\n    \\n    <div class=\\\"as-dynamicrep-section-header typography-body\\\">Un finanziamento è un impegno che occorre onorare. Verifica la&nbsp;tua&nbsp;capacità di rimborsare il prestito prima di sottoscrivere un&nbsp;finanziamento.</div>\\n    <div class=\\\"as-dynamicrep-section-subheader typography-body-reduced-tight\\\">Messaggio pubblicitario a fini promozionali dedicato ai titolari di Smart Line.\\n<br /><br />\\nSmart Line è una linea di credito privativa a tempo indeterminato di Findomestic per pagare a rate i tuoi acquisti da Apple. Il&nbsp;prodotto Smart&nbsp;Line è&nbsp;riservato ai&nbsp;clienti maggiorenni che non&nbsp;hanno superato i&nbsp;74&nbsp;anni di&nbsp;età.\\n<br /><br />\\nCon Smart Line è possibile disporre di un limite autorizzato fino a € 5.000; l’importo disponibile diminuisce a ogni utilizzo e si ricostituisce con i rimborsi mensili. Per ogni acquisto è possibile scegliere il piano di rimborso disponibile in base alle condizioni promozionali in vigore, con un costo inferiore rispetto alle condizioni economiche massime applicabili alla Linea di credito, <strong>pari a TAN fisso 14,88% e TAEG 15,93%</strong>. Per tutte le condizioni economiche e contrattuali, consulta le Informazioni Europee di Base sul Credito ai Consumatori (IEBCC) disponibili durante la procedura di sottoscrizione online. Salvo approvazione da parte di Findomestic Banca, per la quale Apple opera in qualità di intermediario di credito non esclusivo.</div>\\n\\n        \\n        <h2 id=\\\"dynamicrep-illustrative-header\\\" class=\\\"as-dynamicrep-illustrative-header typography-body\\\">Esempio rappresentativo di acquisto con&nbsp;Findomestic</h2>\\n        <div class=\\\"as-dynamicrep-illustrative-subheader typography-body-reduced-tight\\\"><b>Offerte attuali per i tuoi acquisti con Smart Line, più convenienti rispetto alle condizioni massime applicabili (TAN fisso 14,88%, TAEG 15,93%)</b></div>\\n        \\n        \\n\\n        \\n            <as-accordion compact=\\\"true\\\">\\n                <div data-slot=\\\"accordion-item\\\" open=\\\"true\\\" titleWrapperTag=\\\"h3\\\">\\n                    <h3 data-slot=\\\"title\\\">36 mesi al costo totale promozionale del&nbsp;11,57% a partire dal giorno <span class=\\\"nowrap\\\">2026-10-01</span> fino al giorno <span class=\\\"nowrap\\\">2027-01-12</span></h3>\\n                    <div data-slot=\\\"content\\\">\\n                      "
+     "url": "https://www.apple.com/shop/shld/work/v3/q?jr=30",
+     "body": "{\"timeout\": 3000, \"X\": \"b9f3c4b50964847d26826b3049bf206a5b4f123ad15298456fa41f79e8edbd90\", \"challenge_version\": 3, \"signature\": \"f0f4a08258cbedbce1380e9caecf1555f52de8f4d0797a866659d94274111322\", \"t\": 1796094537.298, \"salt\": \"91ac895ecac22f06c25f35771a62f28ba458893c09e603389181f5a0b2336d927ac8ce1a04002c10364a25429939437a\", \"challenge\": \"a90f87394b1a67834bf3521f47e5f307361c3718be862e31b7d9c75abeb7c36d1ca0a1bcb210c892858078348a991b1e\", \"algorithm\": \"SHA-384\"}"
     }
    ]
   },
@@ -75,25 +76,25 @@
    "price_texts": [
     "€ 149,00",
     "€ 349,00",
-    "€ 329,00",
-    "€ 149,00",
     "€ 59,95",
-    "€ 349,00",
     "€ 79,95",
+    "€ 269,00",
+    "€ 149,00",
     "€ 399,00",
-    "€ 54,95",
-    "€ 89,00"
+    "€ 89,00",
+    "€ 349,95",
+    "€ 299,00"
    ],
    "items_by_source": {},
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 240 Nota ① acquistando un prodotto idoneo. Acquista iPad con il finanziamento flessibile a partire da € 16,66 al mese per 36 mesi con TAN fisso 10,98%. Nota ② E se fai la permuta, le rate saranno più basse. Nota ◊ Scopri di più sulle rate mensili Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 240 Nota ① acquistando un prodotto idoneo. Precedente Avanti Scegli il tuo iPad Parla con il team di Specialist (Si apre in una nuova finestra) Trova un Apple Store (si apre una nuova finestra) Tutti i modelli Offerta limitata Accessori per iPad Modi per risparmiare Solo da Apple Setup e supporto Il mondo iPad Sconti e Promozioni Tutti i modelli. Trova il tuo. iPad Pro Dai un’occhiata da vicino - iPad Pro Da € 1.319,00o€ 43,18 al mese per 36 mesi, TAN fisso 10,99% Nota ② Acquista - iPad Pro iPad Air Dai un’occhiata da vicino - iPad Air Da € 829,00o€ 27,14 al mese per 36 mesi, TAN fisso 10,99% Nota ② Acquista - iPad Air iPad Dai un’occhiata da vicino - iPad Da € 509,00o€ 16,66 al mese per 36 mesi, TAN fisso 10,98% Nota ② Acquista - iPad NOVITÀ iPad mini - NOVITÀ Dai un’occhiata da vicino - iPad mini Da € 759,00o€ 24,85 al mese per 36 mesi, TAN fisso 11% Nota ② Acquista - iPad mini CONFRONTA TUTTI I MODELLI Qual è l’iPad giusto per te? - (Si apre in una nuova finestra) Scopri tutti gli accessori per iPa",
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Acquista iPad con il finanziamento flessibile a partire da € 16,66 al mese per 36 mesi con TAN fisso 10,98%. Nota ② E se fai la permuta, le rate saranno più basse. Nota ◊ Per ogni acquisto da Apple pagato con Apple Pay, facciamo una donazione al Global Fund per la lotta contro l’AIDS. Fino al 4 dicembre. Nota ① Acquista iPad con il finanziamento flessibile a partire da € 16,66 al mese per 36 mesi con TAN fisso 10,98%. Nota ② E se fai la permuta, le rate saranno più basse. Nota ◊ Precedente Avanti Scegli il tuo iPad Parla con il team di Specialist (Si apre in una nuova finestra) Trova un Apple Store (si apre una nuova finestra) Tutti i modelli Accessori per iPad Modi per risparmiare Solo da Apple Setup e supporto Il mondo iPad Sconti e Promozioni Tutti i modelli. Trova il tuo. iPad Pro Dai un’occhiata da vicino - iPad Pro Da € 1.319,00o€ 43,18 al mese per 36 mesi, TAN fisso 10,99% Nota ② Acquista - iPad Pro iPad Air Dai un’occhiata da vicino - iPad Air Da € 829,00o€ 27,14 al mese per 36 mesi, TAN fisso 10,99% Nota ② Acquista - iPad Air iPad Dai un’occhiata da vicino - iPad Da € 509,00o€ 16,66 al mese per 36 mesi, TAN fisso 10,98% Nota ② Acquista - iPad NOVITÀ iPad mini - NOVITÀ Dai un’occhiata da vicino - iPad mini Da € 759,00o€ 24,85 al mese per 36 mesi, TAN fisso 11% Nota ② Acquista - iPad mini CONFRONTA TUTTI I MODELLI Qual è l’iPad giusto per te? - (Si apre in",
    "json_samples": [
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"ffaa0da1\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"54091900\", \"text\": \"Black Friday all’Apple Store\", \"url\": \"/it/shop/goto/gifts/black_friday_event\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple store black friday event\"}], \"ariaLabel\": \"\"}, {\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text"
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"88282aa5\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text\": \"Acquista i tuoi regali\", \"url\": \"/it/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"32ea423e\", \"text\": \"Mac\", \"url\": \"/it/shop/goto/buy_mac\", \"an"
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"_4PyPqABT8Ck6k_5LPN_fg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Black Friday all’Apple Store\", \"url\": \"https://www.apple.com/it/shop/goto/gifts/black_friday_event\"}, {\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"WMpNRgxcRFuHUXZJA1hWhQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/it/shop/api/digital-mat?path=library/step0_ipad/digitalmat&fae=true",
@@ -114,8 +115,7 @@
    "links": [
     "https://www.apple.com/it/shop/buy-watch/apple-watch",
     "https://www.apple.com/it/shop/buy-watch/apple-watch-se",
-    "https://www.apple.com/it/shop/buy-watch/apple-watch-hermes",
-    "https://www.apple.com/it/shop/buy-watch/apple-watch-ultra"
+    "https://www.apple.com/it/shop/buy-watch/apple-watch-hermes"
    ],
    "tiles": [],
    "price_texts": [
@@ -131,15 +131,15 @@
     "€ 549,00"
    ],
    "items_by_source": {},
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 240 Nota ◊ acquistando un prodotto idoneo. Acquista Apple Watch con il finanziamento flessibile a partire da € 9,13 al mese per 36 mesi con TAN fisso 10,96%. Nota ① E se fai la permuta, le rate saranno più basse. Nota ② Scopri di più sulle rate mensili Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 240 Nota ◊ acquistando un prodotto idoneo. Precedente Avanti Scegli il tuo Apple Watch Parla con il team di Specialist (Si apre in una nuova finestra) Trova un Apple Store (si apre una nuova finestra) Tutti i modelli Offerta limitata Accessori per Apple Watch Modi per risparmiare Solo da Apple Accessori per la ricarica di Apple Watch Il mondo Apple Watch Setup e supporto Precedente - local navigation link Tutti i modelli. Trova il tuo. NOVITÀ Apple Watch Series 12 - NOVITÀ Dai un’occhiata da vicino - Apple Watch Series 12 + Da € 459,00 o € 15,03 al mese per 36 mesi, TAN fisso 11,01% Nota ① Acquista - Apple Watch Series 12 NOVITÀ Apple Watch Ultra 4 - NOVITÀ Dai un’occhiata da vicino - Apple Watch Ultra 4 Da € 909,00 o € 29,76 al mese per 36 mesi, TAN fisso 11% Nota ① Acquista - Apple Watch Ultra 4 Apple Watch SE 3 Dai un’occhiata da vicino - Apple Watch SE 3 Da € 279,00 o € 9,13 al mese per 36 mesi, TAN fisso 10,96% Nota ① Acquista - Apple Watch SE 3 NOVITÀ Apple Watch Hermès Series 12 - NOVITÀ Dai un’occh",
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Acquista Apple Watch con il finanziamento flessibile a partire da € 9,13 al mese per 36 mesi con TAN fisso 10,96%. Nota ② E se fai la permuta, le rate saranno più basse. Nota ◊ Per ogni acquisto da Apple pagato con Apple Pay, facciamo una donazione al Global Fund per la lotta contro l’AIDS. Fino al 4 dicembre. Nota ① Acquista Apple Watch con il finanziamento flessibile a partire da € 9,13 al mese per 36 mesi con TAN fisso 10,96%. Nota ② E se fai la permuta, le rate saranno più basse. Nota ◊ Precedente Avanti Scegli il tuo Apple Watch Parla con il team di Specialist (Si apre in una nuova finestra) Trova un Apple Store (si apre una nuova finestra) Tutti i modelli Accessori per Apple Watch Modi per risparmiare Solo da Apple Accessori per la ricarica di Apple Watch Il mondo Apple Watch Setup e supporto Precedente - local navigation link Tutti i modelli. Trova il tuo. NOVITÀ Apple Watch Series 12 - NOVITÀ Dai un’occhiata da vicino - Apple Watch Series 12 + Da € 459,00 o € 15,03 al mese per 36 mesi, TAN fisso 11,01% Nota ② Acquista - Apple Watch Series 12 NOVITÀ Apple Watch Series 12 con cinturino Sport (RED) - NOVITÀ Dai un’occhiata da vicino - Apple Watch Series 12 con cinturino Sport (RED) + Da € 809,00o€ 26,49 al mese per 36 mesi, TAN fisso 11,01% Nota ② Acquista - Apple Watch Series 12 con cinturino Sport (RED) NOVITÀ Apple Watch Ultra 4 - NOVITÀ Dai un’occhiata da vicino - Ap",
    "json_samples": [
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"ffaa0da1\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"54091900\", \"text\": \"Black Friday all’Apple Store\", \"url\": \"/it/shop/goto/gifts/black_friday_event\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple store black friday event\"}], \"ariaLabel\": \"\"}, {\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text"
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"88282aa5\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text\": \"Acquista i tuoi regali\", \"url\": \"/it/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"32ea423e\", \"text\": \"Mac\", \"url\": \"/it/shop/goto/buy_mac\", \"an"
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"_4PyPqABT8Ck6k_5LPN_fg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Black Friday all’Apple Store\", \"url\": \"https://www.apple.com/it/shop/goto/gifts/black_friday_event\"}, {\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"WMpNRgxcRFuHUXZJA1hWhQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/it/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true",
@@ -157,6 +157,7 @@
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT"
    ],
    "links": [
+    "https://www.apple.com/it/shop/buy-airpods/airpods-pro-3-red",
     "https://www.apple.com/it/shop/buy-airpods/airpods-pro-3"
    ],
    "tiles": [],
@@ -175,7 +176,7 @@
    "items_by_source": {
     "jsonld": 30
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Tutti gli accessori Cuffie e altoparlanti Tipo di accessorio Compatibilità Marca Colore Stile cuffie Connessione Caratteristiche Solo da Apple Ordina per: Primo piano Rientra nella promozione AirPods Pro 3 € 249,00 o € 22,01 al mese per 12 mesi, TAN fisso 11,02% Nota ① Rientra nella promozione AirPods 5 con custodia di ricarica wireless € 169,00 Rientra nella promozione AirPods 5 € 149,00 Incisione gratuita AirPods Max 2 € 579,00 o € 51,17 al mese per 12 mesi, TAN fisso 10,98% Nota ① Novità HomePod mini 2 € 169,00 Precedente Immagine - EarPods (USB‑C) Avanti Immagine - EarPods (USB‑C) EarPods (USB‑C) € 19,00 Rientra nella promozione Beats 360 € 349,95 o € 30,93 al mese per 12 mesi, TAN fisso 11% Nota ① Precedente Immagine - Kit cuscinetti Beats 360 - Cuscinetti in performance knit per padiglioni e archetto - Nero Avanti Immagine - Kit cuscinetti Beats 360 - Cuscinetti in performance knit per padiglioni e archetto - Nero Novità Kit cuscinetti Beats 360 - Cuscinetti in performance knit per padiglioni e archetto - Nero € 59,95 Precedente Immagine - Kit cuscinetti Beats 360 - Cuscinetti in tessuto UltraPlush per padiglioni e archetto - Nero Avanti Immagine - Kit cuscinetti Beats 360 - Cuscinetti in tessuto UltraPlush per padiglioni e archetto - Nero Novità Kit cuscinetti Beats 360 - Cuscinetti in tessuto UltraPlush per padiglioni e archetto - Nero € 59,95 Precedente Immagine - Cuffie Beats"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Tutti gli accessori Cuffie e altoparlanti Tipo di accessorio Compatibilità Marca Colore Stile cuffie Connessione Caratteristiche Solo da Apple Ordina per: Primo piano Novità AirPods Pro 3 con laccetto da polso (RED) € 269,00 o € 23,77 al mese per 12 mesi, TAN fisso 10,96% Nota ① AirPods Pro 3 € 249,00 o € 22,01 al mese per 12 mesi, TAN fisso 11,02% Nota ① AirPods 5 con custodia di ricarica wireless € 169,00 AirPods 5 € 149,00 Novità AirPods Max 2 - Silver (RED) € 579,00 o € 51,17 al mese per 12 mesi, TAN fisso 10,98% Nota ① Novità HomePod mini 2 (RED) € 169,00 HomePod € 399,00 o € 35,26 al mese per 12 mesi, TAN fisso 10,97% Nota ① Precedente Immagine - EarPods (USB‑C) Avanti Immagine - EarPods (USB‑C) EarPods (USB‑C) € 19,00 Beats 360 € 349,95 o € 30,93 al mese per 12 mesi, TAN fisso 11% Nota ① Precedente Immagine - Kit cuscinetti Beats 360 - Cuscinetti in performance knit per padiglioni e archetto - Nero Avanti Immagine - Kit cuscinetti Beats 360 - Cuscinetti in performance knit per padiglioni e archetto - Nero Novità Kit cuscinetti Beats 360 - Cuscinetti in performance knit per padiglioni e archetto - Nero € 59,95 Precedente Immagine - Kit cuscinetti Beats 360 - Cuscinetti in tessuto UltraPlush per padiglioni e archetto - Nero Avanti Immagine - Kit cuscinetti Beats 360 - Cuscinetti in tessuto UltraPlush per padiglioni e archetto - Nero Novità Kit cuscinetti Beats 360 - Cuscinetti"
   },
   {
    "url": "https://www.apple.com/it/shop/buy-airpods",
@@ -194,11 +195,11 @@
    "json_samples": [
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"ffaa0da1\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"54091900\", \"text\": \"Black Friday all’Apple Store\", \"url\": \"/it/shop/goto/gifts/black_friday_event\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple store black friday event\"}], \"ariaLabel\": \"\"}, {\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text"
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"88282aa5\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text\": \"Acquista i tuoi regali\", \"url\": \"/it/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"32ea423e\", \"text\": \"Mac\", \"url\": \"/it/shop/goto/buy_mac\", \"an"
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"_4PyPqABT8Ck6k_5LPN_fg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Black Friday all’Apple Store\", \"url\": \"https://www.apple.com/it/shop/goto/gifts/black_friday_event\"}, {\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"WMpNRgxcRFuHUXZJA1hWhQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     }
    ]
   },
@@ -219,11 +220,11 @@
    "json_samples": [
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"ffaa0da1\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"54091900\", \"text\": \"Black Friday all’Apple Store\", \"url\": \"/it/shop/goto/gifts/black_friday_event\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple store black friday event\"}], \"ariaLabel\": \"\"}, {\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text"
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"88282aa5\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text\": \"Acquista i tuoi regali\", \"url\": \"/it/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"32ea423e\", \"text\": \"Mac\", \"url\": \"/it/shop/goto/buy_mac\", \"an"
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"_4PyPqABT8Ck6k_5LPN_fg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Black Friday all’Apple Store\", \"url\": \"https://www.apple.com/it/shop/goto/gifts/black_friday_event\"}, {\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"WMpNRgxcRFuHUXZJA1hWhQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     }
    ]
   },
@@ -235,8 +236,8 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=5109940ebcbb9be50465b5816fe646cf21f407375fe7235aee8becfd96e8163a162ff69a6bcef9adf9a5d901d6cbc1616cd8e1c33465157f5"
+    "https://www.apple.com/it/shop/sba/d/init?fnode=4939f4c611c63404f69de97ef4fd34cf8a91f497c7995aeebd57bfe46c002cad968c6181f1807bdcbb7f050f09186865351121d6cb5dd4954",
+    "https://www.apple.com/it/shop/favoritesx/fetch"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-duo",
@@ -287,7 +288,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=198df4ad7b5732d4fd889b1c5237cbdbd908159e374963c0d5de9cc8994ed5070c360cc2db59452e2a735c7f955475fc92a19a39aff87e857"
+    "https://www.apple.com/it/shop/sba/d/init?fnode=90ba93e97d8cc5633c15286ae6e4f1bbc7a6318ef0f50896d84c977f6bad39f8cb12c640644d27106b3656c3b096dc831d0984b45a0401a48"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-18-pro",
@@ -341,7 +342,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=e2f856074119e2036e255b694c09ec1da2c621e8262c4c27a8c244303ef91d56136fef8d0321581a0dd2d0ebcf61f6aff738c4c5b2616e2a9"
+    "https://www.apple.com/it/shop/sba/d/init?fnode=a9502cd3aa812294cab0b3d87577c96dbec2ae2d8277c23539e916557d835b73491ce911fe8c52836f5f616217928af4f384dd233f8b3b3ce"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-air",
@@ -351,9 +352,9 @@
     "https://www.apple.com/it/shop/buy-iphone/iphone-17e"
    ],
    "tiles": [
-    "256GB Nota 1 Da € 1.339,00 o € 55,79 al mese per 24 mesi, TAN fisso 0% Nota ②",
-    "512GB Nota 1 Da € 1.589,00 o € 66,21 al mese per 24 mesi, TAN fisso 0% Nota ②",
-    "1TB Nota 1 Da € 2.089,00 o € 87,04 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "256GB Nota 1 Da € 1.339,00 o € 55,79 al mese per 24 mesi, TAN fisso 0% Nota ①",
+    "512GB Nota 1 Da € 1.589,00 o € 66,21 al mese per 24 mesi, TAN fisso 0% Nota ①",
+    "1TB Nota 1 Da € 2.089,00 o € 87,04 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "512GB Nota 1 Oro chiaro € 1.589,00",
     "512GB Nota 1 Celeste € 1.589,00",
     "512GB Nota 1 Bianco nuvola € 1.589,00",
@@ -369,11 +370,11 @@
    ],
    "price_texts": [
     "Da € 1.339,00",
-    "o € 55,79 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "o € 55,79 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "Da € 1.589,00",
-    "o € 66,21 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "o € 66,21 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "Da € 2.089,00",
-    "o € 87,04 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "o € 87,04 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "€ 249,00 o € 12,99 al mese.",
     "€ 319,00 o € 15,99 al mese.",
     "€ 1.589,00",
@@ -384,7 +385,7 @@
     "jsonld": 1,
     "dom-tile": 12
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Paga il tuo nuovo iPhone Air in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ② Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 80 Nota ① acquistando un iPhone idoneo. Paga il tuo nuovo iPhone Air in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ② Precedente Avanti iPhone Air Da € 1.339,00 o € 55,79 al mese per 24 mesi, TAN fisso 0% Nota ② Spedizione gratuita Ritiro all’Apple Store Ricevi una carta regalo da € 80 Nota ① Acquista iPhone Air Da € 1.339,00 o € 55,79 al mese per 24 mesi, TAN fisso 0% Nota ② Apple Intelligence Nota 4 Scopri di più, iPhone Air Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.050 con la permuta Nota ∆ Pagamento a rate mensili Nota ② Immagine precedente della galleria Immagine successiva della galleria Colore. Scegli quello che preferisci. Colore Celeste Bianco nuvola Nero siderale Oro chiaro Archiviazione. Quanto spazio ti serve? 256GB Nota 1 Da € 1.339,00 o € 55,79 al mese per 24 mesi, TAN fisso 0% Nota ② 512GB Nota 1 Da € 1.589,00 o € 66,21 al mese per 24 mesi, TAN fisso 0% Nota ② 1TB Nota 1 Da € 2.089,00 o € 87,04 al mese per 24 mesi, TAN fisso 0% Nota ② Non sai quanto spazio ti serve? Ti aiutiamo a capire di quanto spazio puoi avere bisogno. Mostra di più Apple Trade In.Ricevi un credito da € 30 a € 1.050 per il tuo nuovo iPhone. Nota ∆ Aggiungi una per"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Paga il tuo nuovo iPhone Air in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ① Scopri di più sulle rate mensili iPhone Air Da € 1.339,00 o € 55,79 al mese per 24 mesi, TAN fisso 0% Nota ① Spedizione gratuita Ritiro all’Apple Store Acquista iPhone Air Da € 1.339,00 o € 55,79 al mese per 24 mesi, TAN fisso 0% Nota ① Apple Intelligence Nota 4 Scopri di più, iPhone Air Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.050 con la permuta Nota ◊◊ Pagamento a rate mensili Nota ① Immagine precedente della galleria Immagine successiva della galleria Colore. Scegli quello che preferisci. Colore Celeste Bianco nuvola Nero siderale Oro chiaro Archiviazione. Quanto spazio ti serve? 256GB Nota 1 Da € 1.339,00 o € 55,79 al mese per 24 mesi, TAN fisso 0% Nota ① 512GB Nota 1 Da € 1.589,00 o € 66,21 al mese per 24 mesi, TAN fisso 0% Nota ① 1TB Nota 1 Da € 2.089,00 o € 87,04 al mese per 24 mesi, TAN fisso 0% Nota ① Non sai quanto spazio ti serve? Ti aiutiamo a capire di quanto spazio puoi avere bisogno. Mostra di più Apple Trade In.Ricevi un credito da € 30 a € 1.050 per il tuo nuovo iPhone. Nota ◊◊ Aggiungi una permuta Rispondi ad alcune domande per avere una stima. Senza permuta Come funziona la permuta? Scopri come risparmiare su questo acquisto con una permuta. O ricicla gratis il tuo dispositivo. Mostra di più Copertura AppleCare. Dormi so"
   },
   {
    "url": "https://www.apple.com/it/shop/buy-iphone/iphone-17",
@@ -395,7 +396,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=f9705cf83dac41bc0bd7dc8356bb1061128dcc6f7df6fa7621c71bb472ac27a52183e94f1873b175817e4ebd67aff294cd5873d369e85370f"
+    "https://www.apple.com/it/shop/sba/d/init?fnode=1eaed96a657dd5559790a37d3a2ff7f6e53fb6338e7f3c8bd6cde78c7c2fd9976a971589a1883f3fa2680d1142fcaa6cf870a43b65958fc89"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-17",
@@ -405,8 +406,8 @@
     "https://www.apple.com/it/shop/buy-iphone/iphone-17e"
    ],
    "tiles": [
-    "256GB Nota 1 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ②",
-    "512GB Nota 1 Da € 1.379,00 o € 57,46 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "256GB Nota 1 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ①",
+    "512GB Nota 1 Da € 1.379,00 o € 57,46 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "256GB Nota 1 Azzurro nebbia € 1.129,00",
     "256GB Nota 1 Lavanda € 1.129,00",
     "256GB Nota 1 Nero € 1.129,00",
@@ -420,9 +421,9 @@
    ],
    "price_texts": [
     "Da € 1.129,00",
-    "o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "Da € 1.379,00",
-    "o € 57,46 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "o € 57,46 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "€ 189,00 o € 9,99 al mese.",
     "€ 249,00 o € 12,99 al mese.",
     "€ 1.129,00",
@@ -435,7 +436,7 @@
     "jsonld": 1,
     "dom-tile": 10
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Paga il tuo nuovo iPhone 17 in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ② Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 80 Nota ① acquistando un iPhone idoneo. Paga il tuo nuovo iPhone 17 in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ② Precedente Avanti iPhone 17 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ② Spedizione gratuita Ritiro all’Apple Store Ricevi una carta regalo da € 60 Nota ① Acquista iPhone 17 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ② Apple Intelligence Nota 4 Scopri di più, iPhone 17 Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.050 con la permuta Nota ∆ Pagamento a rate mensili Nota ② Immagine precedente della galleria Immagine successiva della galleria Colore. Scegli quello che preferisci. Colore Lavanda Azzurro nebbia Bianco Salvia Nero Archiviazione. Quanto spazio ti serve? 256GB Nota 1 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ② 512GB Nota 1 Da € 1.379,00 o € 57,46 al mese per 24 mesi, TAN fisso 0% Nota ② Non sai quanto spazio ti serve? Ti aiutiamo a capire di quanto spazio puoi avere bisogno. Mostra di più Apple Trade In.Ricevi un credito da € 30 a € 1.050 per il tuo nuovo iPhone. Nota ∆ Aggiungi una permuta Rispondi ad alcune domande per avere una stima. Senza permuta Come funziona la permut"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Paga il tuo nuovo iPhone 17 in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ① Scopri di più sulle rate mensili iPhone 17 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ① Spedizione gratuita Ritiro all’Apple Store Acquista iPhone 17 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ① Apple Intelligence Nota 4 Scopri di più, iPhone 17 Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.050 con la permuta Nota ◊◊ Pagamento a rate mensili Nota ① Immagine precedente della galleria Immagine successiva della galleria Colore. Scegli quello che preferisci. Colore Lavanda Azzurro nebbia Bianco Salvia Nero Archiviazione. Quanto spazio ti serve? 256GB Nota 1 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ① 512GB Nota 1 Da € 1.379,00 o € 57,46 al mese per 24 mesi, TAN fisso 0% Nota ① Non sai quanto spazio ti serve? Ti aiutiamo a capire di quanto spazio puoi avere bisogno. Mostra di più Apple Trade In.Ricevi un credito da € 30 a € 1.050 per il tuo nuovo iPhone. Nota ◊◊ Aggiungi una permuta Rispondi ad alcune domande per avere una stima. Senza permuta Come funziona la permuta? Scopri come risparmiare su questo acquisto con una permuta. O ricicla gratis il tuo dispositivo. Mostra di più Copertura AppleCare. Dormi sonni tranquilli con qualsiasi piano. Nota ∆ AppleCare+ Interventi illimitati per danni a"
   },
   {
    "url": "https://www.apple.com/it/shop/buy-iphone/iphone-17e",
@@ -446,7 +447,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=d586f99fe190b5eb3fe3f3974ce9238b22b98b09069de6c2acc25dd0210a8fbf404e22dc9930925343278e5726457b9c882532dcd746927bf"
+    "https://www.apple.com/it/shop/sba/d/init?fnode=33e51dd6c19deab175ffa0282b6d4bd06fad741b2b7242de342668b858d811456c59973211ba3adef3e5ca09abecda8bc526348edee9a3595"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-17e",
@@ -456,8 +457,8 @@
     "https://www.apple.com/it/shop/buy-iphone/iphone-17"
    ],
    "tiles": [
-    "256GB Nota 1 Da € 879,00 o € 36,63 al mese per 24 mesi, TAN fisso 0% Nota ②",
-    "512GB Nota 1 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "256GB Nota 1 Da € 879,00 o € 36,63 al mese per 24 mesi, TAN fisso 0% Nota ①",
+    "512GB Nota 1 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "512GB Nota 1 Nero € 1.129,00",
     "256GB Nota 1 Bianco € 879,00",
     "256GB Nota 1 Rosa chiaro € 879,00",
@@ -467,9 +468,9 @@
    ],
    "price_texts": [
     "Da € 879,00",
-    "o € 36,63 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "o € 36,63 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "Da € 1.129,00",
-    "o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "€ 159,00 o € 7,99 al mese.",
     "€ 219,00 o € 10,99 al mese.",
     "€ 1.129,00",
@@ -482,7 +483,7 @@
     "jsonld": 1,
     "dom-tile": 6
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Paga il tuo nuovo iPhone 17e in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ② Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 80 Nota ① acquistando un iPhone idoneo. Paga il tuo nuovo iPhone 17e in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ② Precedente Avanti iPhone 17e Da € 879,00 o € 36,63 al mese per 24 mesi, TAN fisso 0% Nota ② Spedizione gratuita Ritiro all’Apple Store Ricevi una carta regalo da € 40 Nota ① Acquista iPhone 17e Da € 879,00 o € 36,63 al mese per 24 mesi, TAN fisso 0% Nota ② Apple Intelligence Nota 4 Scopri di più, iPhone 17e Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.050 con la permuta Nota ∆ Pagamento a rate mensili Nota ② Immagine precedente della galleria Immagine successiva della galleria Colore. Scegli quello che preferisci. Colore Rosa chiaro Bianco Nero Archiviazione. Quanto spazio ti serve? 256GB Nota 1 Da € 879,00 o € 36,63 al mese per 24 mesi, TAN fisso 0% Nota ② 512GB Nota 1 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ② Non sai quanto spazio ti serve? Ti aiutiamo a capire di quanto spazio puoi avere bisogno. Mostra di più Apple Trade In.Ricevi un credito da € 30 a € 1.050 per il tuo nuovo iPhone. Nota ∆ Aggiungi una permuta Rispondi ad alcune domande per avere una stima. Senza permuta Come funziona la permuta? Scopri come risp"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Paga il tuo nuovo iPhone 17e in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ① Scopri di più sulle rate mensili iPhone 17e Da € 879,00 o € 36,63 al mese per 24 mesi, TAN fisso 0% Nota ① Spedizione gratuita Ritiro all’Apple Store Acquista iPhone 17e Da € 879,00 o € 36,63 al mese per 24 mesi, TAN fisso 0% Nota ① Apple Intelligence Nota 4 Scopri di più, iPhone 17e Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.050 con la permuta Nota ◊◊ Pagamento a rate mensili Nota ① Immagine precedente della galleria Immagine successiva della galleria Colore. Scegli quello che preferisci. Colore Rosa chiaro Bianco Nero Archiviazione. Quanto spazio ti serve? 256GB Nota 1 Da € 879,00 o € 36,63 al mese per 24 mesi, TAN fisso 0% Nota ① 512GB Nota 1 Da € 1.129,00 o € 47,04 al mese per 24 mesi, TAN fisso 0% Nota ① Non sai quanto spazio ti serve? Ti aiutiamo a capire di quanto spazio puoi avere bisogno. Mostra di più Apple Trade In.Ricevi un credito da € 30 a € 1.050 per il tuo nuovo iPhone. Nota ◊◊ Aggiungi una permuta Rispondi ad alcune domande per avere una stima. Senza permuta Come funziona la permuta? Scopri come risparmiare su questo acquisto con una permuta. O ricicla gratis il tuo dispositivo. Mostra di più Copertura AppleCare. Dormi sonni tranquilli con qualsiasi piano. Nota ∆ AppleCare+ Interventi illimitati per danni accidentali, come cad"
   },
   {
    "url": "https://www.apple.com/it/shop/buy-iphone/iphone-16",
@@ -492,9 +493,10 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=cc0e6fc6c0351b19a28f12532f446643baa86f72de7175c979cba7d6cc07d4d8206eb9f7e9852852b440a718b9debe43594e19e4128b54d06",
+    "https://www.apple.com/it/shop/favoritesx/fetch",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=1d2c7da004e634e4e2e4aef654f559c245e2760bb8b6160bb076bd0090c973c8763733fde405f1e1952b8040e8b2306940619bc0bf72ab1bc",
     "https://www.apple.com/it/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch",
-    "https://www.apple.com/it/shop/favoritesx/fetch"
+    "https://www.apple.com/it/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-16",
@@ -505,11 +507,11 @@
     "https://www.apple.com/it/shop/buy-iphone/iphone-17e"
    ],
    "tiles": [
-    "iPhone 16 Display da 6,1\" Nota 1Con 128GB di spazio di archiviazione Da € 1.029,00 o € 42,88 al mese per 24 mesi, TAN fisso 0% Nota ②"
+    "iPhone 16 Display da 6,1\" Nota 1Con 128GB di spazio di archiviazione Da € 1.029,00 o € 42,88 al mese per 24 mesi, TAN fisso 0% Nota ①"
    ],
    "price_texts": [
     "Da € 1.029,00",
-    "o € 42,88 al mese per 24 mesi, TAN fisso 0% Nota ②",
+    "o € 42,88 al mese per 24 mesi, TAN fisso 0% Nota ①",
     "€ 189,00 o € 9,99 al mese.",
     "€ 249,00 o € 12,99 al mese.",
     "€ 1.029,00",
@@ -524,7 +526,7 @@
     "jsonld": 1,
     "dom-from": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Paga il tuo nuovo iPhone 16 in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ② Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 80 Nota ① acquistando un iPhone idoneo. Paga il tuo nuovo iPhone 16 in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ② Precedente Avanti iPhone 16 Da € 1.029,00 o € 42,88 al mese per 24 mesi, TAN fisso 0% Nota ② Spedizione gratuita Ritiro all’Apple Store Ricevi una carta regalo da € 60 Nota ① Acquista iPhone 16 Da € 1.029,00 o € 42,88 al mese per 24 mesi, TAN fisso 0% Nota ② Apple Intelligence Nota 3 Scopri di più, iPhone 16 Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.050 con la permuta Nota ∆ Pagamento a rate mensili Nota ② Immagine precedente della galleria Immagine successiva della galleria Colore. Scegli quello che preferisci. Colore Blu oltremare Verde acqua Bianco Rosa Nero Archiviazione da 128GB Apple Trade In.Ricevi un credito da € 30 a € 1.050 per il tuo nuovo iPhone. Nota ∆ Aggiungi una permuta Rispondi ad alcune domande per avere una stima. Senza permuta Come funziona la permuta? Scopri come risparmiare su questo acquisto con una permuta. O ricicla gratis il tuo dispositivo. Mostra di più Copertura AppleCare. Dormi sonni tranquilli con qualsiasi piano. Nota ∆∆ AppleCare+ Interventi illimitati per danni accidentali, come cadute e schizzi Assistenza prior"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Paga il tuo nuovo iPhone 16 in 24 mesi a tasso zero con le opzioni di finanziamento flessibile. Nota ① Scopri di più sulle rate mensili iPhone 16 Da € 1.029,00 o € 42,88 al mese per 24 mesi, TAN fisso 0% Nota ① Spedizione gratuita Ritiro all’Apple Store Acquista iPhone 16 Da € 1.029,00 o € 42,88 al mese per 24 mesi, TAN fisso 0% Nota ① Apple Intelligence Nota 3 Scopri di più, iPhone 16 Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.050 con la permuta Nota ◊◊ Pagamento a rate mensili Nota ① Immagine precedente della galleria Immagine successiva della galleria Colore. Scegli quello che preferisci. Colore Blu oltremare Verde acqua Bianco Rosa Nero Archiviazione da 128GB Apple Trade In.Ricevi un credito da € 30 a € 1.050 per il tuo nuovo iPhone. Nota ◊◊ Aggiungi una permuta Rispondi ad alcune domande per avere una stima. Senza permuta Come funziona la permuta? Scopri come risparmiare su questo acquisto con una permuta. O ricicla gratis il tuo dispositivo. Mostra di più Copertura AppleCare. Dormi sonni tranquilli con qualsiasi piano. Nota ∆ AppleCare+ Interventi illimitati per danni accidentali, come cadute e schizzi Assistenza prioritaria da parte del team Apple Servizio sostituzioni express: ti spediamo un dispositivo sostitutivo, così non devi aspettare la riparazione Sostituzione della batteria senza costi aggiuntivi Premio di assicurazione comprensivo di ta"
   },
   {
    "url": "https://www.apple.com/it/shop/buy-ipad/ipad-pro",
@@ -535,7 +537,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=5c3effff761b53f8355e7ae8ea312d6d3b9670e6c1e0751b5d4107449d8a9e3d4cebdc62493900af78402fbf12a8c4168acdb387bbc71fa92",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=ea3eccb13c827ac1406863a6c1f887905b962e53f05ff2510c14500b71794c422f4f165dbe0b14fe58362de880cf9b2e67ef403d7e58d79bd",
     "https://www.apple.com/it/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -578,7 +580,7 @@
     "jsonld": 48,
     "dom-price": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 100 Nota ◊ acquistando un iPad idoneo. Acquista iPad Pro 11\" con il finanziamento flessibile a partire da € 43,18 al mese per 36 mesi con TAN fisso 10,99%. Nota ② E se fai la permuta, le rate saranno più basse. Nota ① Scopri di più sulle rate mensili Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 100 Nota ◊ acquistando un iPad idoneo. Precedente Avanti iPad Pro Da € 1.319,00 o € 43,18 al mese per 36 mesi, TAN fisso 10,99% Nota ② Spedizione gratuita Ritiro all’Apple Store Ricevi una carta regalo da € 100 Nota ◊ Acquista iPad Pro Da € 1.319,00 o € 43,18 al mese per 36 mesi, TAN fisso 10,99% Nota ② Apple Intelligence Nota 4 Scopri di più, iPad Pro 11\" Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.090 con la permuta Nota ① Pagamento a rate mensili Nota ② Immagine precedente della galleria Immagine successiva della galleria Modello. Scegli una misura. Modello da 11\" Display Ultra Retina XDR Da € 1.319,00 o € 43,18 al mese per 36 mesi, TAN fisso 10,99% Nota ② Modello da 13\" Display Ultra Retina XDR Da € 1.669,00 o € 54,64 al mese per 36 mesi, TAN fisso 10,99% Nota ② Ultra Retina XDR: vuoi saperne di più? Immergiti nel nostro display più evoluto di sempre. Mostra di più Colore. Scegli quello che preferisci. Colore Nero siderale Argento Archiviazione, memoria e chip. Scegli la confi"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Acquista iPad Pro 11\" con il finanziamento flessibile a partire da € 43,18 al mese per 36 mesi con TAN fisso 10,99%. Nota ② E se fai la permuta, le rate saranno più basse. Nota ① Scopri di più sulle rate mensili iPad Pro Da € 1.319,00 o € 43,18 al mese per 36 mesi, TAN fisso 10,99% Nota ② Spedizione gratuita Ritiro all’Apple Store Acquista iPad Pro Da € 1.319,00 o € 43,18 al mese per 36 mesi, TAN fisso 10,99% Nota ② Apple Intelligence Nota 4 Scopri di più, iPad Pro 11\" Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.090 con la permuta Nota ① Pagamento a rate mensili Nota ② Immagine precedente della galleria Immagine successiva della galleria Modello. Scegli una misura. Modello da 11\" Display Ultra Retina XDR Da € 1.319,00 o € 43,18 al mese per 36 mesi, TAN fisso 10,99% Nota ② Modello da 13\" Display Ultra Retina XDR Da € 1.669,00 o € 54,64 al mese per 36 mesi, TAN fisso 10,99% Nota ② Ultra Retina XDR: vuoi saperne di più? Immergiti nel nostro display più evoluto di sempre. Mostra di più Colore. Scegli quello che preferisci. Colore Nero siderale Argento Archiviazione, memoria e chip. Scegli la configurazione. 256GB di archiviazione Nota 2 12GB di memoria Chip M5: CPU 9‑core, GPU 10‑core Da € 1.319,00 o € 43,18 al mese per 36 mesi, TAN fisso 10,99% Nota ② 512GB di archiviazione Nota 2 12GB di memoria Chip M5: CPU 9‑core, GPU 10‑core Da € 1.569,00 o € 51"
   },
   {
    "url": "https://www.apple.com/it/shop/buy-ipad/ipad-air",
@@ -589,7 +591,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=d0e898d59b197276dead00c0aff5b99a2dd7a651ac2087177add14ac91d722de017724154ea272d2589f6da2500414b12f6d1560ffc666cde",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=5394425f1cc6e20188f56fba6164d89e798a4f61a839b8fdddf58ae128677eb8a5e8c18dcb0f60cb3b0110b6ec3867c98c6b449de75a673e0",
     "https://www.apple.com/it/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -632,7 +634,7 @@
     "jsonld": 64,
     "dom-price": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 100 Nota ◊ acquistando un iPad idoneo. Acquista iPad Air 11\" con il finanziamento flessibile a partire da € 27,14 al mese per 36 mesi con TAN fisso 10,99%. Nota ② E se fai la permuta, le rate saranno più basse. Nota ① Scopri di più sulle rate mensili Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 100 Nota ◊ acquistando un iPad idoneo. Precedente Avanti iPad Air Da € 829,00 o € 27,14 al mese per 36 mesi, TAN fisso 10,99% Nota ② Spedizione gratuita Ritiro all’Apple Store Ricevi una carta regalo da € 80 Nota ◊ Acquista iPad Air Da € 829,00 o € 27,14 al mese per 36 mesi, TAN fisso 10,99% Nota ② Apple Intelligence Nota 4 Scopri di più, iPad Air 11\" Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.090 con la permuta Nota ① Pagamento a rate mensili Nota ② Immagine precedente della galleria Immagine successiva della galleria Modello. Scegli una misura. Modello da 11\" Da € 829,00 o € 27,14 al mese per 36 mesi, TAN fisso 10,99% Nota ② Modello da 13\" Da € 1.029,00 o € 33,69 al mese per 36 mesi, TAN fisso 11% Nota ② Colore. Scegli quello che preferisci. Colore Viola Blu Galassia Grigio siderale Archiviazione. Scegli lo spazio che ti serve. 128GB Nota 2 Da € 829,00 o € 27,14 al mese per 36 mesi, TAN fisso 10,99% Nota ② 256GB Nota 2 Da € 959,00 o € 31,40 al mese per 36 mesi, TAN fisso "
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Acquista iPad Air 11\" con il finanziamento flessibile a partire da € 27,14 al mese per 36 mesi con TAN fisso 10,99%. Nota ② E se fai la permuta, le rate saranno più basse. Nota ① Scopri di più sulle rate mensili iPad Air Da € 829,00 o € 27,14 al mese per 36 mesi, TAN fisso 10,99% Nota ② Spedizione gratuita Ritiro all’Apple Store Acquista iPad Air Da € 829,00 o € 27,14 al mese per 36 mesi, TAN fisso 10,99% Nota ② Apple Intelligence Nota 4 Scopri di più, iPad Air 11\" Permuta il tuo dispositivo e ricevi un credito da € 30 a € 1.090 con la permuta Nota ① Pagamento a rate mensili Nota ② Immagine precedente della galleria Immagine successiva della galleria Modello. Scegli una misura. Modello da 11\" Da € 829,00 o € 27,14 al mese per 36 mesi, TAN fisso 10,99% Nota ② Modello da 13\" Da € 1.029,00 o € 33,69 al mese per 36 mesi, TAN fisso 11% Nota ② Colore. Scegli quello che preferisci. Colore Viola Blu Galassia Grigio siderale Archiviazione. Scegli lo spazio che ti serve. 128GB Nota 2 Da € 829,00 o € 27,14 al mese per 36 mesi, TAN fisso 10,99% Nota ② 256GB Nota 2 Da € 959,00 o € 31,40 al mese per 36 mesi, TAN fisso 11% Nota ② 512GB Nota 2 Da € 1.209,00 o € 39,58 al mese per 36 mesi, TAN fisso 10,99% Nota ② 1TB Nota 2 Da € 1.589,00 o € 52,02 al mese per 36 mesi, TAN fisso 10,99% Nota ② Non sai quanto spazio ti serve? Maggiore è la capacità del tuo iPad Air, più spa"
   },
   {
    "url": "https://www.apple.com/it/shop/buy-ipad/ipad",
@@ -643,7 +645,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=53116fb8e36fd7e1bd3780ace196f6e8e343710d728b5ea2706e9db5e24518fd95643660a31825b18ac29b64d3367dbb57979a74cff737cb2"
+    "https://www.apple.com/it/shop/sba/d/init?fnode=ffa8010ada30e489b48e942b61049805a33e21f8a43b05a23aea3ae3570b7cf86ea9557c3fcd93f4079eb51a5ba5779d6cc4e9be19b0455df"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-ipad/ipad",
@@ -696,7 +698,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=240cb1a5aa1cdbcbda66166a96f26ce96674ec325c93e1a17d5789ceff4b712d4b661d06a226f5c2a5953c579d69a0f65dd742baee486c0bb",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=69ac0417f475a72472fea0ab96e241e5157df8a22d4de955da4c3637a1a4c6c1ab303ba38d10dd6bdba82070965cc9df1cb1d2d9dc9ff2e62",
     "https://www.apple.com/it/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -744,7 +746,7 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=ea0511a7a226492ed2fe61c2ff4aeda1dc3fcf40097e86609064981d52b01d13f968a340d5c095e2f0da0b048b6fc1f89369c4acddf3f3865",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=1295494384670847136ee4b8e86304c27f8fd115eb85cbf3430b970117e1425f85543af599345555c5b40f1e6828df49bf97bab0edd6a1ddd",
     "https://www.apple.com/it/shop/favoritesx/fetch"
    ],
    "links": [
@@ -767,7 +769,7 @@
     "jsonld": 1,
     "dom-price": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 80 Nota ◊ acquistando un Apple Watch idoneo. Acquista Apple Watch Series 12 con il finanziamento flessibile a partire da € 15,03 al mese per 36 mesi con TAN fisso 11,01%. Nota ① E se fai la permuta, le rate saranno più basse. Nota ② Scopri di più sulle rate mensili Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 80 Nota ◊ acquistando un Apple Watch idoneo. Precedente Avanti Apple Watch Series 12 Da € 459,00 o € 15,03 al mese per 36 mesi, TAN fisso 11,01% Nota ① Spedizione gratuita Ritiro all’Apple Store Ricevi una carta regalo da € 40 Nota ◊ Acquista Apple Watch Series 12 Da € 459,00 o € 15,03 al mese per 36 mesi, TAN fisso 11,01% Nota ① Permuta il tuo dispositivo e ricevi un credito da € 25 a € 425 con la permuta Nota ② Pagamento a rate mensili Nota ① Design sottile e leggero, display ampio ed evoluto. Immagine precedente della galleria Immagine successiva della galleria Cassa. Partiamo dal materiale e dal colore. Nuovi colori Alluminio Scegli tra GPS o GPS + Cellular Da € 459,00 o € 15,03 al mese per 36 mesi, TAN fisso 11,01% Nota ① Finitura opaca e display robusto con Ceramic Shield 2. Nota § Nuovo colore Titanio Connettività GPS + Cellular Da € 809,00 o € 26,49 al mese per 36 mesi, TAN fisso 11,01% Nota ① Titanio aerospaziale lucido e robusto display in cristallo di zaffiro. Novità Ce"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Acquista Apple Watch Series 12 con il finanziamento flessibile a partire da € 15,03 al mese per 36 mesi con TAN fisso 11,01%. Nota ① E se fai la permuta, le rate saranno più basse. Nota ② Scopri di più sulle rate mensili Apple Watch Series 12 Da € 459,00 o € 15,03 al mese per 36 mesi, TAN fisso 11,01% Nota ① Spedizione gratuita Ritiro all’Apple Store Novità Acquista Apple Watch Series 12 Da € 459,00 o € 15,03 al mese per 36 mesi, TAN fisso 11,01% Nota ① Permuta il tuo dispositivo e ricevi un credito da € 25 a € 425 con la permuta Nota ② Pagamento a rate mensili Nota ① Design sottile e leggero, display ampio ed evoluto. Immagine precedente della galleria Immagine successiva della galleria Cassa. Partiamo dal materiale e dal colore. Nuovi colori Alluminio Scegli tra GPS o GPS + Cellular Da € 459,00 o € 15,03 al mese per 36 mesi, TAN fisso 11,01% Nota ① Finitura opaca e display robusto con Ceramic Shield 2. Nota ∆∆ Nuovo colore Titanio Connettività GPS + Cellular Da € 809,00 o € 26,49 al mese per 36 mesi, TAN fisso 11,01% Nota ① Titanio aerospaziale lucido e robusto display in cristallo di zaffiro. Novità Ceramica Connettività GPS + Cellular Da € 1.059,00 o € 34,67 al mese per 36 mesi, TAN fisso 10,99% Nota ① Sofisticato e resistente ai graffi, con una raffinata finitura lucida e un robusto display in cristallo di zaffiro. Ti serve aiuto per scegliere il materiale del"
   },
   {
    "url": "https://www.apple.com/it/shop/buy-watch/apple-watch-se",
@@ -777,7 +779,7 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=0752c2d210142523a56792d1bb1251060417c0b05a1afa9655582e164536746cb0d1988a8c16eda2bcc262aeacd31983a3838fb5834dccc95",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=afdfec52a28f6670abf286b9e5cbb33df44daa6d227868ed98405e2b3c7a1f3b0a44ea32721fb9b6954926ab5afcfccff3462a7ce7e15e946",
     "https://www.apple.com/it/shop/favoritesx/fetch"
    ],
    "links": [
@@ -800,7 +802,7 @@
     "jsonld": 1,
     "dom-price": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 80 Nota ◊ acquistando un Apple Watch idoneo. Acquista Apple Watch SE 3 con il finanziamento flessibile a partire da € 9,13 al mese per 36 mesi con TAN fisso 10,96%. Nota ① E se fai la permuta, le rate saranno più basse. Nota ② Scopri di più sulle rate mensili Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 80 Nota ◊ acquistando un Apple Watch idoneo. Precedente Avanti Apple Watch SE 3 Da € 279,00 o € 9,13 al mese per 36 mesi, TAN fisso 10,96% Nota ① Spedizione gratuita Ritiro all’Apple Store Ricevi una carta regalo da € 40 Nota ◊ Acquista Apple Watch SE 3 Da € 279,00 o € 9,13 al mese per 36 mesi, TAN fisso 10,96% Nota ① Permuta il tuo dispositivo e ricevi un credito da € 25 a € 425 con la permuta Nota ② Pagamento a rate mensili Nota ① Alluminio. Alluminio riciclato al 100%. Perfetta per le attività di ogni giorno e tutti i i tipi di allenamento. Immagine precedente della galleria Immagine successiva della galleria Cassa. Partiamo dal colore. Colore Mezzanotte Galassia Dimensioni della cassa. Scegli quella più adatta a te. 40 mm Da € 279,00 o € 9,13 al mese per 36 mesi, TAN fisso 10,96% Nota ① 44 mm Da € 309,00 o € 10,12 al mese per 36 mesi, TAN fisso 11,02% Nota ① Ti serve aiuto per scegliere la misura? Scopri come cambiano le dimensioni del display e il peso della cassa. Mostra di più Conn"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Acquista Apple Watch SE 3 con il finanziamento flessibile a partire da € 9,13 al mese per 36 mesi con TAN fisso 10,96%. Nota ① E se fai la permuta, le rate saranno più basse. Nota ② Scopri di più sulle rate mensili Apple Watch SE 3 Da € 279,00 o € 9,13 al mese per 36 mesi, TAN fisso 10,96% Nota ① Spedizione gratuita Ritiro all’Apple Store Acquista Apple Watch SE 3 Da € 279,00 o € 9,13 al mese per 36 mesi, TAN fisso 10,96% Nota ① Permuta il tuo dispositivo e ricevi un credito da € 25 a € 425 con la permuta Nota ② Pagamento a rate mensili Nota ① Alluminio. Alluminio riciclato al 100%. Perfetta per le attività di ogni giorno e tutti i i tipi di allenamento. Immagine precedente della galleria Immagine successiva della galleria Cassa. Partiamo dal colore. Colore Mezzanotte Galassia Dimensioni della cassa. Scegli quella più adatta a te. 40 mm Da € 279,00 o € 9,13 al mese per 36 mesi, TAN fisso 10,96% Nota ① 44 mm Da € 309,00 o € 10,12 al mese per 36 mesi, TAN fisso 11,02% Nota ① Ti serve aiuto per scegliere la misura? Scopri come cambiano le dimensioni del display e il peso della cassa. Mostra di più Connessioni. Rimani in contatto con o senza il telefono. GPS Fai chiamate e invia messaggi quando hai con te il tuo iPhone. Da € 279,00 o € 9,13 al mese per 36 mesi, TAN fisso 10,96% Nota ① GPS + Cellular Chiama e invia messaggi anche solo con Apple Watch. Da € 329,00 o € 10,7"
   },
   {
    "url": "https://www.apple.com/it/shop/buy-watch/apple-watch-hermes",
@@ -810,7 +812,7 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=f0765018c4e5642495cc8f2c9cf2f6a9cc0677963786d1a2e436615be597f3f6927ef408b9f71e1a9897bbb1dc36e91a8dba85f8da650a871",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=6c641b4bd858a33bfbc515f7bb91889471a8571dcc9760a629627bcdb26b585a64bb6ed868f371b354f4c367a0d7143a4d6506facab5eda8d",
     "https://www.apple.com/it/shop/favoritesx/fetch"
    ],
    "links": [
@@ -834,30 +836,31 @@
    "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Acquista Apple Watch Series 12 con il finanziamento flessibile a partire da € 52,68 al mese per 36 mesi con TAN fisso 11%. Nota ① E se fai la permuta, le rate saranno più basse. Nota ② Scopri di più sulle rate mensili Apple Watch Hermès Series 12 Da € 1.609,00 o € 52,68 al mese per 36 mesi, TAN fisso 11% Nota ① Spedizione gratuita Ritiro all’Apple Store Novità Acquista Apple Watch Hermès Series 12 Da € 1.609,00 o € 52,68 al mese per 36 mesi, TAN fisso 11% Nota ① Permuta il tuo dispositivo e ricevi un credito da € 25 a € 425 con la permuta Nota ② Pagamento a rate mensili Nota ① La leggerissima cassa in titanio è disponibile in color argento lucido o nel nuovo colore oro brillante, quest’ultimo solo in abbinamento con l’elegante cinturino Satin Clou de Selle. Immagine precedente della galleria Immagine successiva della galleria Cassa. Partiamo dal colore. Colore Argento Oro brillante Dimensioni della cassa. Scegli quella più adatta a te. 42 mm Da € 1.609,00 o € 52,68 al mese per 36 mesi, TAN fisso 11% Nota ① 46 mm Da € 1.659,00 o € 54,31 al mese per 36 mesi, TAN fisso 10,99% Nota ① Ti serve aiuto per scegliere la misura? Scopri come cambiano le dimensioni del display e il peso della cassa. Mostra di più Cinturino. Scopri tutti gli stili e scegli il tuo preferito. Novità Satin Clou de Selle Un elegante cinturino in tessuto intrecciato, con finitura satinata e celebre dett"
   },
   {
-   "url": "https://www.apple.com/it/shop/buy-watch/apple-watch-ultra",
+   "url": "https://www.apple.com/it/shop/buy-airpods/airpods-pro-3-red",
    "status": 200,
-   "final_url": "https://www.apple.com/it/shop/buy-watch/apple-watch-ultra",
-   "title": "Acquista Apple Watch Ultra 4 - Apple (IT)",
+   "final_url": "https://www.apple.com/it/shop/buy-airpods/airpods-pro-3-red",
+   "title": "Acquista AirPods Pro 3 con laccetto da polso (RED) - Apple (IT)",
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/it/shop/favoritesx/fetch"
+    "https://www.apple.com/it/shop/favoritesx/fetch",
+    "https://www.apple.com/it/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3_red&step=select&product=ML614ZM%2FA",
+    "https://www.apple.com/it/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3_red&step=select&product=ML614ZM%2FA&ao.applecareprotectionplan=non"
    ],
    "links": [
-    "https://www.apple.com/it/shop/buy-watch/apple-watch-ultra"
+    "https://www.apple.com/it/shop/buy-airpods/airpods-pro-3-red"
    ],
    "tiles": [],
    "price_texts": [
-    "€ 109,00 o € 5,49 al mese.",
-    "A partire da € 459",
-    "A partire da € 909",
-    "A partire da € 279"
+    "€ 39,00o€ 3,25 al mese per 12 mesi, TAN fisso 0% Nota ※",
+    "€ 39,00o€ 3,25 al mese per 12 mesi, TAN fisso 0% Nota ※",
+    "€ 269,00",
+    "€ 269,00"
    ],
    "items_by_source": {
-    "jsonld": 1,
-    "dom-from": 1
+    "jsonld": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 80 Nota ◊ acquistando un Apple Watch idoneo. Acquista Apple Watch con il finanziamento flessibile a partire da € 29,76 al mese per 36 mesi con TAN fisso 11%. Nota ① E se fai la permuta, le rate saranno più basse. Nota ② Scopri di più sulle rate mensili Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 80 Nota ◊ acquistando un Apple Watch idoneo. Precedente Avanti Apple Watch Ultra 4 Da € 909,00 o € 29,76 al mese per 36 mesi, TAN fisso 11% Nota ① Spedizione gratuita Ritiro all’Apple Store Ricevi una carta regalo da € 80 Nota ◊ Acquista Apple Watch Ultra 4 Da € 909,00 o € 29,76 al mese per 36 mesi, TAN fisso 11% Nota ① Permuta il tuo dispositivo e ricevi un credito da € 25 a € 425 con la permuta Nota ② Pagamento a rate mensili Nota ① Ha una robusta cassa in titanio aerospaziale da 49 mm, GPS di precisione a doppia frequenza e connettività cellulare, e comunicazioni via satellite integrate. Nota 22 Immagine precedente della galleria Immagine successiva della galleria Cassa. Partiamo dal colore. Colore Nero Naturale Cinturino. Scegli la tua avventura. Nuovi colori Alpine Loop Per il trekking e le avventure outdoor. Nuovi colori Trail Loop Per ogni tipo di sport e allenamento. Nuovi colori Cinturino Ocean Per gli sport acquatici e le immersioni amatoriali. Loop in maglia milanese in titanio Per l’oc"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods Pro 3 con laccetto da polso (RED) Panoramica Acquista AirPods Pro 3 con laccetto da polso (RED) Consegna gratuita in un giorno 3 mesi gratis di Apple Fitness+ e Apple Music con i tuoi AirPods Pro 3 Nota ∆, + Restituisci con calma e gratuitamente fino al 20/01 Chiedici una mano. Chatta ora (Si apre in una nuova finestra) o chiamaci: 800 554 533. Novità Acquista AirPods Pro 3 con laccetto da polso (RED) Questo acquisto contribuisce a finanziare la lotta contro l’AIDS.¶ AirPods Pro 3 con laccetto da polso (RED) Aggiungi AppleCare+ AppleCare+ per le cuffie € 39,00o€ 3,25 al mese per 12 mesi, TAN fisso 0% Nota ※ Fino a due anni di assistenza tecnica aggiuntiva e un numero illimitato di interventi di riparazione per danni accidentali Nota ‡ Aggiungi AppleCare+ per le cuffie Premio di assicurazione comprensivo di tasse al 21,25% € 269,00 o Finanziamento con Findomestic € 23,77 al mese per 12 mesi, TAN fisso 10,96% Nota ※ Totale dovuto: € 285,24 Scopri di più sul finanziamento flessibile Aggiungi Ti serve ancora un attimo? Puoi conservare tutte le opzioni selezionate e tenere in memoria questo dispositivo nella sezione “I tuoi articoli salvati”, torna quando vuoi e ricomincia da dove avevi interrotto. Salva per dopo Galleria Immagine 1 Galleria Immagine 2 Galleria Immagine 3 Galleria Immagine 4 Galleria Immagine 5 Informazioni sul prodotto Panoramica AirPods Pro 3 con laccet"
   },
   {
    "url": "https://www.apple.com/it/shop/buy-airpods/airpods-pro-3",
@@ -889,7 +892,7 @@
    "items_by_source": {
     "jsonld": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods Pro 3 Panoramica Specifiche Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 60 Nota ∇ acquistando un modello di AirPods idoneo. Acquista gli AirPods Pro 3 Consegna gratuita in un giorno 3 mesi gratis di Apple Fitness+ e Apple Music con i tuoi AirPods Pro 3 Nota ∆, + Restituisci con calma e gratuitamente fino al 20/01 Chiedici una mano. Chatta ora (Si apre in una nuova finestra) o chiamaci: 800 554 533. Ricevi una carta regalo da € 40 Nota ∇ Acquista gli AirPods Pro 3 Gli auricolari con la migliore cancellazione attiva del rumore al mondo, Nota ¹ ora con rilevamento della frequenza cardiaca Nota ² e fino a 8 ore di autonomia. Nota ¹¹ Incisione gratuita Aggiungi incisione Crea un’incisione con emoji, nomi, lettere e numeri per rendere unici i tuoi AirPods Pro 3. È gratis, e la spedizione resta sempre veloce. Gratis Nessuna incisione AirPods Pro 3 Aggiungi AppleCare+ AppleCare+ per le cuffie € 39,00o€ 3,25 al mese per 12 mesi, TAN fisso 0% Nota ※ Fino a due anni di assistenza tecnica aggiuntiva e un numero illimitato di interventi di riparazione per danni accidentali Nota ‡ Aggiungi AppleCare+ per le cuffie Premio di assicurazione comprensivo di tasse al 21,25% € 249,00 o Finanziamento con Findomestic € 22,01 al mese per 12 mesi, TAN fisso 11,02% Nota ※ Totale dovuto: € 264,12 Scopri di più sul finanziamento flessibile Continua Ti serve ancora un attimo? Puoi"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods Pro 3 Panoramica Specifiche Acquista gli AirPods Pro 3 Consegna gratuita in un giorno 3 mesi gratis di Apple Fitness+ e Apple Music con i tuoi AirPods Pro 3 Nota ∆, + Restituisci con calma e gratuitamente fino al 20/01 Chiedici una mano. Chatta ora (Si apre in una nuova finestra) o chiamaci: 800 554 533. Incisione gratuita Acquista gli AirPods Pro 3 Gli auricolari con la migliore cancellazione attiva del rumore al mondo, Nota ¹ ora con rilevamento della frequenza cardiaca Nota ² e fino a 8 ore di autonomia. Nota ¹¹ Incisione gratuita Aggiungi incisione Crea un’incisione con emoji, nomi, lettere e numeri per rendere unici i tuoi AirPods Pro 3. È gratis, e la spedizione resta sempre veloce. Gratis Nessuna incisione AirPods Pro 3 Aggiungi AppleCare+ AppleCare+ per le cuffie € 39,00o€ 3,25 al mese per 12 mesi, TAN fisso 0% Nota ※ Fino a due anni di assistenza tecnica aggiuntiva e un numero illimitato di interventi di riparazione per danni accidentali Nota ‡ Aggiungi AppleCare+ per le cuffie Premio di assicurazione comprensivo di tasse al 21,25% € 249,00 o Finanziamento con Findomestic € 22,01 al mese per 12 mesi, TAN fisso 11,02% Nota ※ Totale dovuto: € 264,12 Scopri di più sul finanziamento flessibile Continua Ti serve ancora un attimo? Puoi conservare tutte le opzioni selezionate e tenere in memoria questo dispositivo nella sezione “I tuoi articoli salvati”, torna quando "
   },
   {
    "url": "https://www.apple.com/it/shop/accessories/all/gifts/airpods-4",
@@ -915,7 +918,7 @@
    "items_by_source": {
     "jsonld": 4
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods 4 Scelte di stagione Tipo di accessorio Compatibilità 1 filters active Marca Ripristina filtri Ordina per: Primo piano Precedente Immagine - Custodia EvoClear di Tech21 per AirPods 5 - Trasparente Avanti Immagine - Custodia EvoClear di Tech21 per AirPods 5 - Trasparente Custodia EvoClear di Tech21 per AirPods 5 - Trasparente € 34,95 Precedente Immagine - Sistema caricabatterie/batteria Powerstack di Nimble Avanti Immagine - Sistema caricabatterie/batteria Powerstack di Nimble Novità Sistema caricabatterie/batteria Powerstack di Nimble € 99,95 Solo da Apple Batteria esterna UltraCharge Pro 20K con cavo integrato di Belkin € 79,95 Precedente Immagine - Caricabatterie portatile SharePower di Nimble Avanti Immagine - Caricabatterie portatile SharePower di Nimble Caricabatterie portatile SharePower di Nimble € 69,95 Accessori Acquista per prodotto iPhone iPad Mac Apple Watch AirPods AirTag Home Beats Cerca per categoria Accessori per la domotica Custodie e protezioni Software Mouse e tastiere Accessori per l’ufficio Giochi Salute e benessere Creazione di contenuti Caricabatterie e adattatori Cuffie e altoparlanti Dischi rigidi e archiviazione Scopri altri accessori Tutto per l’università Nuovi arrivi Creati da Apple Accessibilità Un finanziamento è un impegno che occorre onorare. Verifica la tua capacità di rimborsare il prestito prima di sottoscrivere un finanziamento. Messaggio pubblici"
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods 4 Scelte di stagione Tipo di accessorio Compatibilità 1 filters active Marca Ripristina filtri Ordina per: Primo piano Precedente Immagine - Custodia EvoClear di Tech21 per AirPods 5 - Trasparente Avanti Immagine - Custodia EvoClear di Tech21 per AirPods 5 - Trasparente Custodia EvoClear di Tech21 per AirPods 5 - Trasparente € 34,95 Precedente Immagine - Sistema caricabatterie/batteria Powerstack di Nimble Avanti Immagine - Sistema caricabatterie/batteria Powerstack di Nimble Novità Sistema caricabatterie/batteria Powerstack di Nimble € 99,95 Solo da Apple Batteria esterna UltraCharge Pro 20K con cavo integrato di Belkin € 79,95 Precedente Immagine - Caricabatterie portatile SharePower di Nimble Avanti Immagine - Caricabatterie portatile SharePower di Nimble Caricabatterie portatile SharePower di Nimble € 69,95 Accessori Acquista per prodotto iPhone iPad Mac Apple Watch AirPods AirTag Home Beats Cerca per categoria Cuffie e altoparlanti Software Dischi rigidi e archiviazione Creazione di contenuti Accessori per la domotica Salute e benessere Collezione (RED) Accessori per l’ufficio Caricabatterie e adattatori Mouse e tastiere Giochi Custodie e protezioni Scopri altri accessori Tutto per l’università Nuovi arrivi Creati da Apple Accessibilità Un finanziamento è un impegno che occorre onorare. Verifica la tua capacità di rimborsare il prestito prima di sottoscrivere un finanziamento. M"
   },
   {
    "url": "https://www.apple.com/it/shop/accessories/all/magsafe/airpods-4",
@@ -931,85 +934,23 @@
    "price_texts": [
     "€ 109,95",
     "€ 109,95",
-    "€ 74,95",
-    "€ 74,95",
     "€ 99,95",
     "€ 99,95",
     "€ 109,95",
-    "€ 109,95"
+    "€ 109,95",
+    "€ 74,95",
+    "€ 74,95"
    ],
    "items_by_source": {
     "jsonld": 4
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods 4 MagSafe Tipo di accessorio Compatibilità 1 filters active Marca Colore Materiale Solo da Apple Ripristina filtri Ordina per: Primo piano Precedente Immagine - Cavo di ricarica da USB‑C a USB‑C Pro 3 di Zens Avanti Immagine - Cavo di ricarica da USB‑C a USB‑C Pro 3 di Zens Solo online Cavo di ricarica da USB‑C a USB‑C Pro 3 di Zens € 109,95 Precedente Immagine - Caricabatterie portatile wireless Champ 10k di Nimble Avanti Immagine - Caricabatterie portatile wireless Champ 10k di Nimble Caricabatterie portatile wireless Champ 10k di Nimble € 74,95 Precedente Immagine - Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo Avanti Immagine - Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo € 99,95 Precedente Immagine - Kit da viaggio Daily di Nimble Avanti Immagine - Kit da viaggio Daily di Nimble Solo da Apple Kit da viaggio Daily di Nimble € 109,95 Accessori Acquista per prodotto iPhone iPad Mac Apple Watch AirPods AirTag Home Beats Cerca per categoria Accessori per la domotica Custodie e protezioni Software Mouse e tastiere Accessori per l’ufficio Giochi Salute e benessere Creazione di contenuti Caricabatterie e adattatori Cuffie e altoparlanti Dischi rigidi e archiviazione Scopri altri accessori Tutto per l’università Nuovi arrivi Creati da Apple Accessibilità Un finanziamento è un impegno che "
-  },
-  {
-   "url": "https://www.apple.com/it/shop/buy-homepod/homepod",
-   "status": 200,
-   "final_url": "https://www.apple.com/it/shop/buy-homepod/homepod",
-   "title": "Acquista HomePod - Apple (IT)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/it/shop/favoritesx/fetch"
-   ],
-   "links": [
-    "https://www.apple.com/it/shop/buy-homepod/homepod",
-    "https://www.apple.com/it/shop/buy-homepod/homepod-mini"
-   ],
-   "tiles": [],
-   "price_texts": [
-    "€ 39,00o€ 3,25 al mese per 12 mesi, TAN fisso 0% Nota ※",
-    "€ 39,00o€ 3,25 al mese per 12 mesi, TAN fisso 0% Nota ※",
-    "€ 399,00",
-    "€ 399,00",
-    "€ 399,00",
-    "€ 399,00",
-    "€ 169",
-    "€ 399"
-   ],
-   "items_by_source": {
-    "jsonld": 2,
-    "dom-price": 1
-   },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + HomePod Panoramica Specifiche Da oggi al Cyber Monday, ricevi una Apple Gift Card fino a € 40∇ acquistando un HomePod idoneo. Acquista HomePod Consegna gratuita, oppure ritira i prodotti disponibili all’Apple Store. 3 mesi di Apple Music gratis per te, con il tuo HomePod nota ⁺ Restituisci con calma e gratuitamente fino al 20/01 Ricevi una carta regalo da € 40∇ Acquista HomePod Colore Bianco Mezzanotte HomePod Aggiungi AppleCare+ AppleCare+ per HomePod € 39,00o€ 3,25 al mese per 12 mesi, TAN fisso 0% Nota ※ Fino a due anni di assistenza tecnica aggiuntiva e un numero illimitato di interventi di riparazione per danni accidentali Nota ** Aggiungi AppleCare+ per HomePod Premio di assicurazione comprensivo di tasse al 21,25% € 399,00 o € 35,26 al mese per 12 mesi, TAN fisso 10,97% Nota ※ Continua Ti serve ancora un attimo? Puoi conservare tutte le opzioni selezionate e tenere in memoria questo dispositivo nella sezione “I tuoi articoli salvati”, torna quando vuoi e ricomincia da dove avevi interrotto. Salva per dopo Aggiungine un altro per creare una coppia stereo nota ² o altri ancora per ottenere un sistema audio diffuso nota ³ e interfono in tutta la casa. Puoi modificare la quantità degli articoli nella shopping bag. Chiedici una mano. Chatta ora (Si apre in una nuova finestra) o chiamaci: 800 554 533. Galleria Immagine 1 Galleria Immagine 2 Galleria Immagine 3 Galleria"
-  },
-  {
-   "url": "https://www.apple.com/it/shop/refurbished/homepod",
-   "status": 200,
-   "final_url": "https://www.apple.com/it/shop/refurbished/homepod",
-   "title": "HomePod ricondizionati - Apple (IT)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/it/shop/updateSEO?m=%7B%22filterMap%22%3A%5B%5D%2C%22refererUrl%22%3A%22https%3A%2F%2Fwww.apple.com%2Fit%2Fshop%2Frefurbished%2Fhomepod%22"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [],
-   "items_by_source": {},
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + Ricondizionati certificati Guarda tutti HomePod ricondizionati Scopri cosa c’è dietro un HomePod ricondizionato. Scopri di più sugli HomePod ricondizionati. Sfoglia i prodotti Filtra | Ripristina Filtra Colore Colore Mezzanotte Bianco Il prodotto che stai cercando non è attualmente disponibile. Riprova più tardi. Continua lo shopping Perché un ricondizionato Ogni prodotto supera un rigoroso processo di certificazione. Scopri di più Perché un ricondizionato AppleCare Assistenza e supporto per i tuoi prodotti Apple ricondizionati. Scopri di più AppleCare Consegna gratuita in un giorno Per gli articoli in stock, se ordini entro le 16:00. Scopri di più Consegna gratuita in un giorno Chiedici una mano Hai domande? Parla con il nostro team di Specialist. Chiama l’800 554 533. Un finanziamento è un impegno che occorre onorare. Verifica la tua capacità di rimborsare il prestito prima di sottoscrivere un finanziamento. Messaggio pubblicitario a fini promozionali dedicato ai titolari di Smart Line. Smart Line è una linea di credito privativa a tempo indeterminato di Findomestic per pagare a rate i tuoi acquisti da Apple. Il prodotto Smart Line è riservato ai clienti maggiorenni che non hanno superato i 74 anni di età. Con Smart Line è possibile disporre di un limite autorizzato fino a € 5.000; l’importo disponibile diminuisce a ogni utilizzo e si ricostituisce con i rimborsi mensili",
-   "json_samples": [
-    {
-     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"ffaa0da1\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"54091900\", \"text\": \"Black Friday all’Apple Store\", \"url\": \"/it/shop/goto/gifts/black_friday_event\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple store black friday event\"}], \"ariaLabel\": \"\"}, {\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text"
-    },
-    {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"_4PyPqABT8Ck6k_5LPN_fg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Black Friday all’Apple Store\", \"url\": \"https://www.apple.com/it/shop/goto/gifts/black_friday_event\"}, {\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
-    },
-    {
-     "url": "https://www.apple.com/it/shop/updateSEO?m=%7B%22filterMap%22%3A%5B%5D%2C%22refererUrl%22%3A%22https%3A%2F%2Fwww.apple.com%2Fit%2Fshop%2Frefurbished%2Fhomepod%22%7D",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"marketingData\": {\"serviceResponseFailed\": false, \"seoHeading\": \"HomePod ricondizionati\", \"curatedKit\": false, \"title\": \"HomePod ricondizionati - Apple (IT)\", \"metaDescription\": \"Acquista un HomePod ricondizionato certificato Apple con un anno di garanzia.\", \"canonicalURL\": \"https://www.apple.com/it/shop/refurbished/homepod\", \"targetURL\": \"https://www.apple.com/it/shop/refurbished/homepod\", \"socialSharingTags\": {\"items\": [{\"index\": 0, \"value\": {\"type\": \"name\", \"typeValue\": \"twitter:card\", \"content\": \"summary_large_image\"}, \"even\": true, \"position\": 1, \"first\": true, \"last\": false}, {\"index\": 1, \"value\": {\"type\": \"property\", \"typeValue\": \"og:type\", \"content\": \"website\"}, \"even\": false, \"position\": 2, \"first\": false, \"last\": false}, {\"index\": 2, \"value\": {\"type\": \"property\", \"typeValue\": \"og:locale\", \"content\": \"it_IT\"}, \"even\": true, \"position\": 3, \"first\": false, \"last\": false}, {\"index\": 3, \"value\": {\"type\": \"name\", \"typeValue\": \"robots\", \"content\": \"max-image-preview:large\"}, \"even\": false, \"position\": 4, \"first\": false, \"last\": false}, {\"index\": 4, \"value\": {\"type\": \"property\", \"typeValue\": \"og:title\", \"content\": \"HomePod ricondizionati\"}, \"even\": true, \"position\": 5, \"first\": false, \"last\": false}, {\"index\": 5, \"value\": {\"type\": \"property\", \"typeValue\": \"og:url\", \"content\": \"https://www.apple.com/it/shop/refurbished/homepod\"}, \"even\": false, \"position\": 6, \"first\": false, \"last\": false}, {\"index\": 6, \"value\": {\"type\": \"property\", \"typeValue\": \"og:description\", \"content\": \"Acquista un HomePod ricondizionato certificato Apple con un anno di garanzia.\"}, \"even\": true, \"position\": 7, \"first\": false, \"last\": false}, {\"index\": 7, \"value\": {\"type\": \"property\", \"typeValue\": \"og:image\", \"content\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-homepod-og-202408?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1721055081562\"}, \"even\": false, \"position\": 8, \"first\": false, \"last\": false}, {\"index\": 8, \"value\": {\"type\": \"property\", \"typeValue\": \"og:site_name\", \"content\": \"Apple (IT)\"}, \"even\": true, \"position\": 9, \"first\": false, \"last\": false}, {\"index\": 9, \"value\": {\"type\": \"name\", \"typeValue\": \"twitter:site\", \"content\": \"@apple\"}, \"even\": false, \"position\": 10, \"first\": false, \"last\": true}], \"size\": 10}, \"microdataList\": [\"{\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"BreadcrumbList\\\",\\\"itemListElement\\\":[{\\\"@type\\\":\\\"ListItem\\\",\\\"position\\\":\\\"1\\\",\\\"name\\\":\\\"HomePod ricondizionati\\\"}]}\"]}}}"
-    }
-   ]
+   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods 4 MagSafe Tipo di accessorio Compatibilità 1 filters active Marca Colore Materiale Solo da Apple Ripristina filtri Ordina per: Primo piano Precedente Immagine - Cavo di ricarica da USB‑C a USB‑C Pro 3 di Zens Avanti Immagine - Cavo di ricarica da USB‑C a USB‑C Pro 3 di Zens Solo online Cavo di ricarica da USB‑C a USB‑C Pro 3 di Zens € 109,95 Precedente Immagine - Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo Avanti Immagine - Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo € 99,95 Precedente Immagine - Kit da viaggio Daily di Nimble Avanti Immagine - Kit da viaggio Daily di Nimble Solo da Apple Kit da viaggio Daily di Nimble € 109,95 Precedente Immagine - Caricabatterie portatile wireless Champ 10k di Nimble Avanti Immagine - Caricabatterie portatile wireless Champ 10k di Nimble Caricabatterie portatile wireless Champ 10k di Nimble € 74,95 Accessori Acquista per prodotto iPhone iPad Mac Apple Watch AirPods AirTag Home Beats Cerca per categoria Cuffie e altoparlanti Software Dischi rigidi e archiviazione Creazione di contenuti Accessori per la domotica Salute e benessere Collezione (RED) Accessori per l’ufficio Caricabatterie e adattatori Mouse e tastiere Giochi Custodie e protezioni Scopri altri accessori Tutto per l’università Nuovi arrivi Creati da Apple Accessibilità Un finanziamento "
   }
  ],
  "watchlist": {
   "missing_before": [
    "AirPods 4",
-   "AirPods 4 ANC",
-   "HomePod"
+   "AirPods 4 ANC"
   ],
   "sitemaps": [
    "https://www.apple.com/be-fr/shop/sitemap-index.xml",
@@ -1053,26 +994,23 @@
    "https://www.apple.com/it/shop/sitemaps/watchpdp.xml",
    "https://www.apple.com/shop/sitemap.xml"
   ],
-  "sitemap_urls": 10823,
+  "sitemap_urls": 10802,
   "visit": [
    "https://www.apple.com/it/shop/accessories/all/gifts/airpods-4",
-   "https://www.apple.com/it/shop/accessories/all/magsafe/airpods-4",
-   "https://www.apple.com/it/shop/buy-homepod/homepod",
-   "https://www.apple.com/it/shop/refurbished/homepod"
+   "https://www.apple.com/it/shop/accessories/all/magsafe/airpods-4"
   ]
  },
  "raw_names": [
-  "Adattatore dati + ricarica USB‑C Connect di Belkin | 49.95 | jsonld",
   "AirPods Pro 3 | 249.0 | jsonld",
   "AirPods 5 con custodia di ricarica wireless | 169.0 | jsonld",
   "AirPods 5 | 149.0 | jsonld",
-  "AirPods Max 2 - Mezzanotte | 579.0 | jsonld",
+  "AirPods Max 2 - Argento (RED) | 579.0 | jsonld",
+  "AirPods Pro 3 con laccetto da polso (RED) | 269.0 | jsonld",
   "Apple Watch Hermès Series 12 | 1609.0 | dom-price",
   "Apple Watch SE 3 | 279.0 | dom-price",
   "Apple Watch SE 3 | 279.0 | jsonld",
   "Apple Watch Series 12 | 459.0 | dom-price",
   "Apple Watch Series 12 | 459.0 | jsonld",
-  "Apple Watch Ultra 4 | 909.0 | dom-from",
   "Apple | 1019.0 | apple-bootstrap",
   "Apple | 1029.0 | apple-bootstrap",
   "Apple | 1059.0 | apple-bootstrap",
@@ -1140,7 +1078,6 @@
   "Apple | 959.0 | apple-bootstrap",
   "Apple | 989.0 | apple-bootstrap",
   "Apple Watch Hermès‏ | 1609.0 | jsonld",
-  "Apple Watch Ultra 4 | 909.0 | jsonld",
   "Batteria esterna UltraCharge Pro 20K con cavo integrato di Belkin | 79.95 | jsonld",
   "Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo | 99.95 | jsonld",
   "Beats Flex – Auricolari wireless per un ascolto non stop – Azzurro ete | 89.95 | jsonld",
@@ -1162,14 +1099,12 @@
   "Custodia EvoClear di Tech21 per AirPods 5 - Trasparente | 34.95 | jsonld",
   "EarPods (USB‑C) | 19.0 | jsonld",
   "EarPods (connettore Lightning) | 19.0 | jsonld",
-  "HomePod | 169.0 | dom-price",
-  "HomePod | 399.0 | jsonld",
-  "HomePod mini 2 - Verde | 169.0 | jsonld",
+  "HomePod - Mezzanotte | 399.0 | jsonld",
+  "HomePod mini 2 (RED) - Rosso | 169.0 | jsonld",
   "Kit cuscinetti Beats 360 - Cuscinetti in performance knit per padiglio | 59.95 | jsonld",
   "Kit cuscinetti Beats 360 - Cuscinetti in tessuto UltraPlush per padigl | 59.95 | jsonld",
   "Kit da viaggio Daily di Nimble | 109.95 | jsonld",
   "Kit di pulizia Belkin per AirPods | 14.95 | jsonld",
-  "Laccetto di Tech21 (confezione da 2) | 19.95 | jsonld",
   "Powerbeats Pro 2 – Auricolari ad alte prestazioni – Arancione elettric | 299.95 | jsonld",
   "Powerbeats Fit — Auricolari wireless per l’allenamento con aderenza pe | 229.95 | jsonld",
   "Sistema caricabatterie/batteria Powerstack di Nimble | 99.95 | jsonld",
