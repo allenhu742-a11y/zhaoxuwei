@@ -8,11 +8,11 @@
    "final_url": "https://www.oppo.com/fr/accessories/",
    "title": "Accessoires | OPPO France",
    "json_urls": [
-    "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/basicdata/web/store/list?storeViewCode=fr",
     "https://www.oppo.com/api/country?",
-    "https://www.oppo.com/content/dam/oppo_com/content-fragment/common/site-language-tip.json?v=1796406765388?",
-    "https://par-sow-cms.oppo.com/oppo-api/token/v1/check",
+    "https://www.oppo.com/content/dam/oppo_com/content-fragment/common/site-language-tip.json?v=1796431069780?",
+    "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/basicdata/web/store/list?storeViewCode=fr",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/trade/cart/fetch",
+    "https://par-sow-cms.oppo.com/oppo-api/token/v1/check",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/product/page/list/price",
     "https://cm.teads.tv/v2/advertiser?referer=https%3A%2F%2Fwww.oppo.com%2Ffr%2Faccessories%2F&tag_version=8.17.13_1896cc7&buyer_pixel_id=2534&gtm_consent=true&has_",
     "https://insight.adsrvr.org/track/realtimeconversion",
@@ -50,6 +50,9 @@
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/trade/cart/fetch",
     "https://par-sow-cms.oppo.com/oppo-api/token/v1/check",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/media/file/public/fetchImageAltBySource",
+    "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/product/page/list/price",
+    "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/product/page/list/price",
+    "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/product/page/list/price",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/amp/query/activity/engine/notifyme",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/amp/query/activity/engine/notifyme",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/amp/query/activity/engine/notifyme",
@@ -58,13 +61,11 @@
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/product/page/list/price",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/product/page/list/price",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/product/page/list/price",
-    "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/product/page/list/price",
-    "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/product/page/list/price",
-    "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/product/page/list/price",
-    "https://opsg-statics-eu.heytapimg.com/static-data/store-config/fr/config.json?t=1796406784299",
+    "https://oppofr.sjv.io/xc/6436185/3122667/38995",
+    "https://opsg-statics-eu.heytapimg.com/static-data/store-config/fr/config.json?t=1796431088479",
+    "https://opsg-gateway-eu.oppo.com/v2/api/rest/media/file/public/fetchImageAlt",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/user/guide/action/upload",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/media/file/public/fetchImageAlt",
-    "https://oppofr.sjv.io/xc/6436185/3122667/38995",
     "https://opsg-gateway-eu.oppo.com/v2/api/rest/media/file/public/createImageAlt"
    ],
    "links": [
@@ -100,7 +101,7 @@
     "https://par-sow-cms.oppo.com/oppo-api/token/v1/check",
     "https://insight.adsrvr.org/track/realtimeconversion",
     "https://insight.adsrvr.org/track/realtimeconversion",
-    "https://www.oppo.com/content/dam/oppo_com/statics/cookie/cookies.json?t=1796403600000"
+    "https://www.oppo.com/content/dam/oppo_com/statics/cookie/cookies.json?t=1796428800000"
    ],
    "links": [
     "https://www.oppo.com/fr/accessories/enco-x3i/",
@@ -113,7 +114,7 @@
    "json_samples": [
     {
      "url": "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/trade/cart/fetch",
-     "body": "{\"success\": true, \"data\": null, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"4e68bcf573d182280e5bed800c18b1ed-229\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
+     "body": "{\"success\": true, \"data\": null, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"cfdc649154a5818f20193a7c7603e606-39\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
     },
     {
      "url": "https://opsg-gateway-eu.oppo.com/v2/api/rest/mall/basicdata/web/store/list?storeViewCode=fr",
@@ -121,10 +122,10 @@
     },
     {
      "url": "https://par-sow-cms.oppo.com/oppo-api/token/v1/check",
-     "body": "{\"msg\": \"Login fail\", \"code\": \"40302\", \"data\": {\"codeChallenge\": \"dc9d653fec9fbbd3f4494fd4f8ff50d0413162a14ecfd5a2279a7b60880b5f1b\"}}"
+     "body": "{\"msg\": \"Login fail\", \"code\": \"40302\", \"data\": {\"codeChallenge\": \"365c1dd87b9eac2b9ecdf4f1fcec9c7d62b9ab70c1bcd2c1a9153aedf0a6bb2b\"}}"
     },
     {
-     "url": "https://www.oppo.com/content/dam/oppo_com/statics/cookie/cookies.json?t=1796403600000",
+     "url": "https://www.oppo.com/content/dam/oppo_com/statics/cookie/cookies.json?t=1796428800000",
      "body": "{\"columnOrder\": [\"cookie\", \"name\", \"domain\", \"purpose\", \"validity\"], \"columns\": {\"cookie\": \"Cookie type\", \"name\": \"Name\", \"domain\": \"Domain\", \"purpose\": \"Purpose\", \"validity\": \"Validity Period\"}, \"rows\": [{\"cookie\": \"Essential\", \"name\": \"frontend\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"1 days\"}, {\"cookie\": \"Essential\", \"name\": \"heytap_authorized\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"15 days\"}, {\"cookie\": \"Essential\", \"name\": \"HEYTAPID\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"15 days\"}, {\"cookie\": \"Essential\", \"name\": \"ssoid\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"15 days\"}, {\"cookie\": \"Essential\", \"name\": \"username\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"15 days\"}, {\"cookie\": \"Essential\", \"name\": \"avatar\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"15 days\"}, {\"cookie\": \"Essential\", \"name\": \"createtime\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"15 days\"}, {\"cookie\": \"Essential\", \"name\": \"memberLevel\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"15 days\"}, {\"cookie\": \"Essential\", \"name\": \"memberInfo\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"15 days\"}, {\"cookie\": \"Essential\", \"name\": \"encryptId\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"15 days\"}, {\"cookie\": \"Essential\", \"name\": \"acIdAuthSession\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"1 days\"}, {\"cookie\": \"Essential\", \"name\": \"codeVerifier\", \"domain\": \".oppo.com\", \"purpose\": \"Used for backend interface processing of user sessions\", \"validity\": \"Session\"}, {\"cookie\": \"Essential\", \"name\": \"cookiesaccepted\", \"domain\": \"www.oppo.com\", \"purpose\": \"Used to remember the choice of the user\", \"validity\": \"90 days\"}, {\"cookie\": \"Essential\", \"name\": \"g8vtl5_cmapi_cookie_privacy\", \"domain\": \".oppo.com\", \"purpose\": \"Used to remember how the user accepte cookies\", \"validity\": \"395 days\"}, {\"cookie\": \"Essential\", \"nam"
     }
    ]
