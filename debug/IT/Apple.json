@@ -9,9 +9,9 @@
    "title": "Acquista iPhone - Apple (IT)",
    "json_urls": [
     "https://www.apple.com/it/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/shop/shld/work/v3/q?jr=30",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/it/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true"
    ],
    "links": [
@@ -43,16 +43,16 @@
      "body": "{\"items\": 0, \"ttl\": 180, \"api\": {\"flyout\": \"/%5Bstorefront%5D/shop/bag/flyout\", \"addToBag\": \"/%5Bstorefront%5D/shop/bag/add?product=%5Bpart%5D\"}}"
     },
     {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
+     "body": "{\"id\": \"UNOG4GL1Teu_Rr3I5kgsVg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+    },
+    {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"88282aa5\", \"title\": \"Link rapidi\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"2373c842\", \"text\": \"Trova uno store\", \"url\": \"/it/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"ec7d9cb9\", \"text\": \"Stato degli ordini\", \"url\": \"/it/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"d41ef62d\", \"text\": \"Apple Trade In\", \"url\": \"/it/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"774a30ac\", \"text\": \"Finanziamenti\", \"url\": \"/it/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"fa5fe1d4\", \"text\": \"Setup personale\", \"url\": \"/it/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"6b3ab6e5\", \"title\": \"Acquista sugli store dedicati\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"f03dfdfa\", \"text\": \"Ricondizionati certificati\", \"url\": \"/it/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"eeb4c51a\", \"text\": \"Istruzione\", \"url\": \"/it/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"e5f12dbd\", \"text\": \"Business\", \"url\": \"/it/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"a6ac4cfa\", \"title\": \"Acquista\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"dd17a610\", \"text\": \"Acquista i tuoi regali\", \"url\": \"/it/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"32ea423e\", \"text\": \"Mac\", \"url\": \"/it/shop/goto/buy_mac\", \"an"
     },
     {
      "url": "https://www.apple.com/shop/shld/work/v3/q?jr=30",
-     "body": "{\"signature\": \"13d19480b5407d1b6bbee8821c208e4f110a239ee0374b1951596eef89d3ae45\", \"salt\": \"393c07651112cda343193fa59b178e1e43906a0abd765cf720d525f4a8c48a8a3ad7fa017242b22541b221899d976418\", \"timeout\": 3000, \"challenge_version\": 3, \"X\": \"49d02d7c4787247adba6527c55e73e40b0e8859d9f304bccd31ad559361cd463\", \"challenge\": \"f0c83a738d37a6b665b8614cd70977088fd5ea926aec3a59847005a322e7b2ba80be8f9885adde326f5b76aa1233a7ac\", \"algorithm\": \"SHA-384\", \"t\": 1796512890.32}"
-    },
-    {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"BNnCxCZwSLGJyE_YVOYZcw\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"X\": \"f8361535deeda1cbefab83ac9f079a60427bb9f57fe5417e8dbb3ac9481e0243\", \"algorithm\": \"SHA-384\", \"challenge_version\": 3, \"timeout\": 3000, \"challenge\": \"52b6c05dd21355f8585d5fbf8d38541cef2664005b0df90037edeb8f4cb0992bdb93f44e7492f7839a018c570d77f954\", \"t\": 1796599817.722, \"signature\": \"0d63661900f597c026b8cc709e085ccf982e07db38975a9cc4c9f600bd7be9ac\", \"salt\": \"84fd429b93e2ea81bf38bb0b66a15b3cdbde72cc6c47f167595ef49dabd361e8ecedf60c04a141ab31e5cc800fffc774\"}"
     }
    ]
   },
@@ -90,7 +90,7 @@
    "json_samples": [
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"BNnCxCZwSLGJyE_YVOYZcw\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"UNOG4GL1Teu_Rr3I5kgsVg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
@@ -135,7 +135,7 @@
    "json_samples": [
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"BNnCxCZwSLGJyE_YVOYZcw\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"UNOG4GL1Teu_Rr3I5kgsVg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
@@ -195,7 +195,7 @@
    "json_samples": [
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"BNnCxCZwSLGJyE_YVOYZcw\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"UNOG4GL1Teu_Rr3I5kgsVg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
@@ -220,7 +220,7 @@
    "json_samples": [
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-     "body": "{\"id\": \"BNnCxCZwSLGJyE_YVOYZcw\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"UNOG4GL1Teu_Rr3I5kgsVg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acquista i tuoi regali\", \"url\": \"https://www.apple.com/it/shop/goto/store\"}, {\"label\": \"Trova uno Store\", \"url\": \"https://www.apple.com/it/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/it/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/it/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/it/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
@@ -236,8 +236,8 @@
    "json_urls": [
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=d76ab42e37415204c6db2e94ac4f80bd59e46ef2f307211bef5eaa5099d06c119bb156327638c0149cd19c426f37187bab9eb9b7f56261fe9",
-    "https://www.apple.com/it/shop/favoritesx/fetch"
+    "https://www.apple.com/it/shop/favoritesx/fetch",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=ee46b2794a957d9527f64eca51b0ad3ed4a28af794d3080e5f26e23df0cdc6f5d15abcec4d0e3a97e65a30213e8f1b053a8012d3adc147196"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-duo",
@@ -287,8 +287,8 @@
    "json_urls": [
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=fc7c66c0fd2f022fd08671eee9d32caf9da8655a686df7c55034829627d206569732af4ecfd8903626eeb5955854437d6dcefafd39f65bc9d",
-    "https://www.apple.com/it/shop/favoritesx/fetch"
+    "https://www.apple.com/it/shop/favoritesx/fetch",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=8ab48651405ff9205c557547d62ab7ab199d0c6e1eeede1bf47b56f6a6ea5b0ea5efbe3d33b2e8856c966b1fb23c66ee7b6cf896b4b118d0a"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-18-pro",
@@ -341,8 +341,8 @@
    "json_urls": [
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=6a003399fa5ebb2830af99f2f92abc62221d8c61d29c47a9e8a75907d1dfcb5ec2b0a9bd78c7329c7bb42b96de3baa59c0f0442d295575487"
+    "https://www.apple.com/it/shop/sba/d/init?fnode=4fe5a107254a6727680d561ce15192daef80d0a3ba6f66a4d6b205b953aabdc1a9698449fda002073858c0b5e1cb7c82c2c7d50bca03bdb4b",
+    "https://www.apple.com/it/shop/favoritesx/fetch"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-air",
@@ -395,8 +395,8 @@
    "json_urls": [
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=e4a4b0ddaf07518a07428a76a144758e076748bd190da22408172664398c09a24e8f8c48181836f91cfbca5050ef67e7a0287588b46df57dc",
-    "https://www.apple.com/it/shop/favoritesx/fetch"
+    "https://www.apple.com/it/shop/favoritesx/fetch",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=1e3b5e448f54e492afc125dd06206b8d028b0d44ec8c3431f4cfd771660c9a7306c06bb0594723643f78f23510a21c60ab662a6cb6b6ac9dc"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-17",
@@ -447,7 +447,7 @@
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=322395c2c47bfd07b6f3c4bda9c16524fb4d2e9bd24bd9fa53a7b14ef51f3ba1d8fa3581b08fa3b5a35224ce01c8a075207e4c06d6e86ab34"
+    "https://www.apple.com/it/shop/sba/d/init?fnode=4a561f517c88593a70671754965e07b7ee23818dc71bbf2747e312d9f4c9b1ab862159cd4bab3cc060643b120813123b5d7a429a6960cdad6"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-iphone/iphone-17e",
@@ -494,8 +494,7 @@
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=ea9353cbb7077bedfd15c6dde2a4312e7cfd6556bed12d49d189e6514c3c69b9ba06b52d6a0fc5e07535b89140181d5f431cbe540b6a7cd3b",
-    "https://www.apple.com/it/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=df4d3d91dfdfb1cac685d1a17958ceb9ba0cf7f95303bb0ab4c59950135c92577ca79121aca7d497fefd3b63427865bec23be1f57bf687552",
     "https://www.apple.com/it/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch"
    ],
    "links": [
@@ -537,7 +536,7 @@
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=dce8377bd2fcd9d3b55e5293f230ae5ede2730d3c520a4bb77fe1c9d8737701139bdf3f3167925fb812c27d2254793449c6f7dac14e34a28c",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=7cbbb03fa03300cc5584f60a44e97b859c5bd607487fe69306da3cda2312b12b59f25558b109fcda1ad236b8200b5b7509a73fd910fe48114",
     "https://www.apple.com/it/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -591,7 +590,7 @@
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=1352e243f9bb22af55cc1f4e56385c24a560db35756dc648fd4f70548201147e62754011e5ef5fcb662b5f34c2c9c9df0ea1428b7e09b0ad6",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=ea4ff2ecc2f7aac0922839ad3592720735f523fb288932e0899357d5a1ee6fa37e8937d485bd4f43cc6266eea0790ce4513e644d3dfdb029b",
     "https://www.apple.com/it/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -645,7 +644,7 @@
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=464fed3c9ed54c5fede7e685bd60dee6b21050234ccf6702c1b077d31abe0bd4db912b994cbdbb1fd7a0db04adfd459b369b3ee0466c60739"
+    "https://www.apple.com/it/shop/sba/d/init?fnode=f90a126b7d19dd6b2608aecbf7924dc1df0da0116374499267dd0f06a453db974366bce555005b273e692d8c689dfbfa1e39bcab94a102340"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-ipad/ipad",
@@ -698,7 +697,7 @@
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=9c507f886736d7c11547e7b31e949d555d861080af3fea27b1c2402cefca4a8e2bdc3a11e1e9e6af5b617669199c0145a698e7ebe1e982cb3",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=f614a934af6bc2e088a468729469b7170ad3301cf37a2f9aad7cb52ec5c4ead2b9babcfc1228aabb8d0f415eacee2552d473370cc9f253601",
     "https://www.apple.com/it/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -746,7 +745,7 @@
    "json_urls": [
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=e9da414d14fdbbc075c0c9e92a95eaa04d69fcf112c664479075ba7fe5f0442591017a94992eda705021bb57ffa85d423b2cc5b6e4c0eae77",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=0fb02fc4c568c32322712ae366c20116c743ee6c0c4d5b32e3f906aa96357fe078e56f6ac99640f98a2d7fcc176f7028153fa9ee7462a6336",
     "https://www.apple.com/it/shop/favoritesx/fetch"
    ],
    "links": [
@@ -779,7 +778,7 @@
    "json_urls": [
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=b66a455329f24ef0232b36f0de9c073a9e9bf3aa85340765f5e24a6ad1043655378bbe1188fc8311b883e1b1bafeb6d2077c9547ba0d5c22c",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=54ac317078ae989fb20cc2ab0d0e471df1c6a9976c783260c4830a2927d2bd5214931b2b0030ee7e28bcb12d5f787c9c554efc886e150ab18",
     "https://www.apple.com/it/shop/favoritesx/fetch"
    ],
    "links": [
@@ -812,7 +811,7 @@
    "json_urls": [
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/it/shop/sba/d/init?fnode=83782af728b62bec5b7e8251d4b46c9d6511ce43a92e9c007c589fb381febc3cb9b96098e32d5f65442c459070bb184f208fd50d7b84b6b0a",
+    "https://www.apple.com/it/shop/sba/d/init?fnode=d5145389ce5a912f5fa0c30f2995a84b58b03610bd43990bcf233e5b10956c1660c4b947a418c336391fce8609be5520112cde60ad601fbea",
     "https://www.apple.com/it/shop/favoritesx/fetch"
    ],
    "links": [
@@ -872,8 +871,8 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
     "https://www.apple.com/it/shop/favoritesx/fetch",
     "https://www.apple.com/it/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3&step=select&product=MFHP4ZM%2FA",
-    "https://www.apple.com/it/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3&step=select&product=MFHP4ZM%2FA&ao.applecareprotectionplan=none",
-    "https://www.apple.com/it/shop/engrave/json?product=MFHP4ZM%2FA"
+    "https://www.apple.com/it/shop/engrave/json?product=MFHP4ZM%2FA",
+    "https://www.apple.com/it/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3&step=select&product=MFHP4ZM%2FA&ao.applecareprotectionplan=none"
    ],
    "links": [
     "https://www.apple.com/it/shop/buy-airpods/airpods-pro-3"
@@ -893,137 +892,16 @@
     "jsonld": 1
    },
    "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods Pro 3 Panoramica Specifiche Acquista gli AirPods Pro 3 Consegna gratuita in un giorno 3 mesi gratis di Apple Fitness+ e Apple Music con i tuoi AirPods Pro 3 Nota ∆, + Restituisci con calma e gratuitamente fino al 20/01 Chiedici una mano. Chatta ora (Si apre in una nuova finestra) o chiamaci: 800 554 533. Incisione gratuita Acquista gli AirPods Pro 3 Gli auricolari con la migliore cancellazione attiva del rumore al mondo, Nota ¹ ora con rilevamento della frequenza cardiaca Nota ² e fino a 8 ore di autonomia. Nota ¹¹ Incisione gratuita Aggiungi incisione Crea un’incisione con emoji, nomi, lettere e numeri per rendere unici i tuoi AirPods Pro 3. È gratis, e la spedizione resta sempre veloce. Gratis Nessuna incisione AirPods Pro 3 Aggiungi AppleCare+ AppleCare+ per le cuffie € 39,00o€ 3,25 al mese per 12 mesi, TAN fisso 0% Nota ※ Fino a due anni di assistenza tecnica aggiuntiva e un numero illimitato di interventi di riparazione per danni accidentali Nota ‡ Aggiungi AppleCare+ per le cuffie Premio di assicurazione comprensivo di tasse al 21,25% € 249,00 o Finanziamento con Findomestic € 22,01 al mese per 12 mesi, TAN fisso 11,02% Nota ※ Totale dovuto: € 264,12 Scopri di più sul finanziamento flessibile Continua Ti serve ancora un attimo? Puoi conservare tutte le opzioni selezionate e tenere in memoria questo dispositivo nella sezione “I tuoi articoli salvati”, torna quando "
-  },
-  {
-   "url": "https://www.apple.com/it/shop/accessories/all/gifts/airpods-4",
-   "status": 200,
-   "final_url": "https://www.apple.com/it/shop/accessories/all/gifts/airpods-4",
-   "title": "AirPods 4 - Scelte di stagione - Tutti gli accessori - Apple (IT)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "€ 34,95",
-    "€ 34,95",
-    "€ 99,95",
-    "€ 99,95",
-    "€ 79,95",
-    "€ 79,95",
-    "€ 69,95",
-    "€ 69,95"
-   ],
-   "items_by_source": {
-    "jsonld": 4
-   },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods 4 Scelte di stagione Tipo di accessorio Compatibilità 1 filters active Marca Ripristina filtri Ordina per: Primo piano Precedente Immagine - Custodia EvoClear di Tech21 per AirPods 5 - Trasparente Avanti Immagine - Custodia EvoClear di Tech21 per AirPods 5 - Trasparente Custodia EvoClear di Tech21 per AirPods 5 - Trasparente € 34,95 Precedente Immagine - Sistema caricabatterie/batteria Powerstack di Nimble Avanti Immagine - Sistema caricabatterie/batteria Powerstack di Nimble Novità Sistema caricabatterie/batteria Powerstack di Nimble € 99,95 Solo da Apple Batteria esterna UltraCharge Pro 20K con cavo integrato di Belkin € 79,95 Precedente Immagine - Caricabatterie portatile SharePower di Nimble Avanti Immagine - Caricabatterie portatile SharePower di Nimble Caricabatterie portatile SharePower di Nimble € 69,95 Accessori Acquista per prodotto iPhone iPad Mac Apple Watch AirPods AirTag Home Beats Cerca per categoria Accessori per l’ufficio Dischi rigidi e archiviazione Giochi Creazione di contenuti Software Mouse e tastiere Collezione (RED) Custodie e protezioni Cuffie e altoparlanti Caricabatterie e adattatori Salute e benessere Accessori per la domotica Scopri altri accessori Tutto per l’università Nuovi arrivi Creati da Apple Accessibilità Un finanziamento è un impegno che occorre onorare. Verifica la tua capacità di rimborsare il prestito prima di sottoscrivere un finanziamento. M"
-  },
-  {
-   "url": "https://www.apple.com/it/shop/accessories/all/magsafe/airpods-4",
-   "status": 200,
-   "final_url": "https://www.apple.com/it/shop/accessories/all/magsafe/airpods-4",
-   "title": "AirPods 4 - MagSafe - Tutti gli accessori - Apple (IT)",
-   "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "€ 109,95",
-    "€ 109,95",
-    "€ 99,95",
-    "€ 99,95",
-    "€ 74,95",
-    "€ 74,95",
-    "€ 109,95",
-    "€ 109,95"
-   ],
-   "items_by_source": {
-    "jsonld": 4
-   },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods 4 MagSafe Tipo di accessorio Compatibilità 1 filters active Marca Colore Materiale Solo da Apple Ripristina filtri Ordina per: Primo piano Precedente Immagine - Cavo di ricarica da USB‑C a USB‑C Pro 3 di Zens Avanti Immagine - Cavo di ricarica da USB‑C a USB‑C Pro 3 di Zens Solo online Cavo di ricarica da USB‑C a USB‑C Pro 3 di Zens € 109,95 Precedente Immagine - Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo Avanti Immagine - Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo € 99,95 Precedente Immagine - Caricabatterie portatile wireless Champ 10k di Nimble Avanti Immagine - Caricabatterie portatile wireless Champ 10k di Nimble Caricabatterie portatile wireless Champ 10k di Nimble € 74,95 Precedente Immagine - Kit da viaggio Daily di Nimble Avanti Immagine - Kit da viaggio Daily di Nimble Solo da Apple Kit da viaggio Daily di Nimble € 109,95 Accessori Acquista per prodotto iPhone iPad Mac Apple Watch AirPods AirTag Home Beats Cerca per categoria Accessori per l’ufficio Dischi rigidi e archiviazione Giochi Creazione di contenuti Software Mouse e tastiere Collezione (RED) Custodie e protezioni Cuffie e altoparlanti Caricabatterie e adattatori Salute e benessere Accessori per la domotica Scopri altri accessori Tutto per l’università Nuovi arrivi Creati da Apple Accessibilità Un finanziamento "
-  },
-  {
-   "url": "https://www.apple.com/it/shop/accessories/all/gifts/airpods-pro-2",
-   "status": 200,
-   "final_url": "https://www.apple.com/it/shop/accessories/all/gifts/airpods-pro-2",
-   "title": "AirPods Pro 2 - Scelte di stagione - Tutti gli accessori - Apple (IT)",
-   "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "€ 99,95",
-    "€ 99,95",
-    "€ 34,95",
-    "€ 34,95",
-    "€ 79,95",
-    "€ 79,95",
-    "€ 69,95",
-    "€ 69,95",
-    "€ 59,95",
-    "€ 59,95"
-   ],
-   "items_by_source": {
-    "jsonld": 10
-   },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods Pro 2 Scelte di stagione Tipo di accessorio Compatibilità 1 filters active Marca Ripristina filtri Ordina per: Primo piano Precedente Immagine - Sistema caricabatterie/batteria Powerstack di Nimble Avanti Immagine - Sistema caricabatterie/batteria Powerstack di Nimble Novità Sistema caricabatterie/batteria Powerstack di Nimble € 99,95 Precedente Immagine - Caricabatterie rapido magnetico WatchIt Keychain di Scosche per Apple Watch - Bianco Avanti Immagine - Caricabatterie rapido magnetico WatchIt Keychain di Scosche per Apple Watch - Bianco Solo da Apple Caricabatterie rapido magnetico WatchIt Keychain di Scosche per Apple Watch - Bianco € 34,95 Solo da Apple Batteria esterna UltraCharge Pro 20K con cavo integrato di Belkin € 79,95 Precedente Immagine - Caricabatterie portatile SharePower di Nimble Avanti Immagine - Caricabatterie portatile SharePower di Nimble Caricabatterie portatile SharePower di Nimble € 69,95 Precedente Immagine - Batteria esterna magnetica BoostCharge Slim 5K di Belkin con supporto Avanti Immagine - Batteria esterna magnetica BoostCharge Slim 5K di Belkin con supporto Solo da Apple Batteria esterna magnetica BoostCharge Slim 5K di Belkin con supporto € 59,95 Precedente Immagine - Caricabatterie da viaggio ButterFly SE USB‑C Qi2.2 2 in 1 di Twelve South Avanti Immagine - Caricabatterie da viaggio ButterFly SE USB‑C Qi2.2 2 in 1 di Twelve South Caricabatterie da "
-  },
-  {
-   "url": "https://www.apple.com/it/shop/accessories/all/magsafe/airpods-pro-2",
-   "status": 200,
-   "final_url": "https://www.apple.com/it/shop/accessories/all/magsafe/airpods-pro-2",
-   "title": "AirPods Pro 2 - MagSafe - Tutti gli accessori - Apple (IT)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=it_IT",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=it_IT"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "€ 49,00",
-    "€ 49,00",
-    "€ 59,00",
-    "€ 59,00",
-    "€ 49,95",
-    "€ 49,95",
-    "€ 34,95",
-    "€ 34,95",
-    "€ 59,95",
-    "€ 59,95"
-   ],
-   "items_by_source": {
-    "jsonld": 25
-   },
-   "text_sample": "Apple Store Mac iPad iPhone Watch AirPods Casa Intrattenimento Accessori Supporto 0 + AirPods Pro 2 MagSafe Tipo di accessorio Compatibilità 1 filters active Marca Colore Materiale Solo da Apple Ripristina filtri Ordina per: Primo piano Precedente Immagine - Caricabatterie MagSafe (1 m) Avanti Immagine - Caricabatterie MagSafe (1 m) Caricabatterie MagSafe (1 m) € 49,00 Precedente Immagine - Caricabatterie MagSafe (2 m) Avanti Immagine - Caricabatterie MagSafe (2 m) Caricabatterie MagSafe (2 m) € 59,00 Precedente Immagine - Caricabatterie PowerBug Qi2.2 di Twelve South Avanti Immagine - Caricabatterie PowerBug Qi2.2 di Twelve South Caricabatterie PowerBug Qi2.2 di Twelve South € 49,95 Precedente Immagine - Caricabatterie rapido magnetico WatchIt Keychain di Scosche per Apple Watch - Bianco Avanti Immagine - Caricabatterie rapido magnetico WatchIt Keychain di Scosche per Apple Watch - Bianco Solo da Apple Caricabatterie rapido magnetico WatchIt Keychain di Scosche per Apple Watch - Bianco € 34,95 Precedente Immagine - Batteria esterna magnetica BoostCharge Slim 5K di Belkin con supporto Avanti Immagine - Batteria esterna magnetica BoostCharge Slim 5K di Belkin con supporto Solo da Apple Batteria esterna magnetica BoostCharge Slim 5K di Belkin con supporto € 59,95 Precedente Immagine - Forté di Twelve South per alimentatore MagSafe Avanti Immagine - Forté di Twelve South per alimentatore MagSafe Solo da Apple Forté di Twelve South per alimentatore MagSafe € 54,95 Precedente Imma"
   }
  ],
  "watchlist": {
   "missing_before": [
    "AirPods 4",
-   "AirPods 4 ANC",
-   "AirPods Pro 2"
+   "AirPods 4 ANC"
   ],
   "sitemaps": [
    "https://www.apple.com/be-fr/shop/sitemap-index.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/browse.xml",
    "https://www.apple.com/be-fr/shop/sitemaps/buy.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/campaign.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/category.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/filtercategory.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/grid.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/help.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/home.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/product.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/refurbished.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/segment.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/splitter.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/watchpdp.xml",
    "https://www.apple.com/be-nl/shop/sitemap-index.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/browse.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/buy.xml",
@@ -1039,28 +917,34 @@
    "https://www.apple.com/be-nl/shop/sitemaps/splitter.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/watchpdp.xml",
    "https://www.apple.com/ch-de/shop/sitemap-index.xml",
-   "https://www.apple.com/ch-de/shop/sitemaps/browse.xml",
-   "https://www.apple.com/ch-de/shop/sitemaps/buy.xml",
-   "https://www.apple.com/ch-de/shop/sitemaps/product.xml",
+   "https://www.apple.com/ch-de/shop/sitemaps/filtercategory.xml",
+   "https://www.apple.com/ch-de/shop/sitemaps/help.xml",
+   "https://www.apple.com/ch-fr/shop/sitemap-index.xml",
+   "https://www.apple.com/ch-fr/shop/sitemaps/help.xml",
+   "https://www.apple.com/ch-fr/shop/sitemaps/home.xml",
+   "https://www.apple.com/ch-fr/shop/sitemaps/product.xml",
+   "https://www.apple.com/ch-fr/shop/sitemaps/refurbished.xml",
+   "https://www.apple.com/hk-zh/shop/sitemap-index.xml",
+   "https://www.apple.com/hk-zh/shop/sitemaps/buy.xml",
+   "https://www.apple.com/hk-zh/shop/sitemaps/category.xml",
+   "https://www.apple.com/hk-zh/shop/sitemaps/grid.xml",
+   "https://www.apple.com/hk-zh/shop/sitemaps/refurbished.xml",
+   "https://www.apple.com/hk-zh/shop/sitemaps/segment.xml",
    "https://www.apple.com/it/shop/sitemap-index.xml",
-   "https://www.apple.com/it/shop/sitemaps/browse.xml",
-   "https://www.apple.com/it/shop/sitemaps/buy.xml",
-   "https://www.apple.com/it/shop/sitemaps/filtercategory.xml",
+   "https://www.apple.com/it/shop/sitemaps/campaign.xml",
+   "https://www.apple.com/it/shop/sitemaps/help.xml",
    "https://www.apple.com/it/shop/sitemaps/product.xml",
-   "https://www.apple.com/it/shop/sitemaps/segment.xml",
-   "https://www.apple.com/it/shop/sitemaps/splitter.xml",
+   "https://www.apple.com/sa-ar/shop/sitemap-index.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/campaign.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/product.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/segment.xml",
+   "https://www.apple.com/sa-en/shop/sitemap-index.xml",
    "https://www.apple.com/shop/sitemap.xml"
   ],
-  "sitemap_urls": 8402,
-  "visit": [
-   "https://www.apple.com/it/shop/accessories/all/gifts/airpods-4",
-   "https://www.apple.com/it/shop/accessories/all/magsafe/airpods-4",
-   "https://www.apple.com/it/shop/accessories/all/gifts/airpods-pro-2",
-   "https://www.apple.com/it/shop/accessories/all/magsafe/airpods-pro-2"
-  ]
+  "sitemap_urls": 1298,
+  "visit": []
  },
  "raw_names": [
-  "Adattatore dati + ricarica USB‑C Connect di Belkin | 49.95 | jsonld",
   "AirPods Pro 3 | 249.0 | jsonld",
   "AirPods 5 con custodia di ricarica wireless | 169.0 | jsonld",
   "AirPods 5 | 149.0 | jsonld",
@@ -1138,56 +1022,29 @@
   "Apple | 959.0 | apple-bootstrap",
   "Apple | 989.0 | apple-bootstrap",
   "Apple Watch Hermès‏ | 1609.0 | jsonld",
-  "Batteria esterna UltraCharge Pro 20K con cavo integrato di Belkin | 79.95 | jsonld",
-  "Batteria esterna magnetica BoostCharge Slim 5K di Belkin con supporto | 59.95 | jsonld",
-  "Batteria esterna magnetica BoostCharge Pro 10K di Belkin + cavo | 99.95 | jsonld",
   "Beats Flex – Auricolari wireless per un ascolto non stop – Azzurro ete | 89.95 | jsonld",
   "Beats Pill – Altoparlante Bluetooth® Wireless – Oro champagne | 169.95 | jsonld",
   "Beats Solo 4 – Cuffie on-ear wireless – Blu ardesia | 229.95 | jsonld",
   "Beats Solo Buds – Auricolari true wireless – Rosso trasparente | 89.95 | jsonld",
   "Beats Studio Buds + Auricolari true wireless con cancellazione del rum | 199.95 | jsonld",
-  "Caricabatterie BoostCharge magnetico e pieghevole 2 in 1 di Belkin | 79.95 | jsonld",
-  "Caricabatterie MagSafe (1 m) | 49.0 | jsonld",
-  "Caricabatterie MagSafe (2 m) | 59.0 | jsonld",
-  "Caricabatterie PowerBug Qi2.2 di Twelve South | 49.95 | jsonld",
-  "Caricabatterie da viaggio ButterFly SE USB‑C Qi2.2 2 in 1 di Twelve So | 74.95 | jsonld",
-  "Caricabatterie da viaggio Roam 3 in 1 di mophie | 129.95 | jsonld",
-  "Caricabatterie magnetico convertibile 2 in 1 UltraCharge Pro di Belkin | 149.95 | jsonld",
-  "Caricabatterie portatile SharePower di Nimble | 69.95 | jsonld",
-  "Caricabatterie portatile wireless Champ 10k di Nimble | 74.95 | jsonld",
-  "Caricabatterie rapido magnetico WatchIt Keychain di Scosche per Apple  | 34.95 | jsonld",
-  "Caricabatterie wireless 3 in 1 Podium di Nimble | 139.95 | jsonld",
-  "Caricabatterie wireless Fold 3 in 1 di Nimble | 159.95 | jsonld",
-  "Cavo di ricarica da USB‑C a USB‑C Pro 3 di Zens | 109.95 | jsonld",
-  "Cubo Qi2 3 in 1 di Anker - Bianco | 109.95 | jsonld",
   "Cuffie Beats Studio Pro Wireless – Caffè | 299.95 | jsonld",
   "Cuffie over-ear Beats 360 - Nuvola con cuscinetti in performance knit  | 349.95 | jsonld",
   "Cuscinetti per AirPods Max - Mezzanotte | 79.0 | jsonld",
+  "Cuscinetti per AirPods Pro 2 - Quattro paia | 14.0 | jsonld",
   "Cuscinetti per AirPods Pro 3 - Cinque paia | 15.0 | jsonld",
   "Cuscinetti per AirPods Pro 3 - Due paia (XXS) | 10.0 | jsonld",
   "Custodia EvoClear di Tech21 per AirPods Max | 49.95 | jsonld",
   "Custodia EvoClear di Tech21 per AirPods 5 - Trasparente | 34.95 | jsonld",
-  "Dock di ricarica wireless BOOST↑CHARGE™ PRO 2 in 1 di Belkin con MagSa | 129.95 | jsonld",
-  "Dock magnetico di ricarica UltraCharge Pro 3 in 1 di Belkin | 139.95 | jsonld",
-  "Doppio tappetino di ricarica magnetico BoostCharge di Belkin | 89.95 | jsonld",
   "EarPods (USB‑C) | 19.0 | jsonld",
   "EarPods (connettore Lightning) | 19.0 | jsonld",
-  "Forté di Twelve South per alimentatore MagSafe | 54.95 | jsonld",
   "HomePod - Mezzanotte | 399.0 | jsonld",
   "HomePod mini 2 (RED) - Rosso | 169.0 | jsonld",
   "Kit cuscinetti Beats 360 - Cuscinetti in performance knit per padiglio | 59.95 | jsonld",
   "Kit cuscinetti Beats 360 - Cuscinetti in tessuto UltraPlush per padigl | 59.95 | jsonld",
-  "Kit da viaggio Daily di Nimble | 109.95 | jsonld",
   "Kit di pulizia Belkin per AirPods | 14.95 | jsonld",
   "Laccetto di Tech21 (confezione da 2) | 19.95 | jsonld",
   "Powerbeats Pro 2 – Auricolari ad alte prestazioni – Arancione elettric | 299.95 | jsonld",
   "Powerbeats Fit — Auricolari wireless per l’allenamento con aderenza pe | 229.95 | jsonld",
-  "Sistema caricabatterie/batteria Powerstack di Nimble | 99.95 | jsonld",
-  "Supporto di ricarica magnetico BoostCharge Pro 3 in 1 di Belkin | 149.95 | jsonld",
-  "Supporto di ricarica wireless 3 in 1 HiRise 3 Deluxe di Twelve South - | 179.95 | jsonld",
-  "Supporto di ricarica wireless 3 in 1 di mophie | 129.95 | jsonld",
-  "Supporto di ricarica wireless 4 in 1 di mophie | 159.95 | jsonld",
-  "Tappetino di ricarica magnetico da viaggio BoostCharge Pro 2 in 1 di B | 139.95 | jsonld",
   "Trasmettitore Bluetooth AirFly Pro 2 Deluxe di Twelve South | 79.95 | jsonld",
   "Trasmettitore Bluetooth AirFly Pro 2 di Twelve South | 69.95 | jsonld",
   "iPad Air 11\" Wi‑Fi 128GB - Blu | 829.0 | jsonld",
