@@ -8,11 +8,11 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone",
    "title": "Acheter un iPhone - Apple (FR)",
    "json_urls": [
+    "https://www.apple.com/fr/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
-    "https://www.apple.com/shop/shld/work/v3/q?jr=30",
-    "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true"
+    "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true",
+    "https://www.apple.com/shop/shld/work/v3/q?jr=30"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-duo",
@@ -39,20 +39,20 @@
    "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez un iPhone à 0 % TAEG sur une durée maximale de 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊. En savoir plus Acheter un iPhone Contacter nos Spécialistes (s’ouvre dans une nouvelle fenêtre) Trouver un Apple Store (s’ouvre dans une nouvelle fenêtre) Tous les modèles La sélection iPhone Économisez Exclusivement chez Apple Configuration et Assistance L’expérience iPhone Tous les modèles sont là. Faites votre choix. NOUVEAU iPhone Duo - NOUVEAU Découvrir - iPhone Duo À partir de 2 339 € ou 97,46 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone Duo NOUVEAU iPhone 18 Pro et iPhone 18 Pro Max - NOUVEAU Découvrir - iPhone 18 Pro et iPhone 18 Pro Max À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone 18 Pro et iPhone 18 Pro Max iPhone Air Découvrir - iPhone Air À partir de 1 329 € ou 55,38 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone Air iPhone 17 Découvrir - iPhone 17 À partir de 1 119 € ou 46,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone 17 iPhone 17e Découvrir - iPhone 17e À partir de 869 € ou 36,21 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone 17e iPhone 16 Découvrir - iPhone 16 À ",
    "json_samples": [
     {
+     "url": "https://www.apple.com/fr/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
+     "body": "{\"items\": 0, \"ttl\": 180, \"api\": {\"flyout\": \"/%5Bstorefront%5D/shop/bag/flyout\", \"addToBag\": \"/%5Bstorefront%5D/shop/bag/add?product=%5Bpart%5D\"}}"
+    },
+    {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-     "body": "{\"id\": \"Cxp_LBunT0GdNzAKwDPXrQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"M5gQkYH1S4a12OT6WQQJ6g\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
-     "url": "https://www.apple.com/fr/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
-     "body": "{\"items\": 0, \"ttl\": 180, \"api\": {\"flyout\": \"/%5Bstorefront%5D/shop/bag/flyout\", \"addToBag\": \"/%5Bstorefront%5D/shop/bag/add?product=%5Bpart%5D\"}}"
-    },
-    {
-     "url": "https://www.apple.com/shop/shld/work/v3/q?jr=30",
-     "body": "{\"challenge\": \"fdfe25b7bf8ce13d6b0908c235da31b44c10adb930241a54b979d6954be723520f27776e529b7f2e2e3b7d6fb2e64e43\", \"challenge_version\": 3, \"timeout\": 3000, \"t\": 1796599816.391, \"signature\": \"248ea9088a878f39d813a4a7d13269e01052dfc1cbb947462731665729526283\", \"X\": \"311b3f7f93b19f8149642135118111353e86005d22109bd972a436de37f1f570\", \"algorithm\": \"SHA-384\", \"salt\": \"87bed910c58f6f05430b42d610e67c8b0f0c80fca0037b50fea8e90dd578004768ffb28d7cd79b92c81172537dad0591\"}"
+     "url": "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true",
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"enableDarkTheme\": false, \"familyTypes\": [{\"valuePropsContent\": {\"items\": [{\"index\": 0, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n    <div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n        \\n<svg width=\\\"21\\\" height=\\\"25\\\" viewBox=\\\"0 0 21 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m18.5 5h-16a2.5 2.5 0 0 0 -2.5 2.5v10a2.5 2.5 0 0 0 2.5 2.5h15.9958a2.5 2.5 0 0 0 2.5-2.5l.0042-10a2.5 2.5 0 0 0 -2.5-2.5zm-16 1h16a1.5017 1.5017 0 0 1 1.5 1.5v1.5h-19v-1.5a1.5017 1.5017 0 0 1 1.5-1.5zm15.9958 13h-15.9958a1.5017 1.5017 0 0 1 -1.5-1.5v-6.5h19v6.5a1.5053 1.5053 0 0 1 -1.5042 1.5zm-11.4958-5.0179v2.0358a.83.83 0 0 1 -.8.8571h-2.4a.83.83 0 0 1 -.8-.8571v-2.0358a.83.83 0 0 1 .8-.8571h2.4a.83.83 0 0 1 .8.8571z\\\" />\\n</svg>\\n    </div>\\n</div>\\n<div class=\\\"rf-digitalmat-valueprops-description\\\">\\n    <h3 class=\\\"rf-digitalmat-valueprops-header\\\">\\n        Financement.\\n    </h3>\\n    Options de paiement mensuel&nbsp;disponibles<as-footnote data-id=\\\"6f4ecf5aa7ceba6cee65f07185b66644\\\" data-assigned=\\\"false\\\"><sup data-autom=\\\"footnote-sub\\\" class=\\\"as-footnote\\\"><span class=\\\"visuallyhidden\\\">&nbsp;Note de bas de page&nbsp;</span></sup></as-footnote>.\\n</div>\", \"even\": true, \"position\": 1, \"first\": true, \"last\": false}, {\"index\": 1, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n\\t<div class=\\\"as-svgicon-container dd-color-blue-violet\\\">\\n\\t\\t\\n<svg width=\\\"19\\\" height=\\\"25\\\" viewBox=\\\"0 0 19 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m18 13.333v4.167c0 1.9297-1.57 3.5-3.4996 3.5h-10c-1.9297 0-3.5-1.5703-3.5-3.5v-1.9532h-.5476c-.3298 0-.4167-.2245-.2336-.4808l1.0259-1.4563c.1465-.2107.3663-.2062.5129 0l1.0259 1.4608c.1786.2518.0916.4763-.2336.4763h-.5503v1.9532c0 1.3789 1.1215 2.5 2.5004 2.5h10c1.3789 0 2.5-1.1211 2.5-2.5v-4.167c0-.2764.2236-.5.5-.5s.4996.2236.4996.5zm.5472-3.8798h-.5472v-1.9532c0-1.9297-1.57-3.5-3.4996-3.5h-10c-1.9297 0-3.5 1.5703-3.5 3.5v4.167c0 .2764.2236.5.5.5s.4996-.2236.4996-.5v-4.167c0-1.3789 1.1215-2.5 2.5004-2.5h10c1.3789 0 2.5 1.1211 2.5 2.5v1.9532h-.5507c-.3251 0-.4122.2245-.2336.4762l1.0259 1.4609c.1465.2061.3663.2107.5129 0l1.0258-1.4563c.1832-.2563.0962-.4808-.2336-.4808zm-5.146-.4532h-8.2099c-.2903 0-.52.0796-.6891.2368-.1681.1572-.2522.391-.2522.7004v5.0549h-.3784c-.1378 0-.2551.0501-.3519.1483-.0968.0992-.1447.2171-.1447.3566 0 .1375.0479.2564.1447.3556.0968.098"
     }
    ]
   },
@@ -62,8 +62,8 @@
    "final_url": "https://www.apple.com/fr/shop/buy-ipad",
    "title": "Acheter un iPad - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_ipad/digitalmat&fae=true"
    ],
    "links": [
@@ -89,16 +89,16 @@
    "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez un iPad à 4,79 % TAEG sur une durée maximale de 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊. En savoir plus Acheter un iPad Contacter nos Spécialistes (s’ouvre dans une nouvelle fenêtre) Trouver un Apple Store (s’ouvre dans une nouvelle fenêtre) Tous les modèles La sélection iPad Économisez Exclusivement chez Apple Configuration et Assistance L’expérience iPad Programmes spéciaux Précédent - local navigation link Tous les modèles sont là. Faites votre choix. iPad Pro Découvrir - iPad Pro À partir de 1 319 € ou 57,74 €/mois par mois pour 24 mois à 4,79 % taux débiteur Note de bas de page ◊ Acheter - iPad Pro iPad Air Découvrir - iPad Air À partir de 819 € ou 68,25 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPad Air iPad Découvrir - iPad À partir de 509 € ou 42,42 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPad NOUVEAU iPad mini - NOUVEAU Découvrir - iPad mini À partir de 759 € ou 63,25 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPad mini COMPARER TOUS LES MODÈLES Quel iPad vous faut‑il ? - (s’ouvre dans une nouvelle fenêtre) Découvrez tous les accessoires pour iPad. Précédent - Tous les modèles Suivant - Tous les modèles Sélection iPad. Tout pour plaire. ACCESSOIRES POUR LES FÊTES L’union",
    "json_samples": [
     {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+     "body": "{\"id\": \"M5gQkYH1S4a12OT6WQQJ6g\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+    },
+    {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
     },
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-     "body": "{\"id\": \"Cxp_LBunT0GdNzAKwDPXrQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
-    },
-    {
      "url": "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_ipad/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"enableDarkTheme\": false, \"familyTypes\": [{\"valuePropsContent\": {\"items\": [{\"index\": 0, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\"><div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n<svg width=\\\"21\\\" height=\\\"25\\\" viewBox=\\\"0 0 21 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m18.5 5h-16a2.5 2.5 0 0 0 -2.5 2.5v10a2.5 2.5 0 0 0 2.5 2.5h15.9958a2.5 2.5 0 0 0 2.5-2.5l.0042-10a2.5 2.5 0 0 0 -2.5-2.5zm-16 1h16a1.5017 1.5017 0 0 1 1.5 1.5v1.5h-19v-1.5a1.5017 1.5017 0 0 1 1.5-1.5zm15.9958 13h-15.9958a1.5017 1.5017 0 0 1 -1.5-1.5v-6.5h19v6.5a1.5053 1.5053 0 0 1 -1.5042 1.5zm-11.4958-5.0179v2.0358a.83.83 0 0 1 -.8.8571h-2.4a.83.83 0 0 1 -.8-.8571v-2.0358a.83.83 0 0 1 .8-.8571h2.4a.83.83 0 0 1 .8.8571z\\\" />\\n</svg></div></div><div class=\\\"rf-digitalmat-valueprops-description\\\"><h3 class=\\\"rf-digitalmat-valueprops-header\\\">Financement.</h3><span>Options de paiement mensuel&nbsp;disponibles</span></div>\", \"even\": true, \"position\": 1, \"first\": true, \"last\": false}, {\"index\": 1, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\"><div class=\\\"as-svgicon-container dd-color-blue-violet\\\">\\n<svg width=\\\"19\\\" height=\\\"25\\\" viewBox=\\\"0 0 19 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m18 13.333v4.167c0 1.9297-1.57 3.5-3.4996 3.5h-10c-1.9297 0-3.5-1.5703-3.5-3.5v-1.9532h-.5476c-.3298 0-.4167-.2245-.2336-.4808l1.0259-1.4563c.1465-.2107.3663-.2062.5129 0l1.0259 1.4608c.1786.2518.0916.4763-.2336.4763h-.5503v1.9532c0 1.3789 1.1215 2.5 2.5004 2.5h10c1.3789 0 2.5-1.1211 2.5-2.5v-4.167c0-.2764.2236-.5.5-.5s.4996.2236.4996.5zm.5472-3.8798h-.5472v-1.9532c0-1.9297-1.57-3.5-3.4996-3.5h-10c-1.9297 0-3.5 1.5703-3.5 3.5v4.167c0 .2764.2236.5.5.5s.4996-.2236.4996-.5v-4.167c0-1.3789 1.1215-2.5 2.5004-2.5h10c1.3789 0 2.5 1.1211 2.5 2.5v1.9532h-.5507c-.3251 0-.4122.2245-.2336.4762l1.0259 1.4609c.1465.2061.3663.2107.5129 0l1.0258-1.4563c.1832-.2563.0962-.4808-.2336-.4808zm-5.146-.4532h-8.2099c-.2903 0-.52.0796-.6891.2368-.1681.1572-.2522.391-.2522.7004v5.0549h-.3784c-.1378 0-.2551.0501-.3519.1483-.0968.0992-.1447.2171-.1447.3566 0 .1375.0479.2564.1447.3556.0968.0982.2141.1474.3519.1474h7.9784c-.129-.2063-.1965-.4421-.2014-.7073 0-.0491-.001-.1002-.0029-.1493-.001-.0511-.002-.0923-.002-.1434h-6.8937v-5.0756c0-.1415.0352-.2476.1056-.3183s.1759-.1061.3167-.1061h9.0333c-.0176-.2358-.1744-.5-.8045-.5zm-1.038 1.2181c.1505-.1454.3617-.2181.6334-."
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"iPad Pro\", \"tabDescriptionLabel\": \"Taille d’affichage\", \"enableDarkTheme\": false, \"familyTypes\": [{\"complianceModel\": {\"energyLabel\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/a3357-energy-label?wid=520&hei=1040&fmt=png-alpha&.v=Yng0S21aSkRpVjNKYlhCVzFaTzZkRytOSFJGVENabzZhcUdLNmtnLzlsaDdERlVmc0RydW5JVTQxeGZrVkg3ZmN5TUhWK0Z6UFFQNmNyY1krZkxQdlc2TElBb25pdWtobWFNcnpLVmp5MzQ\", \"type\": \"image/png\"}], \"width\": \"260\", \"height\": \"520\", \"attrs\": \"\", \"imageName\": \"a3357-energy-label\", \"originalImageName\": \"a3357-energy-label\", \"alt\": \"Étiquette énergétique de l’UE, code QR et informations, modèle Apple A3357, classe G, classes d’efficacité énergétique (échelle allant de A à G), A (la plus élevée) à G (la plus basse), endurance de la batterie par cycle, 71 heures et 0 minute par charge complète de la batterie, résistance aux chutes répétées de classe E, A (plus résistante) à E (moins résistante), réparabilité de classe C, A (plus réparable) à E (moins réparable), endurance de la batterie de 1 000 cycles, indice de protection IP42 pour la poussière et l’eau, règlement 2023/1669\", \"noImage\": false, \"deferSrc\": false, \"singleElementSources\": true, \"scaleFactor\": \"2X\"}, \"accessibilityText\": \"Étiquette énergétique de l’UE\"}, \"energyRating\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/a3357-energy-rating?wid=64&hei=34&fmt=png-alpha&.v=OGpINWFxYkhyc292VENGaVJrT3AyNXdLMk5lQzQwVExKL1NqZEI1T000Q3JaL2ROTnRZcUdteU9LdWJLTTdWT1VuSzVDZWdMQmdmQkxYVHVDWFB5VEg1cU1XNzliRmYrYjhjMnhmd2RlR2M\", \"type\": \"image/png\"}], \"width\": \"32\", \"height\": \"17\", \"attrs\": \"\", \"imageName\": \"a3357-energy-rating\", \"originalImageName\": \"a3357-energy-rating\", \"alt\": \"Classe énergétique {G}, échelle de A à G, {iPad Pro 11 pouces Wi-Fi}\", \"noImage\": false, \"deferSrc\": false, \"singleElementSources\": true, \"scaleFactor\": \"2X\"}, \"accessibilityText\": \"En savoir plus\"}, \"productInformationSheet\": {\"text\": \"Voir la fiche d’informations produit complète (PDF)\", \"url\": \"https://regulatoryinfo.apple.com/cwt/api/ext/file?fileId=energyLabels/A3357_V1/A3357/A3357_Product_Information_Sheet_FR_French.pdf\", \"title\": \"Fiche d’informations produit PDF, iPad Pro 11 pouces\"}, \"overlayHeader\": \"iPad Pro 11 pouces Informations énergétiques\", \"productName\": \"iPad Pro 11 pouces\"}, \"footer\": \"<ol>\\n    <li>Apple Intelligence est disponible en ve"
     }
    ]
   },
@@ -108,8 +108,8 @@
    "final_url": "https://www.apple.com/fr/shop/buy-watch",
    "title": "Acheter l’Apple Watch - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true"
    ],
    "links": [
@@ -134,16 +134,16 @@
    "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez une Apple Watch à 0 % TAEG sur une durée maximale de 12 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊. En savoir plus Acheter une Apple Watch Contacter nos Spécialistes (s’ouvre dans une nouvelle fenêtre) Trouver un Apple Store (s’ouvre dans une nouvelle fenêtre) Tous les modèles Apple Watch Économisez Exclusivement chez Apple Recharge de l’Apple Watch : les indispensables L’expérience Apple Watch Configuration et Assistance Précédent - local navigation link Tous les modèles sont là. Faites votre choix. NOUVEAU Apple Watch Series 12 - NOUVEAU Découvrir - Apple Watch Series 12 + À partir de 449 € ou 37,42 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - Apple Watch Series 12 NOUVEAU Apple Watch Series 12 avec Bracelet Sport (RED) - NOUVEAU Découvrir - Apple Watch Series 12 avec Bracelet Sport (RED) + À partir de 799 € ou 66,58 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - Apple Watch Series 12 avec Bracelet Sport (RED) NOUVEAU Apple Watch Ultra 4 - NOUVEAU Découvrir - Apple Watch Ultra 4 À partir de 899 € ou 74,92 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - Apple Watch Ultra 4 Apple Watch SE 3 Découvrir - Apple Watch SE 3 À partir de 269 € ou 22,42 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de p",
    "json_samples": [
     {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+     "body": "{\"id\": \"M5gQkYH1S4a12OT6WQQJ6g\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+    },
+    {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
     },
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-     "body": "{\"id\": \"Cxp_LBunT0GdNzAKwDPXrQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
-    },
-    {
      "url": "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"enableDarkTheme\": false, \"familyTypes\": [{\"valuePropsContent\": {\"items\": [{\"index\": 0, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n    <div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n        \\n<svg width=\\\"21\\\" height=\\\"25\\\" viewBox=\\\"0 0 21 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m18.5 5h-16a2.5 2.5 0 0 0 -2.5 2.5v10a2.5 2.5 0 0 0 2.5 2.5h15.9958a2.5 2.5 0 0 0 2.5-2.5l.0042-10a2.5 2.5 0 0 0 -2.5-2.5zm-16 1h16a1.5017 1.5017 0 0 1 1.5 1.5v1.5h-19v-1.5a1.5017 1.5017 0 0 1 1.5-1.5zm15.9958 13h-15.9958a1.5017 1.5017 0 0 1 -1.5-1.5v-6.5h19v6.5a1.5053 1.5053 0 0 1 -1.5042 1.5zm-11.4958-5.0179v2.0358a.83.83 0 0 1 -.8.8571h-2.4a.83.83 0 0 1 -.8-.8571v-2.0358a.83.83 0 0 1 .8-.8571h2.4a.83.83 0 0 1 .8.8571z\\\" />\\n</svg>\\n    </div>\\n</div>\\n<div class=\\\"rf-digitalmat-valueprops-description\\\">\\n    <h3 class=\\\"rf-digitalmat-valueprops-header\\\">Financement.</h3><span>Options de paiement mensuel&nbsp;disponibles</span>\\n</div>\", \"position\": 1, \"first\": true, \"even\": true, \"last\": false}, {\"index\": 1, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n\\t<div class=\\\"as-svgicon-container dd-color-blue-violet\\\">\\n\\t\\t\\n<svg width=\\\"19\\\" height=\\\"25\\\" viewBox=\\\"0 0 19 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m18 13.333v4.167c0 1.9297-1.57 3.5-3.4996 3.5h-10c-1.9297 0-3.5-1.5703-3.5-3.5v-1.9532h-.5476c-.3298 0-.4167-.2245-.2336-.4808l1.0259-1.4563c.1465-.2107.3663-.2062.5129 0l1.0259 1.4608c.1786.2518.0916.4763-.2336.4763h-.5503v1.9532c0 1.3789 1.1215 2.5 2.5004 2.5h10c1.3789 0 2.5-1.1211 2.5-2.5v-4.167c0-.2764.2236-.5.5-.5s.4996.2236.4996.5zm.5472-3.8798h-.5472v-1.9532c0-1.9297-1.57-3.5-3.4996-3.5h-10c-1.9297 0-3.5 1.5703-3.5 3.5v4.167c0 .2764.2236.5.5.5s.4996-.2236.4996-.5v-4.167c0-1.3789 1.1215-2.5 2.5004-2.5h10c1.3789 0 2.5 1.1211 2.5 2.5v1.9532h-.5507c-.3251 0-.4122.2245-.2336.4762l1.0259 1.4609c.1465.2061.3663.2107.5129 0l1.0258-1.4563c.1832-.2563.0962-.4808-.2336-.4808zm-5.146-.4532h-8.2099c-.2903 0-.52.0796-.6891.2368-.1681.1572-.2522.391-.2522.7004v5.0549h-.3784c-.1378 0-.2551.0501-.3519.1483-.0968.0992-.1447.2171-.1447.3566 0 .1375.0479.2564.1447.3556.0968.0982.2141.1474.3519.1474h7.9784c-.129-.2063-.1965-.4421-.2014-.7073 0-.0491-.001-.1002-.0029-.1493-.001-.0511-.002-.0923-.002-.1434h-6.8937v-5.0756c0-.1415.0352-.2476.1056-.3183s.1759-.1061.3167-.1061h9.0333c-.0176-.2358-.1744-.5-.8045-.5z"
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"enableDarkTheme\": false, \"familyTypes\": [{\"valuePropsContent\": {\"items\": [{\"index\": 0, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n    <div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n        \\n<svg width=\\\"21\\\" height=\\\"25\\\" viewBox=\\\"0 0 21 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m18.5 5h-16a2.5 2.5 0 0 0 -2.5 2.5v10a2.5 2.5 0 0 0 2.5 2.5h15.9958a2.5 2.5 0 0 0 2.5-2.5l.0042-10a2.5 2.5 0 0 0 -2.5-2.5zm-16 1h16a1.5017 1.5017 0 0 1 1.5 1.5v1.5h-19v-1.5a1.5017 1.5017 0 0 1 1.5-1.5zm15.9958 13h-15.9958a1.5017 1.5017 0 0 1 -1.5-1.5v-6.5h19v6.5a1.5053 1.5053 0 0 1 -1.5042 1.5zm-11.4958-5.0179v2.0358a.83.83 0 0 1 -.8.8571h-2.4a.83.83 0 0 1 -.8-.8571v-2.0358a.83.83 0 0 1 .8-.8571h2.4a.83.83 0 0 1 .8.8571z\\\" />\\n</svg>\\n    </div>\\n</div>\\n<div class=\\\"rf-digitalmat-valueprops-description\\\">\\n    <h3 class=\\\"rf-digitalmat-valueprops-header\\\">Financement.</h3><span>Options de paiement mensuel&nbsp;disponibles</span>\\n</div>\", \"position\": 1, \"even\": true, \"first\": true, \"last\": false}, {\"index\": 1, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n\\t<div class=\\\"as-svgicon-container dd-color-blue-violet\\\">\\n\\t\\t\\n<svg width=\\\"19\\\" height=\\\"25\\\" viewBox=\\\"0 0 19 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m18 13.333v4.167c0 1.9297-1.57 3.5-3.4996 3.5h-10c-1.9297 0-3.5-1.5703-3.5-3.5v-1.9532h-.5476c-.3298 0-.4167-.2245-.2336-.4808l1.0259-1.4563c.1465-.2107.3663-.2062.5129 0l1.0259 1.4608c.1786.2518.0916.4763-.2336.4763h-.5503v1.9532c0 1.3789 1.1215 2.5 2.5004 2.5h10c1.3789 0 2.5-1.1211 2.5-2.5v-4.167c0-.2764.2236-.5.5-.5s.4996.2236.4996.5zm.5472-3.8798h-.5472v-1.9532c0-1.9297-1.57-3.5-3.4996-3.5h-10c-1.9297 0-3.5 1.5703-3.5 3.5v4.167c0 .2764.2236.5.5.5s.4996-.2236.4996-.5v-4.167c0-1.3789 1.1215-2.5 2.5004-2.5h10c1.3789 0 2.5 1.1211 2.5 2.5v1.9532h-.5507c-.3251 0-.4122.2245-.2336.4762l1.0259 1.4609c.1465.2061.3663.2107.5129 0l1.0258-1.4563c.1832-.2563.0962-.4808-.2336-.4808zm-5.146-.4532h-8.2099c-.2903 0-.52.0796-.6891.2368-.1681.1572-.2522.391-.2522.7004v5.0549h-.3784c-.1378 0-.2551.0501-.3519.1483-.0968.0992-.1447.2171-.1447.3566 0 .1375.0479.2564.1447.3556.0968.0982.2141.1474.3519.1474h7.9784c-.129-.2063-.1965-.4421-.2014-.7073 0-.0491-.001-.1002-.0029-.1493-.001-.0511-.002-.0923-.002-.1434h-6.8937v-5.0756c0-.1415.0352-.2476.1056-.3183s.1759-.1061.3167-.1061h9.0333c-.0176-.2358-.1744-.5-.8045-.5z"
     }
    ]
   },
@@ -153,8 +153,8 @@
    "final_url": "https://www.apple.com/fr/shop/accessories/all/headphones-speakers",
    "title": "Casques et enceintes - Tous les accessoires - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-airpods/airpods-pro-3-red",
@@ -184,8 +184,8 @@
    "final_url": "https://www.apple.com/fr/shop/buy-airpods",
    "title": "Page introuvable - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR"
    ],
    "links": [],
    "tiles": [],
@@ -194,12 +194,12 @@
    "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + La page que vous demandez est introuvable. Rechercher sur apple.com submit Ou consultez le plan du site Pied de page Notes de bas de page Apple Page introuvable S’informer et acheter Store Mac iPad iPhone Watch Vision AirPods TV & Maison AirTag Accessoires Cartes Cadeaux Apple Cartes Apple Pay Compte Gérer le compte Apple Compte Apple Store iCloud.com Divertissements Apple One Apple TV Apple Music Apple Arcade Apple Fitness+ Apple Podcasts Apple Books App Store Apple Store Trouver un Apple Store Genius Bar Today at Apple Stage d’été Apple App Apple Store Produits reconditionnés et soldés Apple Trade In Financement État de votre commande Aide à l’achat Pour les entreprises Apple et les entreprises Acheter pour votre entreprise Pour l’Éducation Apple et l’Éducation Acheter pour l’université Pour la santé Apple dans le secteur de la santé La santé sur Apple Watch Valeurs d’Apple Accessibilité Environnement Confidentialité Chaîne logistique À propos d’Apple Newsroom Direction d’Apple Travailler chez Apple Garantie Investisseurs Éthique et conformité Évènements Création d’emplois en Europe Contacter Apple Vous pouvez aussi faire vos achats dans un Apple Store ou chez un revendeur. Ou appeler le 0800 046 046. Copyright © 2026 Apple Inc. Tous droits réservés. Engagement de confidentialité Utilisation des cookies Conditions d’utilisation Ventes et remboursements Mentions légales Plan",
    "json_samples": [
     {
-     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+     "body": "{\"id\": \"M5gQkYH1S4a12OT6WQQJ6g\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-     "body": "{\"id\": \"Cxp_LBunT0GdNzAKwDPXrQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
     }
    ]
   },
@@ -209,8 +209,8 @@
    "final_url": "https://www.apple.com/fr/shop/buy-homepod",
    "title": "Page introuvable - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR"
    ],
    "links": [],
    "tiles": [],
@@ -219,12 +219,12 @@
    "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + La page que vous demandez est introuvable. Rechercher sur apple.com submit Ou consultez le plan du site Pied de page Notes de bas de page Apple Page introuvable S’informer et acheter Store Mac iPad iPhone Watch Vision AirPods TV & Maison AirTag Accessoires Cartes Cadeaux Apple Cartes Apple Pay Compte Gérer le compte Apple Compte Apple Store iCloud.com Divertissements Apple One Apple TV Apple Music Apple Arcade Apple Fitness+ Apple Podcasts Apple Books App Store Apple Store Trouver un Apple Store Genius Bar Today at Apple Stage d’été Apple App Apple Store Produits reconditionnés et soldés Apple Trade In Financement État de votre commande Aide à l’achat Pour les entreprises Apple et les entreprises Acheter pour votre entreprise Pour l’Éducation Apple et l’Éducation Acheter pour l’université Pour la santé Apple dans le secteur de la santé La santé sur Apple Watch Valeurs d’Apple Accessibilité Environnement Confidentialité Chaîne logistique À propos d’Apple Newsroom Direction d’Apple Travailler chez Apple Garantie Investisseurs Éthique et conformité Évènements Création d’emplois en Europe Contacter Apple Vous pouvez aussi faire vos achats dans un Apple Store ou chez un revendeur. Ou appeler le 0800 046 046. Copyright © 2026 Apple Inc. Tous droits réservés. Engagement de confidentialité Utilisation des cookies Conditions d’utilisation Ventes et remboursements Mentions légales Plan",
    "json_samples": [
     {
-     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+     "body": "{\"id\": \"M5gQkYH1S4a12OT6WQQJ6g\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-     "body": "{\"id\": \"Cxp_LBunT0GdNzAKwDPXrQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
     }
    ]
   },
@@ -234,10 +234,10 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone/iphone-duo",
    "title": "Acheter un iPhone Duo - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=d343981990edc8c0127bcccb195606957afb68f407ecb97b28f4df6e9f071388529753da68e197724bcb7aa24dd1a73189b046c44bf405567"
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=f0b1ed948c9e325a6a52ff0e4384312c8c2a390e089e05b825459bd08c0b81733e99943a1e70ad960608dfd2c20897577654eed433e276fea"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-duo",
@@ -287,12 +287,12 @@
    "title": "Acheter l’iPhone 18 Pro et l’iPhone 18 Pro Max - Apple (FR)",
    "json_urls": [
     "https://www.apple.com/fr/shop/experience-meta",
-    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=c6049181d68d4a9691dacad91ac6da01&version=2.11.8",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=ed2f859e190d0bd877da29cc623c377d37b0bddd64bdb5f2c3e1331d8ef797a1aea8371ab35936951c231e5d0f8a0e6805eaa05e053437abb",
-    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=1797659940",
-    "https://www.apple.com/fr/shop/favoritesx/fetch"
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/favoritesx/fetch",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=7a7f0d624487d7becc41f9076dfb67f3ac8ef8edf853361f54c821ec4a193a80a0687b910c3f74c79976134e94a75ff8373055377665aeef1",
+    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=81d418ae23e84d9eae1b5da2409f1adc&version=2.11.8",
+    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=1797659940"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-18-pro",
@@ -344,12 +344,12 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone/iphone-air",
    "title": "Acheter un iPhone Air - Apple (FR)",
    "json_urls": [
-    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=c6049181d68d4a9691dacad91ac6da01&version=2.11.8",
-    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=null",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=81d418ae23e84d9eae1b5da2409f1adc&version=2.11.8",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=null",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=79ab904f771267662d0f124a53bd65ffcd3f07faba31cfa080aec97b90363ff7b722bc5275bca43ec5cdab53b9ea54df4055e92adecafefb0"
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=9caa9b1642f76597b9e5a7f34180937bfa53db43c9cb25f481e36a25380252f569c63d7e4741eb8922e5f0f7923ef8e9960040a3eaa6f8885"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-air",
@@ -401,12 +401,13 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone/iphone-17",
    "title": "Acheter un iPhone 17 - Apple (FR)",
    "json_urls": [
-    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=c6049181d68d4a9691dacad91ac6da01&version=2.11.8",
-    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=null",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/experience-meta",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=c17fb3202881ee5ac96a65b63b94ba0633b8a31495678f71df2adb0f42954493e10273f2a1f23a2a6459de96c8104b80cbd1cd64cd173f2db",
+    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=81d418ae23e84d9eae1b5da2409f1adc&version=2.11.8",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=d8647cc47145590b0a873108a333e38b19f247b2ddad5e0829a7d7f1529501e049e5d8db0374ca94f25bfead9fc682af622a07a74ed0a1993"
+    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=1797659940"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-17",
@@ -455,12 +456,12 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone/iphone-17e",
    "title": "Acheter l’iPhone 17e - Apple (FR)",
    "json_urls": [
-    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=c6049181d68d4a9691dacad91ac6da01&version=2.11.8",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=81d418ae23e84d9eae1b5da2409f1adc&version=2.11.8",
     "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=null",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=7a016ccd2acab7512bb205bd2d0140948516a87c903e51d86f3208d68024044235da6d725f3a5a8ab60980cd405bc3a76c12f72c85066f4ce"
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=f86031ad19f93d7fafbc84edf5d96d2a39866b5f28531625320929dfa919e960ff1d5775bf2c5d110bc5c766a78df71423e240e608392966f"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-17e",
@@ -505,13 +506,13 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone/iphone-16",
    "title": "Acheter un iPhone 16 - Apple (FR)",
    "json_urls": [
-    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=c6049181d68d4a9691dacad91ac6da01&version=2.11.8",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=81d418ae23e84d9eae1b5da2409f1adc&version=2.11.8",
     "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=null",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=2b5506e9b66a66d6a65f7d63f94826f2527913430a21be3d9283ea82fd731f3ebf6f2b8ea6a6ac603a7c5423a73339458eaa759ea8b962188",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
     "https://www.apple.com/fr/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=68de11d95ab8b7b0d741b599d01fc7273a5047594c8f4893111ab471faf067da018ce99a616cbf1b5da4c3c2bfc4cddcb3c403443e0f66a32",
     "https://www.apple.com/fr/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch"
    ],
    "links": [
@@ -549,10 +550,10 @@
    "final_url": "https://www.apple.com/fr/shop/buy-ipad/ipad-pro",
    "title": "Acheter l’iPad Pro - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=7cbbb03fa03300cc5584f60a44e97b859c5bd607487fe69306da3cda2312b12b59f25558b109fcda1ad236b8200b5b7509a73fd910fe48114",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=2a4c72de227395debe38a81dab0972ccacc4f5e4716dd75661b90da92833d0107ec609dab58445d7c5ad7c54cfee05abf1e237bbd8ddf2d61",
     "https://www.apple.com/fr/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -588,10 +589,10 @@
    "final_url": "https://www.apple.com/fr/shop/buy-ipad/ipad-air",
    "title": "Acheter un iPad Air - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=053a22d7d1f631f5cc1ffc804c1d09fcb717bc850585fe1294e1ee45f40c6f56c7b87f667f0b9b3ee31071054cba62e4a17ffb62f7b0b3e7b",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=547a4514a4b5d624aa14230ed76c984f57143524036c0b9c09ba9f4afc498b9d22dcbc98822726afaccdb9bba7ea76ad5288b688752a7a119",
     "https://www.apple.com/fr/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -643,10 +644,10 @@
    "final_url": "https://www.apple.com/fr/shop/buy-ipad/ipad",
    "title": "Acheter un iPad - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=65b4c44e65d7534fb44f41f16e6b68647760a13047cb3d0ef27992c4d659ea39e23bffa99982252e88d9e6f1a9d8a3e0f58b0c25df9d18ed5"
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=a9188272c3a339e0c2d4a95d84805e36fe0ab88e0bd56666f0809ca4b309671cb43e15766b41a61ecfdb2409a0e0b04c1f62aed8b064ef0d2"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-ipad/ipad",
@@ -697,10 +698,10 @@
    "final_url": "https://www.apple.com/fr/shop/buy-ipad/ipad-mini",
    "title": "Acheter un iPad mini - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=3ece194062ca6c9a91c13f4f51df5e727feaf6d8d095008a726955621d782e1a225d7ec75e2727a71f047a5bbe136631f041b4bb5a9aa73c0",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=0a2a077511fce62fa4df292058be7614d022ba0eaf8858f1b21108a64835d145ec1196994939bd7c8d94051438b139f0d99665f5b71bfab89",
     "https://www.apple.com/fr/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -736,9 +737,9 @@
    "final_url": "https://www.apple.com/fr/shop/buy-watch/apple-watch",
    "title": "Acheter une Apple Watch Series 12 - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=1492f6e401fa377b21a3a2e4e1d9e82c6bb0b43932e8954d4b149accea9f854b18a12420c67c46e55161c048c3b06c36884e35da9f68ce58d",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=77c11368f172221ad476fbbed5f961773a1776ddbef70cf5eb615ee963f0ed52ca3fe08d40fa95db29199b4f329fcb6bc06b6e87808bf7d9c",
     "https://www.apple.com/fr/shop/favoritesx/fetch"
    ],
    "links": [
@@ -769,9 +770,9 @@
    "final_url": "https://www.apple.com/fr/shop/buy-watch/apple-watch-se",
    "title": "Acheter une Apple Watch SE 3 - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=dfd74fcff3381ed7dd6ad89587b52484fd96a98a5cba272f6bdb7b8e3cfa0b045326092bf995189e7bd5de1c90bcf12be773f267f0fb86c5a",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=76ec5f6cfd7ca184482e85d34a5550e0f42bea613b9faf79abe6e8f29f6f9fbce0059c1e020e6d712f3b56a43f76d0e685a200a7a5e7afc37",
     "https://www.apple.com/fr/shop/favoritesx/fetch"
    ],
    "links": [
@@ -802,9 +803,9 @@
    "final_url": "https://www.apple.com/fr/shop/buy-watch/apple-watch-hermes",
    "title": "Acheter une Apple Watch Hermès Series 12 - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=e5e17b04538a810c05b8e9e84ec112ee594ef7473dbc1425654d8cd09be64bf816e06bcb113e3d922a8f6963d56070a467869f336f3e6e2f5",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=633bc481d94fb82f5b863f8d25dffd7fd6fbbb36f9e133df691e3264bfeaf12260744585687f8823b446dff825bd232a2b359959b22363c7c",
     "https://www.apple.com/fr/shop/favoritesx/fetch"
    ],
    "links": [
@@ -835,8 +836,8 @@
    "final_url": "https://www.apple.com/fr/shop/buy-airpods/airpods-pro-3-red",
    "title": "Acheter un modèle AirPods Pro 3 avec Dragonne (RED) - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
     "https://www.apple.com/fr/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3_red&step=select&product=ML614ZM%2FA"
    ],
@@ -867,11 +868,11 @@
    "final_url": "https://www.apple.com/fr/shop/buy-airpods/airpods-pro-3",
    "title": "Acheter un modèle AirPods Pro 3 - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/engrave/json?product=MFHP4ZM%2FA",
-    "https://www.apple.com/fr/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3&step=select&product=MFHP4ZM%2FA"
+    "https://www.apple.com/fr/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3&step=select&product=MFHP4ZM%2FA",
+    "https://www.apple.com/fr/shop/engrave/json?product=MFHP4ZM%2FA"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-airpods/airpods-pro-3"
@@ -894,114 +895,6 @@
     "dom-price": 1
    },
    "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + AirPods Pro 3 Vue d’ensemble Caractéristiques Acheter des AirPods Pro 3 Livraison gratuite le lendemain Profitez d’Apple Fitness+ et d’Apple Music gratuitement pendant 3 mois à l’achat d’AirPods Pro 3 Note de bas de page ∆, + Retours gratuits prolongés jusqu’au 08/01 Faites-vous aider pour l’achat. Chattez dès maintenant (s’ouvre dans une nouvelle fenêtre) ou appelez le 0800 046 046. Gravure gratuite Acheter des AirPods Pro 3 Maintenant avec la meilleure Réduction active du bruit intra-auriculaire au monde Note de bas de page ¹, une toute nouvelle fonctionnalité de détection de la fréquence cardiaque Note de bas de page ² et jusqu’à 8 heures d’autonomie Note de bas de page ¹³. Personnalisation gratuite Ajouter une gravure Faites graver des emoji, des noms, des initiales et des chiffres. Vos AirPods Pro 3 seront à vous, rien qu’à vous. C’est gratuit et la livraison est tout aussi rapide. Gratuit Sans gravure Couverture AppleCare. Plusieurs options. Zéro souci‡. AppleCare+ Couvrir ce produit uniquement 1,99 €/mois par mois ou 19,99 €/an par an jusqu’à annulation Réparations illimitées en cas de chute ou de renversement de liquide accidentels Assistance prioritaire par les expertes et experts Apple Service de remplacement express : nous vous fournirons un appareil de remplacement pendant toute la durée des réparations Inclut la taxe sur les primes d’assurance au taux appli"
-  },
-  {
-   "url": "https://www.apple.com/fr/shop/accessories/all/gifts/airpods-4",
-   "status": 200,
-   "final_url": "https://www.apple.com/fr/shop/accessories/all/gifts/airpods-4",
-   "title": "AirPods 4 - Sélection magique - Tous les accessoires - Apple (FR)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "34,95 €",
-    "34,95 €",
-    "99,95 €",
-    "99,95 €",
-    "79,95 €",
-    "79,95 €",
-    "69,95 €",
-    "69,95 €"
-   ],
-   "items_by_source": {
-    "jsonld": 4
-   },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + AirPods 4 Sélection magique Type d’accessoire Compatibilité 1 filters active Marque Réinitialiser Trier par: Sélection Précédent Image - Coque EvoClear de Tech21 pour AirPods 5 - Transparent Suivant Image - Coque EvoClear de Tech21 pour AirPods 5 - Transparent Coque EvoClear de Tech21 pour AirPods 5 - Transparent 34,95 € Précédent Image - Système de chargeur/batterie Powerstack de Nimble Suivant Image - Système de chargeur/batterie Powerstack de Nimble Nouveau Système de chargeur/batterie Powerstack de Nimble 99,95 € Exclusivement chez Apple Batterie externe UltraCharge Pro 20K avec câble intégré de Belkin 79,95 € Précédent Image - Batterie externe portable SharePower de Nimble Suivant Image - Batterie externe portable SharePower de Nimble Batterie externe portable SharePower de Nimble 69,95 € Accessoires Acheter par produit iPhone iPad Mac Apple Watch Apple Vision Pro AirPods AirTag Maison Beats Acheter par catégorie Logiciels Forme et santé Chargeurs et adaptateurs Claviers et souris Collection (RED) Accessoires de bureau Casques et enceintes Coques et protections Accessoires connectés Création de contenu Jeux Disques durs et stockage Explorer plus d’accessoires Les incontournables pour les études Nouveautés Signé Apple Accessibilité Pied de page Notes de bas de page Nous utilisons votre emplacement pour afficher plus rapidement les options de livraison. Nous avons déterminé "
-  },
-  {
-   "url": "https://www.apple.com/fr/shop/accessories/all/magsafe/airpods-4",
-   "status": 200,
-   "final_url": "https://www.apple.com/fr/shop/accessories/all/magsafe/airpods-4",
-   "title": "AirPods 4 - MagSafe - Tous les accessoires - Apple (FR)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "109,95 €",
-    "109,95 €",
-    "99,95 €",
-    "99,95 €",
-    "109,95 €",
-    "109,95 €",
-    "74,95 €",
-    "74,95 €"
-   ],
-   "items_by_source": {
-    "jsonld": 4
-   },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + AirPods 4 MagSafe Type d’accessoire Compatibilité 1 filters active Marque Couleur Matière Exclusivement chez Apple Réinitialiser Trier par: Sélection Précédent Image - Câble de charge USB-C vers USB-C Pro 3 de Zens Suivant Image - Câble de charge USB-C vers USB-C Pro 3 de Zens En ligne uniquement Câble de charge USB-C vers USB-C Pro 3 de Zens 109,95 € Précédent Image - Batterie externe magnétique BoostCharge Pro 10K de Belkin + câble Suivant Image - Batterie externe magnétique BoostCharge Pro 10K de Belkin + câble Batterie externe magnétique BoostCharge Pro 10K de Belkin + câble 99,95 € Précédent Image - Kit de voyage Daily de Nimble Suivant Image - Kit de voyage Daily de Nimble Exclusivement chez Apple Kit de voyage Daily de Nimble 109,95 € Précédent Image - Batterie externe 10 000 mAh Champ sans fil de Nimble Suivant Image - Batterie externe 10 000 mAh Champ sans fil de Nimble Batterie externe 10 000 mAh Champ sans fil de Nimble 74,95 € Accessoires Acheter par produit iPhone iPad Mac Apple Watch Apple Vision Pro AirPods AirTag Maison Beats Acheter par catégorie Logiciels Forme et santé Chargeurs et adaptateurs Claviers et souris Collection (RED) Accessoires de bureau Casques et enceintes Coques et protections Accessoires connectés Création de contenu Jeux Disques durs et stockage Explorer plus d’accessoires Les incontournables pour les études Nouveautés Signé Apple Accessibili"
-  },
-  {
-   "url": "https://www.apple.com/fr/shop/accessories/all/gifts/airpods-pro-2",
-   "status": 200,
-   "final_url": "https://www.apple.com/fr/shop/accessories/all/gifts/airpods-pro-2",
-   "title": "AirPods Pro 2 - Sélection magique - Tous les accessoires - Apple (FR)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "99,95 €",
-    "99,95 €",
-    "34,95 €",
-    "34,95 €",
-    "79,95 €",
-    "79,95 €",
-    "69,95 €",
-    "69,95 €",
-    "59,95 €",
-    "59,95 €"
-   ],
-   "items_by_source": {
-    "jsonld": 10
-   },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + AirPods Pro 2 Sélection magique Type d’accessoire Compatibilité 1 filters active Marque Réinitialiser Trier par: Sélection Précédent Image - Système de chargeur/batterie Powerstack de Nimble Suivant Image - Système de chargeur/batterie Powerstack de Nimble Nouveau Système de chargeur/batterie Powerstack de Nimble 99,95 € Précédent Image - Chargeur rapide magnétique porte-clé WatchIt de Scosche pour Apple Watch - Blanc Suivant Image - Chargeur rapide magnétique porte-clé WatchIt de Scosche pour Apple Watch - Blanc Exclusivement chez Apple Chargeur rapide magnétique porte-clé WatchIt de Scosche pour Apple Watch - Blanc 34,95 € Exclusivement chez Apple Batterie externe UltraCharge Pro 20K avec câble intégré de Belkin 79,95 € Précédent Image - Batterie externe portable SharePower de Nimble Suivant Image - Batterie externe portable SharePower de Nimble Batterie externe portable SharePower de Nimble 69,95 € Précédent Image - Batterie externe magnétique BoostCharge Slim 5K avec béquille de Belkin Suivant Image - Batterie externe magnétique BoostCharge Slim 5K avec béquille de Belkin Exclusivement chez Apple Batterie externe magnétique BoostCharge Slim 5K avec béquille de Belkin 59,95 € Précédent Image - Station de charge de voyage USB‑C Qi2.2 2-en-1 ButterFly SE de Twelve South Suivant Image - Station de charge de voyage USB‑C Qi2.2 2-en-1 ButterFly SE de Twelve South Station de charge"
-  },
-  {
-   "url": "https://www.apple.com/fr/shop/accessories/all/magsafe/airpods-pro-2",
-   "status": 200,
-   "final_url": "https://www.apple.com/fr/shop/accessories/all/magsafe/airpods-pro-2",
-   "title": "AirPods Pro 2 - MagSafe - Tous les accessoires - Apple (FR)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "49,00 €",
-    "49,00 €",
-    "59,00 €",
-    "59,00 €",
-    "49,95 €",
-    "49,95 €",
-    "34,95 €",
-    "34,95 €",
-    "59,95 €",
-    "59,95 €"
-   ],
-   "items_by_source": {
-    "jsonld": 25
-   },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + AirPods Pro 2 MagSafe Type d’accessoire Compatibilité 1 filters active Marque Couleur Matière Exclusivement chez Apple Réinitialiser Trier par: Sélection Précédent Image - Chargeur MagSafe (1 m) Suivant Image - Chargeur MagSafe (1 m) Chargeur MagSafe (1 m) 49,00 € Précédent Image - Chargeur MagSafe (2 m) Suivant Image - Chargeur MagSafe (2 m) Chargeur MagSafe (2 m) 59,00 € Précédent Image - Chargeur Qi2.2 PowerBug de Twelve South Suivant Image - Chargeur Qi2.2 PowerBug de Twelve South Chargeur Qi2.2 PowerBug de Twelve South 49,95 € Précédent Image - Chargeur rapide magnétique porte-clé WatchIt de Scosche pour Apple Watch - Blanc Suivant Image - Chargeur rapide magnétique porte-clé WatchIt de Scosche pour Apple Watch - Blanc Exclusivement chez Apple Chargeur rapide magnétique porte-clé WatchIt de Scosche pour Apple Watch - Blanc 34,95 € Précédent Image - Batterie externe magnétique BoostCharge Slim 5K avec béquille de Belkin Suivant Image - Batterie externe magnétique BoostCharge Slim 5K avec béquille de Belkin Exclusivement chez Apple Batterie externe magnétique BoostCharge Slim 5K avec béquille de Belkin 59,95 € Précédent Image - Forté de Twelve South pour chargeur MagSafe Suivant Image - Forté de Twelve South pour chargeur MagSafe Exclusivement chez Apple Forté de Twelve South pour chargeur MagSafe 54,95 € Précédent Image - Station de charge de voyage USB‑C Qi2.2 2-en-1 Butter"
   }
  ],
  "watchlist": {
@@ -1011,54 +904,49 @@
    "AirPods Pro 2"
   ],
   "sitemaps": [
+   "https://www.apple.com/autopush/sitemap/ca/fr/sitemap-image.xml",
+   "https://www.apple.com/autopush/sitemap/sitemap-index.xml",
    "https://www.apple.com/be-fr/shop/sitemap-index.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/buy.xml",
    "https://www.apple.com/be-nl/shop/sitemap-index.xml",
-   "https://www.apple.com/be-nl/shop/sitemaps/help.xml",
-   "https://www.apple.com/be-nl/shop/sitemaps/home.xml",
-   "https://www.apple.com/be-nl/shop/sitemaps/product.xml",
-   "https://www.apple.com/be-nl/shop/sitemaps/refurbished.xml",
-   "https://www.apple.com/be-nl/shop/sitemaps/segment.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/browse.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/category.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/watchpdp.xml",
    "https://www.apple.com/ch-de/shop/sitemap-index.xml",
-   "https://www.apple.com/ch-de/shop/sitemaps/browse.xml",
    "https://www.apple.com/ch-de/shop/sitemaps/buy.xml",
-   "https://www.apple.com/ch-de/shop/sitemaps/grid.xml",
-   "https://www.apple.com/ch-de/shop/sitemaps/home.xml",
-   "https://www.apple.com/ch-de/shop/sitemaps/splitter.xml",
+   "https://www.apple.com/ch-de/shop/sitemaps/segment.xml",
    "https://www.apple.com/ch-fr/shop/sitemap-index.xml",
-   "https://www.apple.com/ch-fr/shop/sitemaps/browse.xml",
    "https://www.apple.com/ch-fr/shop/sitemaps/category.xml",
    "https://www.apple.com/ch-fr/shop/sitemaps/grid.xml",
    "https://www.apple.com/ch-fr/shop/sitemaps/help.xml",
-   "https://www.apple.com/ch-fr/shop/sitemaps/product.xml",
+   "https://www.apple.com/ch-fr/shop/sitemaps/home.xml",
+   "https://www.apple.com/ch-fr/shop/sitemaps/segment.xml",
    "https://www.apple.com/fr/shop/sitemap-index.xml",
    "https://www.apple.com/fr/shop/sitemaps/browse.xml",
-   "https://www.apple.com/fr/shop/sitemaps/buy.xml",
-   "https://www.apple.com/fr/shop/sitemaps/campaign.xml",
-   "https://www.apple.com/fr/shop/sitemaps/filtercategory.xml",
-   "https://www.apple.com/fr/shop/sitemaps/home.xml",
-   "https://www.apple.com/fr/shop/sitemaps/watchpdp.xml",
+   "https://www.apple.com/fr/shop/sitemaps/splitter.xml",
    "https://www.apple.com/hk-zh/shop/sitemap-index.xml",
-   "https://www.apple.com/hk-zh/shop/sitemaps/buy.xml",
-   "https://www.apple.com/hk-zh/shop/sitemaps/category.xml",
-   "https://www.apple.com/hk-zh/shop/sitemaps/grid.xml",
-   "https://www.apple.com/hk-zh/shop/sitemaps/refurbished.xml",
    "https://www.apple.com/hk-zh/shop/sitemaps/segment.xml",
    "https://www.apple.com/sa-ar/shop/sitemap-index.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/browse.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/buy.xml",
    "https://www.apple.com/sa-ar/shop/sitemaps/campaign.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/category.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/filtercategory.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/grid.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/help.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/home.xml",
    "https://www.apple.com/sa-ar/shop/sitemaps/product.xml",
    "https://www.apple.com/sa-ar/shop/sitemaps/segment.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/splitter.xml",
+   "https://www.apple.com/sa-ar/shop/sitemaps/watchpdp.xml",
    "https://www.apple.com/sa-en/shop/sitemap-index.xml",
-   "https://www.apple.com/sa-en/shop/sitemaps/watchpdp.xml",
-   "https://www.apple.com/shop/sitemap.xml"
+   "https://www.apple.com/sa-en/shop/sitemaps/help.xml",
+   "https://www.apple.com/sa-en/shop/sitemaps/splitter.xml",
+   "https://www.apple.com/shop/sitemap.xml",
+   "https://www.apple.com/th-en/shop/sitemap-index.xml",
+   "https://www.apple.com/th-en/shop/sitemaps/home.xml"
   ],
-  "sitemap_urls": 7161,
-  "visit": [
-   "https://www.apple.com/fr/shop/accessories/all/gifts/airpods-4",
-   "https://www.apple.com/fr/shop/accessories/all/magsafe/airpods-4",
-   "https://www.apple.com/fr/shop/accessories/all/gifts/airpods-pro-2",
-   "https://www.apple.com/fr/shop/accessories/all/magsafe/airpods-pro-2"
-  ]
+  "sitemap_urls": 17,
+  "visit": []
  },
  "raw_names": [
   "Achetez l’iPad Pro | 1319.0 | dom-price",
@@ -1136,11 +1024,6 @@
   "Apple | 959.0 | apple-bootstrap",
   "Apple | 989.0 | apple-bootstrap",
   "Apple Watch Hermès‏ | 1599.0 | jsonld",
-  "Batterie externe 10 000 mAh Champ sans fil de Nimble | 74.95 | jsonld",
-  "Batterie externe UltraCharge Pro 20K avec câble intégré de Belkin | 79.95 | jsonld",
-  "Batterie externe magnétique BoostCharge Slim 5K avec béquille de Belki | 59.95 | jsonld",
-  "Batterie externe magnétique BoostCharge Pro 10K de Belkin + câble | 99.95 | jsonld",
-  "Batterie externe portable SharePower de Nimble | 69.95 | jsonld",
   "Beats Flex – Écouteurs sans fil avec une journée d’autonomie – Bleu ar | 89.95 | jsonld",
   "Beats Pill – Enceinte sans fil Bluetooth® – Champagne | 169.95 | jsonld",
   "Beats Solo Buds – Écouteurs totalement sans fil – Rouge transparent | 89.95 | jsonld",
@@ -1148,44 +1031,21 @@
   "Beats Solo 4 – Casque supra-auriculaire sans fil – Bleu ardoise | 229.95 | jsonld",
   "Casque circumauriculaire Beats 360 – Neige avec coussinets en maille t | 349.95 | jsonld",
   "Casque sans fil Beats Studio Pro – Moka | 299.95 | jsonld",
-  "Chargeur MagSafe (1 m) | 49.0 | jsonld",
-  "Chargeur MagSafe (2 m) | 59.0 | jsonld",
-  "Chargeur Qi2.2 PowerBug de Twelve South | 49.95 | jsonld",
-  "Chargeur de voyage 3‑en‑1 Roam de mophie | 129.95 | jsonld",
-  "Chargeur rapide magnétique porte-clé WatchIt de Scosche pour Apple Wat | 34.95 | jsonld",
-  "Chargeur sans fil 3-en-1 Podium de Nimble | 139.95 | jsonld",
-  "Chargeur sans fil pliable 3-en-1 de Nimble | 159.95 | jsonld",
   "Coque EvoClear de Tech21 pour AirPods 5 - Transparent | 34.95 | jsonld",
   "Coussinets pour AirPods Max - Minuit | 79.0 | jsonld",
-  "Cube 3-en-1 Anker avec Qi2 - Blanc | 109.95 | jsonld",
-  "Câble de charge USB-C vers USB-C Pro 3 de Zens | 109.95 | jsonld",
   "EarPods (USB-C) | 19.0 | jsonld",
   "EarPods (connecteur Lightning) | 19.0 | jsonld",
   "Embouts pour AirPods Pro 3 - 2 jeux (XXS) | 10.0 | jsonld",
   "Embouts pour AirPods Pro 3 - 5 paires | 15.0 | jsonld",
   "EvoClear pour AirPods Max de Tech21 | 49.95 | jsonld",
-  "Forté de Twelve South pour chargeur MagSafe | 54.95 | jsonld",
   "HomePod - Minuit | 399.0 | jsonld",
   "HomePod mini 2 (RED) - Rouge | 169.0 | jsonld",
   "Kit de coussinets Beats 360 – Coussinets UltraPlush pour écouteurs et  | 59.95 | jsonld",
   "Kit de coussinets Beats 360 – Coussinets en maille technique pour écou | 59.95 | jsonld",
   "Kit de nettoyage Belkin pour AirPods | 14.95 | jsonld",
-  "Kit de voyage Daily de Nimble | 109.95 | jsonld",
   "Lot de 2 lanières Tech21 | 19.95 | jsonld",
   "Powerbeats Fit – Écouteurs de sport sans fil parfaitement ajustés – Ro | 229.95 | jsonld",
   "Powerbeats Pro 2 – Écouteurs hautes performances – Orange électrique | 299.95 | jsonld",
-  "Socle de recharge BoostCharge 2-en-1 magnétique et pliable de Belkin | 79.95 | jsonld",
-  "Station de charge de voyage USB‑C Qi2.2 2-en-1 ButterFly SE de Twelve  | 74.95 | jsonld",
-  "Station de charge magnétique BoostCharge Pro 3-en-1 de Belkin | 149.95 | jsonld",
-  "Station de charge magnétique UltraCharge Pro 3-en-1 de Belkin | 139.95 | jsonld",
-  "Station de charge magnétique de voyage 2-en-1 BoostCharge Pro de Belki | 139.95 | jsonld",
-  "Station de charge magnétique double BoostCharge de Belkin | 89.95 | jsonld",
-  "Station de charge sans fil 2-en-1 BOOST↑CHARGE™ PRO avec MagSafe de Be | 129.95 | jsonld",
-  "Station de charge sans fil 3-en-1 HiRise 3 Deluxe de Twelve South - No | 179.95 | jsonld",
-  "Station de recharge 2-en-1 aimantée et pliable UltraCharge Pro de Belk | 149.95 | jsonld",
-  "Support de charge sans fil 3-en-1 de mophie | 129.95 | jsonld",
-  "Support de charge sans fil 4-en-1 de mophie | 159.95 | jsonld",
-  "Système de chargeur/batterie Powerstack de Nimble | 99.95 | jsonld",
   "Transmetteur Bluetooth AirFly Pro 2 Deluxe de Twelve South | 79.95 | jsonld",
   "Transmetteur Bluetooth AirFly Pro 2 de Twelve South | 69.95 | jsonld",
   "des AirPods Pro 3 avec Dragonne (RED) | 269.0 | dom-price",
