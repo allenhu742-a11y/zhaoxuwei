@@ -8,9 +8,9 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone",
    "title": "Kup iPhone’a - Apple (PL)",
    "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/shop/shld/work/v3/q?jr=30",
     "https://www.apple.com/pl/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true"
    ],
@@ -39,20 +39,20 @@
    "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Kup iPhone’a Potrzebujesz pomocy w zakupach? Zadzwoń pod numer 800‑702‑322. Wszystkie modele Dodatki do iPhone’a Tylko w Apple Konfiguracja i wsparcie Radość z iPhone’a Wszystkie modele. Który dla Ciebie? NOWOŚĆ iPhone Duo - NOWOŚĆ W zbliżeniu - iPhone Duo Od 9999 zł Kup - iPhone Duo NOWOŚĆ iPhone 18 Pro i iPhone 18 Pro Max - NOWOŚĆ W zbliżeniu - iPhone 18 Pro i iPhone 18 Pro Max Od 6299 zł Kup - iPhone 18 Pro i iPhone 18 Pro Max iPhone Air W zbliżeniu - iPhone Air Od 5799 zł Kup - iPhone Air iPhone 17 W zbliżeniu - iPhone 17 Od 4499 zł Kup - iPhone 17 iPhone 17e W zbliżeniu - iPhone 17e Od 3499 zł Kup - iPhone 17e iPhone 16 W zbliżeniu - iPhone 16 Od 3999 zł Kup - iPhone 16 PORÓWNAJ WSZYSTKIE MODELE Który dla Ciebie? - (Otwiera się w nowym oknie) Zobacz akcesoria do iPhone’a. Wstecz - Wszystkie modele. Dalej - Wszystkie modele. Dodatki do iPhone’a. Wybierz idealny prezent. AKCESORIA NA ŚWIĘTA Razem lepsze. - (Otwiera się w nowym oknie) Nowość Etui z tkaniny TechWoven z MagSafe do iPhone’a 18 Pro - burgund - Nowość 319,00 zł Nowość Etui Folio do iPhone’a Duo z podpórką – jasnobeżowe - Nowość 629,00 zł Nowość Słuchawki AirPods Pro 3 z paskiem na nadgarstek (RED) - Nowość 1 199,00 zł Nowość AirTag z brelokiem z tkaniny FineWoven do AirTaga (RED) - Nowość 299,00 zł Tylko w Apple etui mophie Frost z podpórką do iPhone’a 18 Pro Max - Tylko w Apple 229,00 zł Tylko w Apple Etui Tech21 FlexPulse Fauxven Art",
    "json_samples": [
     {
+     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"e75b7bde\", \"title\": \"Podręczne łącza\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"658469ae\", \"text\": \"Stan zamówienia\", \"url\": \"/pl/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"54dfd434\", \"title\": \"Sklepy specjalne\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"9a8ea065\", \"text\": \"Odnowione i certyfikowane\", \"url\": \"/pl/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"cb6f090b\", \"text\": \"Edukacja\", \"url\": \"/pl/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"3478ae43\", \"title\": \"Zobacz\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"864fbe43\", \"text\": \"Kup prezenty\", \"url\": \"/pl/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"087afb59\", \"text\": \"Mac\", \"url\": \"/pl/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"626ee1c2\", \"text\": \"iPad\", \"url\": \"/pl/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"b5a39f77\", \"text\": \"iPhone\", \"url\": \"/pl/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"8b2c2f5a\", \"text\": \"Apple Watch\", \"url\": \"/pl/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple watch\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b69ecf\", \"text\": \"AirPods\", \"url\": \"/pl/shop/goto/airpods/accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"airpods\"}], \"ariaLabel\": \"\"}, {\"id\": \"a1ca647c\", \"text\": \"Akcesoria\", \"url\": \"/pl/shop/goto/buy_accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"va"
+    },
+    {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-     "body": "{\"id\": \"EIZZi7gNRn-OQrgku4-ihQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"4SLgfKBhQayfJyVPcMKOTA\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/pl/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
      "body": "{\"items\": 0, \"ttl\": 180, \"api\": {\"flyout\": \"/%5Bstorefront%5D/shop/bag/flyout\", \"addToBag\": \"/%5Bstorefront%5D/shop/bag/add?product=%5Bpart%5D\"}}"
     },
     {
-     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"e75b7bde\", \"title\": \"Podręczne łącza\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"658469ae\", \"text\": \"Stan zamówienia\", \"url\": \"/pl/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"54dfd434\", \"title\": \"Sklepy specjalne\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"9a8ea065\", \"text\": \"Odnowione i certyfikowane\", \"url\": \"/pl/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"cb6f090b\", \"text\": \"Edukacja\", \"url\": \"/pl/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"3478ae43\", \"title\": \"Zobacz\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"864fbe43\", \"text\": \"Kup prezenty\", \"url\": \"/pl/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"087afb59\", \"text\": \"Mac\", \"url\": \"/pl/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"626ee1c2\", \"text\": \"iPad\", \"url\": \"/pl/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"b5a39f77\", \"text\": \"iPhone\", \"url\": \"/pl/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"8b2c2f5a\", \"text\": \"Apple Watch\", \"url\": \"/pl/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple watch\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b69ecf\", \"text\": \"AirPods\", \"url\": \"/pl/shop/goto/airpods/accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"airpods\"}], \"ariaLabel\": \"\"}, {\"id\": \"a1ca647c\", \"text\": \"Akcesoria\", \"url\": \"/pl/shop/goto/buy_accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"va"
-    },
-    {
      "url": "https://www.apple.com/shop/shld/work/v3/q?jr=30",
-     "body": "{\"challenge\": \"4dc91c77b7585c845397d9a2fdf1e995dd670921a43a6bdc3eace9eab2afe78ead47e196eb4e279b8e6300e68fa7488b\", \"challenge_version\": 3, \"t\": 1796773596.406, \"algorithm\": \"SHA-384\", \"timeout\": 3000, \"signature\": \"d822a6686bd08926d84c276bc0baae1629461ee8a1e049258e9c5b8f54bf9edd\", \"salt\": \"297d2c12b586e2d939cd779d2f388d33244d3d1b69f11acffab258e2163d6c930f82adc2736c26bdfbfcca903dbe6060\", \"X\": \"5bea0e0f4f5e7fd1efe855667efa26b7ed46ce3040ffcb0399867022df5ce512\"}"
+     "body": "{\"signature\": \"941d9231fb189c326456243dc4ffb00d7e20e2f274a18a6dad7e0366053a2758\", \"timeout\": 3000, \"challenge_version\": 3, \"X\": \"3bf7becde03a416cdb886d861a3c842b02b94c2d2f37e6e1578d82053ca03682\", \"salt\": \"c6f08aa064d286063ccdb6bf7824986d4001103080da85ca70dd7e1831f89afdb1f714a5d9de42b22c01cf0d4a73317f\", \"algorithm\": \"SHA-384\", \"challenge\": \"f9b73631db1e5a2ad071e4a7a1070806b00ff873a2aebe56cff2e6aae61bb3b7e09c9083ee7ef0f655d33387c1494242\", \"t\": 1796859094.28}"
     }
    ]
   },
@@ -94,11 +94,11 @@
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-     "body": "{\"id\": \"EIZZi7gNRn-OQrgku4-ihQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"4SLgfKBhQayfJyVPcMKOTA\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/pl/shop/api/digital-mat?path=library/step0_ipad/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"enableDarkTheme\": false, \"familyTypes\": [{\"valuePropsContent\": {\"items\": [{\"index\": 0, \"value\": \"\", \"position\": 1, \"even\": true, \"first\": true, \"last\": false}, {\"index\": 1, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n\\t<div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n\\t\\t\\n<svg width=\\\"23\\\" height=\\\"25\\\" viewBox=\\\"0 0 23 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m22.4825 12.8467-2.9209-3.2085c-.4121-.4473-.8828-.6382-1.5752-.6382h-1.9863v-2.505c0-1.3807-1.1194-2.5-2.5-2.5h-11.0001c-1.3806 0-2.5 1.1194-2.5 2.5v9.75c0 1.3808 1.1194 2.5 2.5 2.5h.5479c.2258 1.2913 1.3462 2.275 2.7021 2.275s2.28-.7235 2.6721-2.0201h6.6808c.3199 1.1639 1.3814 2.02 2.647 2.02 1.3477 0 2.4639-.9707 2.6997-2.25h.7349c1.1367 0 1.8154-.6689 1.8154-1.7896v-2.8081c0-.498-.1914-.9849-.5176-1.3257zm-15.0562 5.8984c-.2087.7333-.8772 1.275-1.6763 1.275s-1.4675-.5417-1.6763-1.275c-.0432-.152-.0737-.3093-.0737-.475 0-.1841.0364-.3582.0894-.525.2246-.7075.8799-1.225 1.6606-1.225s1.436.5175 1.6606 1.225c.053.1668.0894.3409.0894.525 0 .1657-.0305.3229-.0737.475zm1.0208-.745c-.1238-1.3988-1.3582-2.4799-2.697-2.4799s-2.4517.9578-2.697 2.225h-.553c-.8271 0-1.5-.6729-1.5-1.5v-9.7502c0-.8271.6729-1.5 1.5-1.5h10.9999c.8271 0 1.5.6729 1.5 1.5v11.505h-6.553zm10.9714.7701c-.2168.7203-.8784 1.25-1.6685 1.25s-1.4517-.5297-1.6685-1.25c-.0479-.1595-.0815-.3251-.0815-.5s.0337-.3405.0815-.5c.2168-.7203.8784-1.25 1.6685-1.25s1.4517.5297 1.6685 1.25c.0479.1595.0815.3251.0815.5s-.0337.3405-.0815.5zm2.5815-1.7896c0 .5684-.2285.7896-.8154.7896h-.7349c-.2358-1.2794-1.3521-2.25-2.6997-2.25-.6687 0-1.2734.2482-1.75.645v-6.165h1.9863c.4102 0 .623.0796.8379.3135l2.9268 3.2148c.1562.1636.249.4043.249.644zm-1.3238-3.3608c.1084.1198.1738.2113.1738.3803h-3.3066c-.3335 0-.5435-.2042-.5435-.5282v-2.4718h1.0725c.2534 0 .4419.0986.594.2676l2.0097 2.3521z\\\" />\\n</svg>\\n\\t</div>\\n</div>\\n<div class=\\\"rf-digitalmat-valueprops-description\\\">\\n\\t<h3 class=\\\"rf-digitalmat-valueprops-header\\\">\\n\\t\\tBezpłatna dostawa\\n\\t</h3>\\n\\tI&nbsp;bezpłatne zwroty. Daty dostawy zostaną podane po&nbsp;przejściu do&nbsp;kasy.\\n</div>\", \"position\": 2, \"even\": false, \"first\": false, \"last\": false}, {\"index\": 2, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n    <div class=\\\"as-svgicon-container dd-color-steel-blue\\\">\\n        \\n<svg width=\\\"20\\\" height=\\\"25\\\" viewBox=\\\"0 0 20 25\\\" class=\\\"dd-glyph-svg dd-glyph-redu"
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"iPad Pro\", \"tabDescriptionLabel\": \"Rozmiar wyświetlacza\", \"enableDarkTheme\": false, \"familyTypes\": [{\"basePart\": \"MDWK4\", \"footer\": \"<ol>\\n    <li>System Apple&nbsp;Intelligence jest dostępny z&nbsp;Siri i&nbsp;językiem urządzenia ustawionym na angielski, chiński (tradycyjny), chiński (uproszczony), duński, francuski, hiszpański, japoński, koreański, niderlandzki, niemiecki, norweski, portugalski, szwedzki, turecki, wietnamski lub włoski. Niektóre funkcje mogą nie być dostępne we&nbsp;wszystkich regionach i&nbsp;językach. Niektóre urządzenia mogą nie być dostępne we wszystkich regionach. Funkcja Siri&nbsp;AI początkowo nie będzie dostępna w&nbsp;UE dla systemu iOS. Określone funkcje systemu Apple&nbsp;Intelligence oparte na modelach działających po stronie serwera podlegają limitom dziennego wykorzystania. Dotyczy to między innymi inteligentnych narzędzi do edycji zdjęć, funkcji Image&nbsp;Playground oraz modeli AFM&nbsp;3&nbsp;Cloud w&nbsp;Skrótach. Limity dzienne mogą się różnić w&nbsp;zależności od funkcji, złożoności żądania, obciążenia systemu, zasad systemu i&nbsp;innych czynników. Rozszerzony dostęp do takich funkcji będzie w&nbsp;przyszłości płatny. Korzystanie z&nbsp;tych funkcji podlega postanowieniom regulaminu korzystania z&nbsp;Apple Intelligence. Więcej informacji na stronie <a href=\\\"https://apple.com/pl/apple-intelligence\\\" target=\\\"_blank\\\">https://apple.com/pl/apple-intelligence<span class=\\\"a11y\\\"> (Otwiera się w&nbsp;nowym oknie)</span></a>.</li>\\n    <li>Wyświetlacze mają zaokrąglone rogi. Przy założeniu, że powierzchnia urządzenia jest prostokątem, iPad&nbsp;Pro 13&nbsp;cali ma przekątną 13&nbsp;cali, a&nbsp;iPad&nbsp;Pro 11&nbsp;cali ma przekątną 11,1&nbsp;cala. Faktyczny obszar wyświetlania jest mniejszy.</li>\\n    \\n    <li>Akcesoria sprzedawane oddzielnie w&nbsp;zależności od dostępności.</li>\\n</ol>\", \"primaryButton\": \"Kup\", \"productName\": \"iPad Pro 11 cali\", \"productImages\": {\"items\": [{\"index\": 0, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipadpro11-digitalmat-gallery-1-202404?wid=728&hei=666&fmt=jpeg&qlt=90&.v=UXVFY3VaaTg1Y0ZJTnlIMXY0b1VhZlRhSXFkOFhqdTgvUmc4VitXa2VzZFJ4eU1GZzRtNm5oQnN2QW1zUW9UeFl1V3dXQmdJWnFRbkcraVFaYnkzVFd5T3RkT0J1ZUFOQnovVVk3R3dLM0ltbzVCSGtEbW9RaTNsbTM2bmdVY3g\", \"type\": \"image/jpeg\"}], \"width\": \"364\", \"height\": \"333\", \"attrs\": \"\", \"imageName\": \"ipadpro11-digitalmat-gallery-"
     }
    ]
   },
@@ -138,11 +138,11 @@
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-     "body": "{\"id\": \"EIZZi7gNRn-OQrgku4-ihQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"4SLgfKBhQayfJyVPcMKOTA\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/pl/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"enableDarkTheme\": false, \"familyTypes\": [{\"valuePropsContent\": {\"items\": [{\"index\": 0, \"value\": \"\", \"even\": true, \"position\": 1, \"first\": true, \"last\": false}, {\"index\": 1, \"value\": \"\", \"even\": false, \"position\": 2, \"first\": false, \"last\": false}, {\"index\": 2, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n\\t<div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n\\t\\t\\n<svg width=\\\"23\\\" height=\\\"25\\\" viewBox=\\\"0 0 23 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m22.4825 12.8467-2.9209-3.2085c-.4121-.4473-.8828-.6382-1.5752-.6382h-1.9863v-2.505c0-1.3807-1.1194-2.5-2.5-2.5h-11.0001c-1.3806 0-2.5 1.1194-2.5 2.5v9.75c0 1.3808 1.1194 2.5 2.5 2.5h.5479c.2258 1.2913 1.3462 2.275 2.7021 2.275s2.28-.7235 2.6721-2.0201h6.6808c.3199 1.1639 1.3814 2.02 2.647 2.02 1.3477 0 2.4639-.9707 2.6997-2.25h.7349c1.1367 0 1.8154-.6689 1.8154-1.7896v-2.8081c0-.498-.1914-.9849-.5176-1.3257zm-15.0562 5.8984c-.2087.7333-.8772 1.275-1.6763 1.275s-1.4675-.5417-1.6763-1.275c-.0432-.152-.0737-.3093-.0737-.475 0-.1841.0364-.3582.0894-.525.2246-.7075.8799-1.225 1.6606-1.225s1.436.5175 1.6606 1.225c.053.1668.0894.3409.0894.525 0 .1657-.0305.3229-.0737.475zm1.0208-.745c-.1238-1.3988-1.3582-2.4799-2.697-2.4799s-2.4517.9578-2.697 2.225h-.553c-.8271 0-1.5-.6729-1.5-1.5v-9.7502c0-.8271.6729-1.5 1.5-1.5h10.9999c.8271 0 1.5.6729 1.5 1.5v11.505h-6.553zm10.9714.7701c-.2168.7203-.8784 1.25-1.6685 1.25s-1.4517-.5297-1.6685-1.25c-.0479-.1595-.0815-.3251-.0815-.5s.0337-.3405.0815-.5c.2168-.7203.8784-1.25 1.6685-1.25s1.4517.5297 1.6685 1.25c.0479.1595.0815.3251.0815.5s-.0337.3405-.0815.5zm2.5815-1.7896c0 .5684-.2285.7896-.8154.7896h-.7349c-.2358-1.2794-1.3521-2.25-2.6997-2.25-.6687 0-1.2734.2482-1.75.645v-6.165h1.9863c.4102 0 .623.0796.8379.3135l2.9268 3.2148c.1562.1636.249.4043.249.644zm-1.3238-3.3608c.1084.1198.1738.2113.1738.3803h-3.3066c-.3335 0-.5435-.2042-.5435-.5282v-2.4718h1.0725c.2534 0 .4419.0986.594.2676l2.0097 2.3521z\\\" />\\n</svg>\\n\\t</div>\\n</div>\\n<div class=\\\"rf-digitalmat-valueprops-description\\\">\\n\\t<h3 class=\\\"rf-digitalmat-valueprops-header\\\">\\n\\t\\tBezpłatna dostawa\\n\\t</h3>\\n\\tI&nbsp;bezpłatne zwroty. Daty dostawy zostaną podane po&nbsp;przejściu do&nbsp;kasy.\\n</div>\", \"even\": true, \"position\": 3, \"first\": false, \"last\": true}], \"size\": 3}, \"exploreLink\": {\"url\": \"https://www.apple.com/pl/apple-watch-series-12\", \"text\": \"Poznaj bliżej Apple Watch Series 12\", \"dataVar\": "
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"enableDarkTheme\": false, \"familyTypes\": [{\"productPrice\": {\"priceData\": {\"fullPrice\": {\"priceString\": \"Od <span class=\\\"nowrap\\\">1899 zł</span>\", \"raw\": {\"price\": \"1899.00\"}}, \"refurbProduct\": false}, \"staticAssets\": {\"priceSeparator\": \" \"}, \"templateId\": \"NO_MONTHLY\"}, \"violator\": \"NOWOŚĆ\", \"availableInText\": \"Dostępny w {count} kolorach\", \"valuePropsTitle\": \"Apple robi różnicę\", \"valuePropsContent\": {\"items\": [{\"index\": 0, \"value\": \"\", \"position\": 1, \"last\": false, \"even\": true, \"first\": true}, {\"index\": 1, \"value\": \"\", \"position\": 2, \"last\": false, \"even\": false, \"first\": false}, {\"index\": 2, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n\\t<div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n\\t\\t\\n<svg width=\\\"23\\\" height=\\\"25\\\" viewBox=\\\"0 0 23 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m22.4825 12.8467-2.9209-3.2085c-.4121-.4473-.8828-.6382-1.5752-.6382h-1.9863v-2.505c0-1.3807-1.1194-2.5-2.5-2.5h-11.0001c-1.3806 0-2.5 1.1194-2.5 2.5v9.75c0 1.3808 1.1194 2.5 2.5 2.5h.5479c.2258 1.2913 1.3462 2.275 2.7021 2.275s2.28-.7235 2.6721-2.0201h6.6808c.3199 1.1639 1.3814 2.02 2.647 2.02 1.3477 0 2.4639-.9707 2.6997-2.25h.7349c1.1367 0 1.8154-.6689 1.8154-1.7896v-2.8081c0-.498-.1914-.9849-.5176-1.3257zm-15.0562 5.8984c-.2087.7333-.8772 1.275-1.6763 1.275s-1.4675-.5417-1.6763-1.275c-.0432-.152-.0737-.3093-.0737-.475 0-.1841.0364-.3582.0894-.525.2246-.7075.8799-1.225 1.6606-1.225s1.436.5175 1.6606 1.225c.053.1668.0894.3409.0894.525 0 .1657-.0305.3229-.0737.475zm1.0208-.745c-.1238-1.3988-1.3582-2.4799-2.697-2.4799s-2.4517.9578-2.697 2.225h-.553c-.8271 0-1.5-.6729-1.5-1.5v-9.7502c0-.8271.6729-1.5 1.5-1.5h10.9999c.8271 0 1.5.6729 1.5 1.5v11.505h-6.553zm10.9714.7701c-.2168.7203-.8784 1.25-1.6685 1.25s-1.4517-.5297-1.6685-1.25c-.0479-.1595-.0815-.3251-.0815-.5s.0337-.3405.0815-.5c.2168-.7203.8784-1.25 1.6685-1.25s1.4517.5297 1.6685 1.25c.0479.1595.0815.3251.0815.5s-.0337.3405-.0815.5zm2.5815-1.7896c0 .5684-.2285.7896-.8154.7896h-.7349c-.2358-1.2794-1.3521-2.25-2.6997-2.25-.6687 0-1.2734.2482-1.75.645v-6.165h1.9863c.4102 0 .623.0796.8379.3135l2.9268 3.2148c.1562.1636.249.4043.249.644zm-1.3238-3.3608c.1084.1198.1738.2113.1738.3803h-3.3066c-.3335 0-.5435-.2042-.5435-.5282v-2.4718h1.0725c.2534 0 .4419.0986.594.2676l2.0097 2.3521z\\\" />\\n</svg>\\n\\t</div>\\n</div>\\n<div class=\\\"rf-digitalmat-valueprops-description\\\">\\n\\t<h3 class=\\\"rf-digitalmat-valueprops-he"
     }
    ]
   },
@@ -198,7 +198,7 @@
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-     "body": "{\"id\": \"EIZZi7gNRn-OQrgku4-ihQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"4SLgfKBhQayfJyVPcMKOTA\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     }
    ]
   },
@@ -208,8 +208,8 @@
    "final_url": "https://www.apple.com/pl/shop/buy-homepod",
    "title": "Nie znaleziono strony - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL"
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
    ],
    "links": [],
    "tiles": [],
@@ -218,12 +218,12 @@
    "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Nie znaleziono wybranej przez Ciebie strony. Szukaj w apple.com submit Lub skorzystaj z mapy witryny Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organizacji zbiorowego zarządzania prawami autorskimi, ale nie obejmują kosztów dostawy, chyba że podano inaczej. Stawka podatku VAT dla oprogramowania do pobrania w formie elektronicznej lub innych produktów firmy Apple sklasyfikowanych jako usługi zgodnie z przepisami UE dotyczącymi podatku VAT wynosi 23%, ponieważ podatek VAT jest naliczany w kraju lub regionie, w którym firma Apple Distribution International Ltd. dostarcza takie produkty, czyli w Irlandii. Apple Nie znaleziono strony Kupuj i poznawaj Sklep Mac iPad iPhone Watch AirPods TV i Dom AirTag Akcesoria Karty upominkowe Portfel Apple Apple Pay Konto Zarządzaj swoim kontem Apple Konto w Apple Store iCloud.com Rozrywka Apple One Apple TV Apple Music Apple Arcade App Store Apple Store Aplikacja Apple Store Produkty odnowione i certyfikowane Stan zamówienia Pomoc w zakupach Dla biznesu Apple i biznes Kupuj do firmy Dla edukacji Apple i edukacja Zakupy na uczelnię Wartości Apple Prywatność O firmie Apple Newsroom Apple Leadership Praca Gwarancja Inwestorzy Etyka i zgodność z prawem Kontakt z Apple Inne sposoby zakupu: znajdź sprzedawcę w pobliżu. Lub zadzwoń pod numer 800‑702‑322. Copyright © 2026 Apple Inc. Wszelkie prawa zastrzeżone. Polityka prywatności Wyko",
    "json_samples": [
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-     "body": "{\"id\": \"EIZZi7gNRn-OQrgku4-ihQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
-    },
-    {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"e75b7bde\", \"title\": \"Podręczne łącza\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"658469ae\", \"text\": \"Stan zamówienia\", \"url\": \"/pl/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"54dfd434\", \"title\": \"Sklepy specjalne\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"9a8ea065\", \"text\": \"Odnowione i certyfikowane\", \"url\": \"/pl/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"cb6f090b\", \"text\": \"Edukacja\", \"url\": \"/pl/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"3478ae43\", \"title\": \"Zobacz\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"864fbe43\", \"text\": \"Kup prezenty\", \"url\": \"/pl/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"087afb59\", \"text\": \"Mac\", \"url\": \"/pl/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"626ee1c2\", \"text\": \"iPad\", \"url\": \"/pl/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"b5a39f77\", \"text\": \"iPhone\", \"url\": \"/pl/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"8b2c2f5a\", \"text\": \"Apple Watch\", \"url\": \"/pl/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple watch\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b69ecf\", \"text\": \"AirPods\", \"url\": \"/pl/shop/goto/airpods/accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"airpods\"}], \"ariaLabel\": \"\"}, {\"id\": \"a1ca647c\", \"text\": \"Akcesoria\", \"url\": \"/pl/shop/goto/buy_accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"va"
+    },
+    {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+     "body": "{\"id\": \"4SLgfKBhQayfJyVPcMKOTA\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     }
    ]
   },
@@ -233,10 +233,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
    "title": "Kup iPhone’a Duo - Apple (PL)",
    "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=5ef0b7810f6e99d4f41bd558319261178aae244c4d93a4e269af57e99ba1ac324d82b70c331af09af1d2e63192905b2f1001685944f39e2b2"
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=f115dda17da65e9dfac5b28192a42bdf51f3db0268736cf3297d2a11be10f0783b12045e3f25293fa03dc4810abdcd6a05ffaf94f13e983ab"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -268,15 +268,15 @@
     "Od 9999 zł",
     "Od 9999 zł",
     "Od 9999 zł",
-    "Od 9999 zł",
-    "Od 9999 zł"
+    "Od 10 999 zł",
+    "Od 12 999 zł"
    ],
    "items_by_source": {
     "apple-bootstrap": 8,
     "jsonld": 1,
     "dom-tile": 12
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + iPhone Duo Od 9999 zł Bezpłatna dostawa Nowość Kup iPhone’a Duo Od 9999 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPhone Duo Poprzedni obraz w galerii Następny obraz w galerii Kolor. Wybierz swój ulubiony. Kolor gwiezdna biel nocne niebo Porównaj rozmiary wyświetlaczy iPhone’a Duo i iPhone’a Pro Max. Pokaż więcej Pojemność. Ile pamięci potrzebujesz? 256 GB Przypis 1 Od 9999 zł 512 GB Przypis 1 Od 10 999 zł 1 TB Przypis 1 Od 12 999 zł 2 TB Przypis 1 Od 15 999 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Twój nowy iPhone już czeka. Teraz Twój ruch. Od 9999 zł Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Masz pytania? Zadzwoń pod numer 800‑702‑322. Szczegółowe informacje na temat dostawy zostaną wyświetlone na stronie płatności. Bezpłatna dostawa Kontynuuj Zawartość opakowania iPhone Duo Przewód zasilający USB‑C Ochrona środowiska według Apple. Żeby osiągnąć neutralność węglową do 2030 roku, iPhone’a Duo sprzedajemy bez zasilacza i słuchawek EarPods. W pudełku znajdziesz przewód USB‑C do szybkiego ładowania zgodny z zasilaczami USB‑C i portami w komputerach. Zachęcamy do korzystania z dowolnego zgodnego zasilacza USB‑C. Jeśli potrzebujesz nowego zasilacza lub nowych słuchawek od Apple, możesz je dokupić. Tw"
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Nowość Kup iPhone’a Duo Od 9999 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPhone Duo Poprzedni obraz w galerii Następny obraz w galerii Kolor. Wybierz swój ulubiony. Kolor gwiezdna biel nocne niebo Porównaj rozmiary wyświetlaczy iPhone’a Duo i iPhone’a Pro Max. Pokaż więcej Pojemność. Ile pamięci potrzebujesz? 256 GB Przypis 1 Od 9999 zł 512 GB Przypis 1 Od 10 999 zł 1 TB Przypis 1 Od 12 999 zł 2 TB Przypis 1 Od 15 999 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Twój nowy iPhone już czeka. Teraz Twój ruch. Od 9999 zł Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Masz pytania? Zadzwoń pod numer 800‑702‑322. Szczegółowe informacje na temat dostawy zostaną wyświetlone na stronie płatności. Bezpłatna dostawa Kontynuuj Zawartość opakowania iPhone Duo Przewód zasilający USB‑C Ochrona środowiska według Apple. Żeby osiągnąć neutralność węglową do 2030 roku, iPhone’a Duo sprzedajemy bez zasilacza i słuchawek EarPods. W pudełku znajdziesz przewód USB‑C do szybkiego ładowania zgodny z zasilaczami USB‑C i portami w komputerach. Zachęcamy do korzystania z dowolnego zgodnego zasilacza USB‑C. Jeśli potrzebujesz nowego zasilacza lub nowych słuchawek od Apple, możesz je dokupić. Twój nowy iPhone. A z nim znacznie więcej. "
   },
   {
    "url": "https://www.apple.com/pl/shop/buy-iphone/iphone-18-pro",
@@ -284,10 +284,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-18-pro",
    "title": "iPhone 18 Pro i iPhone 18 Pro Max - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=ed6b526aef7b49838b9b6b963654ec660011ebe79a94ca3b823226b2af731aa81c696eb2773219617abcc7ea05f70905f9dadaf05374b6d35"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=d426fd1b6f3ff47461313ca72eddb7f1f50bfb08c13cfe68e53b0ae8d79fe809b627624bbb22d606d88397012ed630f2b2284c2494dc0c5fd",
+    "https://www.apple.com/pl/shop/favoritesx/fetch"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -322,7 +322,7 @@
     "Od 6299 zł",
     "Od 6299 zł",
     "Od 6299 zł",
-    "Od 6299 zł",
+    "Od 6799 zł",
     "Od 6299 zł"
    ],
    "items_by_source": {
@@ -330,7 +330,7 @@
     "jsonld": 2,
     "dom-tile": 36
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + iPhone 18 Pro Od 6299 zł Bezpłatna dostawa Nowość Kup iPhone’a 18 Pro Od 6299 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPhone 18 Pro Poprzedni obraz w galerii Następny obraz w galerii Model. Który jest najlepszy dla Ciebie? iPhone 18 Pro Wyświetlacz o przekątnej 6,3 cala Przypis 2 Od 6299 zł iPhone 18 Pro Max Wyświetlacz o przekątnej 6,9 cala Przypis 2 Od 6799 zł Nie wiesz, który model wybrać? Sprawdź różnice w wielkości ekranu i długości działania baterii. Pokaż więcej Kolor. Wybierz swój ulubiony. Kolor burgund błękit lodowca srebrny czarny Pojemność. Ile pamięci potrzebujesz? 256 GB Przypis 1 Od 6299 zł 512 GB Przypis 1 Od 7299 zł 1 TB Przypis 1 Od 9299 zł 2 TB Przypis 1 Od 12 299 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Twój nowy iPhone już czeka. Teraz Twój ruch. Od 6299 zł Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Masz pytania? Zadzwoń pod numer 800‑702‑322. Szczegółowe informacje na temat dostawy zostaną wyświetlone na stronie płatności. Bezpłatna dostawa Kontynuuj Zawartość opakowania iPhone 18 Pro Przewód zasilający USB‑C Ochrona środowiska według Apple. Żeby osiągnąć neutralność węglową do 2030 roku (Otwiera się w nowym oknie) , iPhone’a 18 Pro i iPhone’a 18 Pro Max sprzedajemy bez za"
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Nowość Kup iPhone’a 18 Pro Od 6299 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPhone 18 Pro Poprzedni obraz w galerii Następny obraz w galerii Model. Który jest najlepszy dla Ciebie? iPhone 18 Pro Wyświetlacz o przekątnej 6,3 cala Przypis 2 Od 6299 zł iPhone 18 Pro Max Wyświetlacz o przekątnej 6,9 cala Przypis 2 Od 6799 zł Nie wiesz, który model wybrać? Sprawdź różnice w wielkości ekranu i długości działania baterii. Pokaż więcej Kolor. Wybierz swój ulubiony. Kolor burgund błękit lodowca srebrny czarny Pojemność. Ile pamięci potrzebujesz? 256 GB Przypis 1 Od 6299 zł 512 GB Przypis 1 Od 7299 zł 1 TB Przypis 1 Od 9299 zł 2 TB Przypis 1 Od 12 299 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Twój nowy iPhone już czeka. Teraz Twój ruch. Od 6299 zł Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Masz pytania? Zadzwoń pod numer 800‑702‑322. Szczegółowe informacje na temat dostawy zostaną wyświetlone na stronie płatności. Bezpłatna dostawa Kontynuuj Zawartość opakowania iPhone 18 Pro Przewód zasilający USB‑C Ochrona środowiska według Apple. Żeby osiągnąć neutralność węglową do 2030 roku (Otwiera się w nowym oknie) , iPhone’a 18 Pro i iPhone’a 18 Pro Max sprzedajemy bez zasilacza i słuchawek EarPods. W pudełku znajdz"
   },
   {
    "url": "https://www.apple.com/pl/shop/buy-iphone/iphone-air",
@@ -338,10 +338,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-air",
    "title": "Kup iPhone’a Air - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=dfb7088e151e147d1a65e1d15b97c12bf1af372c18b25e4efea80081e4a6f6bf2fb0254b37e1ff0460e5b0cc2a5dc691abfe5067d261cc019"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+    "https://www.apple.com/pl/shop/favoritesx/fetch",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=dbd4444d2c75db4803e31e601abcd5076646fe586128ca83b22b7fa5ca0562e91698f6e9bc0118566933a3ed1883c18827b9db17686df789c"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -376,15 +376,15 @@
     "Od 5799 zł",
     "Od 5799 zł",
     "Od 5799 zł",
-    "Od 5799 zł",
-    "Od 5799 zł"
+    "Od 6799 zł",
+    "Od 8799 zł"
    ],
    "items_by_source": {
     "apple-bootstrap": 12,
     "jsonld": 1,
     "dom-tile": 15
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + iPhone Air Od 5799 zł Bezpłatna dostawa Kup iPhone’a Air Od 5799 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPhone Air Poprzedni obraz w galerii Następny obraz w galerii Kolor. Wybierz swój ulubiony. Kolor błękitny biały obłok gwiezdna czerń jasne złoto Pojemność. Ile pamięci potrzebujesz? 256 GB Przypis 1 Od 5799 zł 512 GB Przypis 1 Od 6799 zł 1 TB Przypis 1 Od 8799 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Twój nowy iPhone już czeka. Teraz Twój ruch. Od 5799 zł Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Masz pytania? Zadzwoń pod numer 800‑702‑322. Szczegółowe informacje na temat dostawy zostaną wyświetlone na stronie płatności. Bezpłatna dostawa Kontynuuj Zawartość opakowania iPhone Air Przewód zasilający USB‑C Ochrona środowiska według Apple. Żeby osiągnąć neutralność węglową do 2030 roku, iPhone’a Air sprzedajemy bez zasilacza i słuchawek EarPods. W pudełku znajdziesz przewód USB‑C do szybkiego ładowania zgodny z zasilaczami USB‑C i portami w komputerach. Zachęcamy do korzystania z dowolnego zgodnego zasilacza USB‑C. Jeśli potrzebujesz nowego zasilacza lub nowych słuchawek od Apple, możesz je dokupić. Twój nowy iPhone. A z nim znacznie więcej. Wybrane usługi przez 3 miesiące w prezencie przy zakup"
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Kup iPhone’a Air Od 5799 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPhone Air Poprzedni obraz w galerii Następny obraz w galerii Kolor. Wybierz swój ulubiony. Kolor błękitny biały obłok gwiezdna czerń jasne złoto Pojemność. Ile pamięci potrzebujesz? 256 GB Przypis 1 Od 5799 zł 512 GB Przypis 1 Od 6799 zł 1 TB Przypis 1 Od 8799 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Twój nowy iPhone już czeka. Teraz Twój ruch. Od 5799 zł Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Masz pytania? Zadzwoń pod numer 800‑702‑322. Szczegółowe informacje na temat dostawy zostaną wyświetlone na stronie płatności. Bezpłatna dostawa Kontynuuj Zawartość opakowania iPhone Air Przewód zasilający USB‑C Ochrona środowiska według Apple. Żeby osiągnąć neutralność węglową do 2030 roku, iPhone’a Air sprzedajemy bez zasilacza i słuchawek EarPods. W pudełku znajdziesz przewód USB‑C do szybkiego ładowania zgodny z zasilaczami USB‑C i portami w komputerach. Zachęcamy do korzystania z dowolnego zgodnego zasilacza USB‑C. Jeśli potrzebujesz nowego zasilacza lub nowych słuchawek od Apple, możesz je dokupić. Twój nowy iPhone. A z nim znacznie więcej. Wybrane usługi przez 3 miesiące w prezencie przy zakupie urządzenia Apple Przypis ※. Który dl"
   },
   {
    "url": "https://www.apple.com/pl/shop/buy-iphone/iphone-17",
@@ -392,10 +392,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-17",
    "title": "Kup iPhone’a 17 - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=39b6c96f3bc95fb2c6a6ec9a47ac373257d9ee76ca28a76b28ea4517198b3bbd039e5906701cc9345bf30990ad19d33c2c7f6cc3acaf339dc",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/pl/shop/favoritesx/fetch"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+    "https://www.apple.com/pl/shop/favoritesx/fetch",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=f8ca16bfeb88fe770ece4cb86c2bd4904b83bb7af934e45c30d1c12a28f625463e185a5038dc7238cd009ce0259e78d0e89b8681822468a12"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -427,7 +427,7 @@
     "Od 4499 zł",
     "Od 4499 zł",
     "Od 4499 zł",
-    "Od 4499 zł",
+    "Od 5499 zł",
     "Od 4499 zł"
    ],
    "items_by_source": {
@@ -435,7 +435,7 @@
     "jsonld": 1,
     "dom-tile": 12
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + iPhone 17 Od 4499 zł Bezpłatna dostawa Kup iPhone’a 17 Od 4499 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPhone 17 Poprzedni obraz w galerii Następny obraz w galerii Kolor. Wybierz swój ulubiony. Kolor lawendowy gołębi biały szałwia czarny Pojemność. Ile pamięci potrzebujesz? 256 GB Przypis 1 Od 4499 zł 512 GB Przypis 1 Od 5499 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Twój nowy iPhone już czeka. Teraz Twój ruch. Od 4499 zł Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Masz pytania? Zadzwoń pod numer 800‑702‑322. Szczegółowe informacje na temat dostawy zostaną wyświetlone na stronie płatności. Bezpłatna dostawa Kontynuuj Zawartość opakowania iPhone 17 Przewód zasilający USB‑C Ochrona środowiska według Apple. Żeby osiągnąć neutralność węglową do 2030 roku, iPhone’a 17 sprzedajemy bez zasilacza i słuchawek EarPods. W pudełku znajdziesz przewód USB‑C do szybkiego ładowania zgodny z zasilaczami USB‑C i portami w komputerach. Zachęcamy do korzystania z dowolnego zgodnego zasilacza USB‑C. Jeśli potrzebujesz nowego zasilacza lub nowych słuchawek od Apple, możesz je dokupić. Twój nowy iPhone. A z nim znacznie więcej. Wybrane usługi przez 3 miesiące w prezencie przy zakupie urządzenia Apple Przypis ※. Który dla"
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Kup iPhone’a 17 Od 4499 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPhone 17 Poprzedni obraz w galerii Następny obraz w galerii Kolor. Wybierz swój ulubiony. Kolor lawendowy gołębi biały szałwia czarny Pojemność. Ile pamięci potrzebujesz? 256 GB Przypis 1 Od 4499 zł 512 GB Przypis 1 Od 5499 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Twój nowy iPhone już czeka. Teraz Twój ruch. Od 4499 zł Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Masz pytania? Zadzwoń pod numer 800‑702‑322. Szczegółowe informacje na temat dostawy zostaną wyświetlone na stronie płatności. Bezpłatna dostawa Kontynuuj Zawartość opakowania iPhone 17 Przewód zasilający USB‑C Ochrona środowiska według Apple. Żeby osiągnąć neutralność węglową do 2030 roku, iPhone’a 17 sprzedajemy bez zasilacza i słuchawek EarPods. W pudełku znajdziesz przewód USB‑C do szybkiego ładowania zgodny z zasilaczami USB‑C i portami w komputerach. Zachęcamy do korzystania z dowolnego zgodnego zasilacza USB‑C. Jeśli potrzebujesz nowego zasilacza lub nowych słuchawek od Apple, możesz je dokupić. Twój nowy iPhone. A z nim znacznie więcej. Wybrane usługi przez 3 miesiące w prezencie przy zakupie urządzenia Apple Przypis ※. Który dla Ciebie? Nowość iPhone Duo Największy w"
   },
   {
    "url": "https://www.apple.com/pl/shop/buy-iphone/iphone-17e",
@@ -443,10 +443,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-17e",
    "title": "Kup iPhone’a 17e - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=26b22e7810737650cb5816139dff0b06bd79b4556e964e240965de07705d3ce76b7f517b6fee1c0f0b45bd66698f75643fd4ad4712f9e8dfa"
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=b6b980904c00e42d8d4ee837c3ea48fe4d28095041de5dcec8f7ccc492157aa2596adabfe8dd7694c9e693219962649d1e70b59a38e40bf6d"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -474,7 +474,7 @@
     "Od 3499 zł",
     "Od 3499 zł",
     "Od 3499 zł",
-    "Od 3499 zł",
+    "Od 4499 zł",
     "Od 3499 zł"
    ],
    "items_by_source": {
@@ -482,7 +482,7 @@
     "jsonld": 1,
     "dom-tile": 8
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + iPhone 17e Od 3499 zł Bezpłatna dostawa Kup iPhone’a 17e Od 3499 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPhone 17e Poprzedni obraz w galerii Następny obraz w galerii Kolor. Wybierz swój ulubiony. Kolor jasnoróżowy biały czarny Pojemność. Ile pamięci potrzebujesz? 256 GB Przypis 1 Od 3499 zł 512 GB Przypis 1 Od 4499 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Twój nowy iPhone już czeka. Teraz Twój ruch. Od 3499 zł Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Masz pytania? Zadzwoń pod numer 800‑702‑322. Szczegółowe informacje na temat dostawy zostaną wyświetlone na stronie płatności. Bezpłatna dostawa Kontynuuj Zawartość opakowania iPhone 17e Przewód zasilający USB‑C Ochrona środowiska według Apple. Żeby osiągnąć neutralność węglową do 2030 roku, iPhone’a 17e sprzedajemy bez zasilacza i słuchawek EarPods. W pudełku znajdziesz przewód USB‑C do szybkiego ładowania zgodny z zasilaczami USB‑C i portami w komputerach. Zachęcamy do korzystania z dowolnego zgodnego zasilacza USB‑C. Jeśli potrzebujesz nowego zasilacza lub nowych słuchawek od Apple, możesz je dokupić. Twój nowy iPhone. A z nim znacznie więcej. Wybrane usługi przez 3 miesiące w prezencie przy zakupie urządzenia Apple Przypis ※. Który dla Ciebie?"
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Kup iPhone’a 17e Od 3499 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPhone 17e Poprzedni obraz w galerii Następny obraz w galerii Kolor. Wybierz swój ulubiony. Kolor jasnoróżowy biały czarny Pojemność. Ile pamięci potrzebujesz? 256 GB Przypis 1 Od 3499 zł 512 GB Przypis 1 Od 4499 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Twój nowy iPhone już czeka. Teraz Twój ruch. Od 3499 zł Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Masz pytania? Zadzwoń pod numer 800‑702‑322. Szczegółowe informacje na temat dostawy zostaną wyświetlone na stronie płatności. Bezpłatna dostawa Kontynuuj Zawartość opakowania iPhone 17e Przewód zasilający USB‑C Ochrona środowiska według Apple. Żeby osiągnąć neutralność węglową do 2030 roku, iPhone’a 17e sprzedajemy bez zasilacza i słuchawek EarPods. W pudełku znajdziesz przewód USB‑C do szybkiego ładowania zgodny z zasilaczami USB‑C i portami w komputerach. Zachęcamy do korzystania z dowolnego zgodnego zasilacza USB‑C. Jeśli potrzebujesz nowego zasilacza lub nowych słuchawek od Apple, możesz je dokupić. Twój nowy iPhone. A z nim znacznie więcej. Wybrane usługi przez 3 miesiące w prezencie przy zakupie urządzenia Apple Przypis ※. Który dla Ciebie? Nowość iPhone Duo Największy wyświetlac"
   },
   {
    "url": "https://www.apple.com/pl/shop/buy-iphone/iphone-16",
@@ -490,11 +490,11 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-16",
    "title": "Kup iPhone’a 16 - Apple (PL)",
    "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/pl/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=951a8a26865cafb4a4f5808b71a572e4a0a24cccd490f58dba583bb64e964628d88b3b03f6cf31c53cd9f204bd6fa9a30232f3bda90be7568"
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=17965361f6ba6e79cc2f46f1cc14e27f7850c4504c2f68b2ed6735e50e11273808b789262a671127a51f373a59e183ba177bf705d5cb57e72"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -531,10 +531,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-ipad/ipad-pro",
    "title": "Kup iPad Pro - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=96569f07d03d07112e14ec1fe85b0e404e98b735313352a4ad3c8635be6f02bb39a8c74441f61fce7b8536fe552e98bc87f4223a8371752bf",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=08cfcf52cf15762434d38a43f6e438513102864d18fb865321369a70599f7fbcb318d401d8e7d3e6d105d0bfcfd26696a4a63af674ac7958b",
     "https://www.apple.com/pl/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -559,7 +559,7 @@
     "Od 5999 zł",
     "Od 5999 zł",
     "Od 5999 zł",
-    "Od 5999 zł",
+    "Od 7499 zł",
     "Od 5999 zł"
    ],
    "items_by_source": {
@@ -567,7 +567,7 @@
     "jsonld": 48,
     "dom-price": 1
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + iPad Pro Od 5999 zł Bezpłatna dostawa Kup iPada Pro Od 5999 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPad Pro 11 cali Poprzedni obraz w galerii Następny obraz w galerii Model. Wybierz rozmiar. Model 11 cali Wyświetlacz Ultra Retina XDR Od 5999 zł Model 13 cali Wyświetlacz Ultra Retina XDR Od 7499 zł Chcesz dowiedzieć się więcej o Ultra Retina XDR? Przyjrzyj się naszemu najbardziej zaawansowanemu wyświetlaczowi. Pokaż więcej Kolor. Wybierz swój ulubiony. Kolor gwiezdna czerń srebrny Pamięć masowa, pamięć RAM i czip. Wybierz konfigurację. 256 GB pamięci masowej Przypis 2 12 GB pamięci RAM Czip M5: 9‑rdzeniowe CPU, 10‑rdzeniowe GPU Od 5999 zł 512 GB pamięci masowej Przypis 2 12 GB pamięci RAM Czip M5: 9‑rdzeniowe CPU, 10‑rdzeniowe GPU Od 6999 zł 1 TB pamięci masowej Przypis 2 16 GB pamięci RAM Czip M5: 10‑rdzeniowe CPU, 10‑rdzeniowe GPU Od 8999 zł 2 TB pamięci masowej Przypis 2 16 GB pamięci RAM Czip M5: 10‑rdzeniowe CPU, 10‑rdzeniowe GPU Od 11 499 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Szkło wyświetlacza. Wybierz, które szkło będzie dla Ciebie najlepsze. Szkło standardowe Od 5999 zł Szkło nanostrukturalne Dostępne w modelach z 1 TB lub 2 TB pamięci masowej Od 9499 zł Które szkło jest odpowiednie dla Ciebie? Zarówno szkło standardowe, jak i nanostrukturalne ma ekstremalnie niski współczynnik odbicia światła. Dokonując wybor"
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Kup iPada Pro Od 5999 zł Apple Intelligence Przypis 4 Dowiedz się więcej, iPad Pro 11 cali Poprzedni obraz w galerii Następny obraz w galerii Model. Wybierz rozmiar. Model 11 cali Wyświetlacz Ultra Retina XDR Od 5999 zł Model 13 cali Wyświetlacz Ultra Retina XDR Od 7499 zł Chcesz dowiedzieć się więcej o Ultra Retina XDR? Przyjrzyj się naszemu najbardziej zaawansowanemu wyświetlaczowi. Pokaż więcej Kolor. Wybierz swój ulubiony. Kolor gwiezdna czerń srebrny Pamięć masowa, pamięć RAM i czip. Wybierz konfigurację. 256 GB pamięci masowej Przypis 2 12 GB pamięci RAM Czip M5: 9‑rdzeniowe CPU, 10‑rdzeniowe GPU Od 5999 zł 512 GB pamięci masowej Przypis 2 12 GB pamięci RAM Czip M5: 9‑rdzeniowe CPU, 10‑rdzeniowe GPU Od 6999 zł 1 TB pamięci masowej Przypis 2 16 GB pamięci RAM Czip M5: 10‑rdzeniowe CPU, 10‑rdzeniowe GPU Od 8999 zł 2 TB pamięci masowej Przypis 2 16 GB pamięci RAM Czip M5: 10‑rdzeniowe CPU, 10‑rdzeniowe GPU Od 11 499 zł Nie wiesz, ile pamięci wybrać? Zorientuj się, ile miejsca będziesz potrzebować. Pokaż więcej Szkło wyświetlacza. Wybierz, które szkło będzie dla Ciebie najlepsze. Szkło standardowe Od 5999 zł Szkło nanostrukturalne Dostępne w modelach z 1 TB lub 2 TB pamięci masowej Od 9499 zł Które szkło jest odpowiednie dla Ciebie? Zarówno szkło standardowe, jak i nanostrukturalne ma ekstremalnie niski współczynnik odbicia światła. Dokonując wyboru, weź pod uwagę to, w jakich warunkach "
   },
   {
    "url": "https://www.apple.com/pl/shop/buy-ipad/ipad-air",
@@ -575,10 +575,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-ipad/ipad-air",
    "title": "Kup iPada Air - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=4b6554edd57c9cc321c6868bde6f0958b29bc85e61d5237b0f3d9cfa4856abee93dd2834ea1b91711dc4d290cba85bcdb5f9bcb6b4ee14cbf",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=83e61f364eb5ea10bf2140548c0af6646b51fa8941817ab14806c1d1aca62fd4a8c90eb3238c8ae0ee3081f926613b3ad969c3d60aaeec4fb",
     "https://www.apple.com/pl/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -629,10 +629,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-ipad/ipad",
    "title": "Kup iPada - Apple (PL)",
    "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=e4401895db8c4737c942715cafe9bca77425a6ee6a9ada990114afabfcffb4691053819f80cb6f26d74379328b4d4afc1d6e5a598886485d8"
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=3669ac0bc649c971b7e512600ca5d371c90cd469a688077b5df30eee66226050a89d7bb8008feb00a851b5c089a778a5f1169b07576c65250"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-ipad/ipad-pro",
@@ -666,15 +666,15 @@
     "Od 2199 zł",
     "Od 2199 zł",
     "Od 2199 zł",
-    "Od 2199 zł",
-    "Od 2199 zł"
+    "Od 2699 zł",
+    "Od 3699 zł"
    ],
    "items_by_source": {
     "apple-bootstrap": 24,
     "jsonld": 24,
     "dom-tile": 3
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + iPad Od 2199 zł Bezpłatna dostawa Kup iPada Od 2199 zł Dowiedz się więcej, iPad Poprzedni obraz w galerii Następny obraz w galerii Kolor. Wybierz swój ulubiony. Kolor srebrny różowy niebieski żółty Pojemność. Zdecyduj, ile pamięci potrzebujesz. 128 GB Przypis 2 Od 2199 zł 256 GB Przypis 2 Od 2699 zł 512 GB Przypis 2 Od 3699 zł Nie wiesz, ile pamięci wybrać? Im większa pamięć Twojego iPada, tym więcej cyfrowych treści możesz przechowywać. Teraz i w przyszłości. Pokaż więcej Łączność. Wybierz sposób łączności. Wi-Fi Każdy iPad obsługuje sieci Wi-Fi, zapewniając łączność ze światem. Od 2199 zł Wi-Fi + Cellular Z modelem Wi‑Fi + Cellular możesz być w kontakcie ze światem nawet tam, gdzie nie ma Wi‑Fi. Od 2999 zł Dlaczego warto wybrać model z Wi‑Fi + Cellular? Jeśli Wi‑Fi jest niedostępne, model Wi‑Fi + Cellular pozwala utrzymywać łączność dzięki transmisji danych w sieciach komórkowych. Połączenie komórkowe skonfigurujesz już po otrzymaniu iPada. Pokaż więcej Grawerunek. Spersonalizuj iPada bezpłatnie. Dodaj grawerunek Bez wpływu na możliwość zwrotu do Apple. Bezpłatnie Bez grawerunku Apple Pencil. Wybierz zgodnie ze swoimi potrzebami. Dodaj Apple Pencil (USB‑C) 399,00 zł Dodaj Apple Pencil (1. generacji) 499,00 zł Bez Apple Pencil Chcesz dowiedzieć się więcej o Apple Pencil? Z Apple Pencil rysowanie, malowanie, pisanie odręczne i robienie notatek jest dokładnie takie, jakie powinno być. Intuic"
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Kup iPada Od 2199 zł Dowiedz się więcej, iPad Poprzedni obraz w galerii Następny obraz w galerii Kolor. Wybierz swój ulubiony. Kolor srebrny różowy niebieski żółty Pojemność. Zdecyduj, ile pamięci potrzebujesz. 128 GB Przypis 2 Od 2199 zł 256 GB Przypis 2 Od 2699 zł 512 GB Przypis 2 Od 3699 zł Nie wiesz, ile pamięci wybrać? Im większa pamięć Twojego iPada, tym więcej cyfrowych treści możesz przechowywać. Teraz i w przyszłości. Pokaż więcej Łączność. Wybierz sposób łączności. Wi-Fi Każdy iPad obsługuje sieci Wi-Fi, zapewniając łączność ze światem. Od 2199 zł Wi-Fi + Cellular Z modelem Wi‑Fi + Cellular możesz być w kontakcie ze światem nawet tam, gdzie nie ma Wi‑Fi. Od 2999 zł Dlaczego warto wybrać model z Wi‑Fi + Cellular? Jeśli Wi‑Fi jest niedostępne, model Wi‑Fi + Cellular pozwala utrzymywać łączność dzięki transmisji danych w sieciach komórkowych. Połączenie komórkowe skonfigurujesz już po otrzymaniu iPada. Pokaż więcej Grawerunek. Spersonalizuj iPada bezpłatnie. Dodaj grawerunek Bez wpływu na możliwość zwrotu do Apple. Bezpłatnie Bez grawerunku Apple Pencil. Wybierz zgodnie ze swoimi potrzebami. Dodaj Apple Pencil (USB‑C) 399,00 zł Dodaj Apple Pencil (1. generacji) 499,00 zł Bez Apple Pencil Chcesz dowiedzieć się więcej o Apple Pencil? Z Apple Pencil rysowanie, malowanie, pisanie odręczne i robienie notatek jest dokładnie takie, jakie powinno być. Intuicyjne, precyzyjne, niemal magiczne. P"
   },
   {
    "url": "https://www.apple.com/pl/shop/buy-ipad/ipad-mini",
@@ -682,10 +682,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-ipad/ipad-mini",
    "title": "Kup iPada mini - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=bc60b615252bbcb31cc906bebb78af95131211500e960305671e48c65fd25e83ebbce3a2129d29f021c7c87220d1c9892136ba2ba57f82844",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=ecc0a68bffff466c49f8ac355715ae261730e3e4c3713fd9131d6cc783af7433ae587f3a70c46e20da6d6142659f490fa521318662e4a327f",
     "https://www.apple.com/pl/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -725,9 +725,9 @@
    "final_url": "https://www.apple.com/pl/shop/buy-watch/apple-watch",
    "title": "Kup Apple Watch Series 12 - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=7846723945bf756085de88ca457deb2828fd4fa68acd7a56ea05424d687e9f12c436178472f7f0f1d6b4bcc9fcb071e5c0248053cd9e0d379",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=e75153c313087f2f2979bb83177442e89c144aa3d8916a70f2422fc33c67f67dfa9667211925aef15df2c8f60d508083221106710c79ac7b0",
     "https://www.apple.com/pl/shop/favoritesx/fetch"
    ],
    "links": [
@@ -743,14 +743,14 @@
     "Od 1899 zł",
     "Od 1899 zł",
     "Od 1899 zł",
-    "Od 1899 zł",
-    "Od 1899 zł"
+    "Od 3299 zł",
+    "Od 4399 zł"
    ],
    "items_by_source": {
     "jsonld": 1,
     "dom-price": 1
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Apple Watch Series 12 Od 1899 zł Bezpłatna dostawa Nowość Kup Apple Watch Series 12 Od 1899 zł Smukła i lekka konstrukcja z dużym, zaawansowanym wyświetlaczem. Poprzedni obraz w galerii Następny obraz w galerii Koperta. Zacznij od materiału i wykończenia. Nowe kolory Aluminium Do wyboru model GPS lub GPS + Cellular Od 1899 zł Matowe wykończenie i wytrzymały wyświetlacz z warstwą Ceramic Shield 2 Przypis ※※. Nowy kolor Tytan Dostępna dla modelu GPS + Cellular Od 3299 zł Polerowany tytan klasy lotniczej i wytrzymały wyświetlacz ze szkła szafirowego. Nowość Ceramika Dostępna dla modelu GPS + Cellular Od 4399 zł Elegancka i odporna na zarysowania konstrukcja z polerowaną kopertą i wytrzymałym wyświetlaczem ze szkła szafirowego. Nie wiesz, który materiał koperty wybrać? Sprawdź różnice dotyczące m.in. masy czy wykończenia. Pokaż więcej Rozmiar koperty. Wybierz taki, jaki Ci pasuje. 42 mm Od 1899 zł 46 mm Od 2199 zł Nie wiesz, który rozmiar wybrać? Sprawdź różnice w wielkości ekranu i masie koperty. Pokaż więcej Łączność. Bądź w kontakcie nawet bez telefonu pod ręką. GPS Dzwoń i wysyłaj wiadomości, mając w pobliżu iPhone’a. Od 1899 zł GPS + Cellular Możesz dzwonić i wysyłać wiadomości za pomocą samego Apple Watch. Funkcja Apple Watch dla Twoich dzieci wymaga modelu GPS + Cellular Przypis ∆. Od 2399 zł Nie wiesz, która opcja jest dla Ciebie najlepsza? Dowiedz się więcej o łączności komórkowej i dod"
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Nowość Kup Apple Watch Series 12 Od 1899 zł Smukła i lekka konstrukcja z dużym, zaawansowanym wyświetlaczem. Poprzedni obraz w galerii Następny obraz w galerii Koperta. Zacznij od materiału i wykończenia. Nowe kolory Aluminium Do wyboru model GPS lub GPS + Cellular Od 1899 zł Matowe wykończenie i wytrzymały wyświetlacz z warstwą Ceramic Shield 2 Przypis ※※. Nowy kolor Tytan Dostępna dla modelu GPS + Cellular Od 3299 zł Polerowany tytan klasy lotniczej i wytrzymały wyświetlacz ze szkła szafirowego. Nowość Ceramika Dostępna dla modelu GPS + Cellular Od 4399 zł Elegancka i odporna na zarysowania konstrukcja z polerowaną kopertą i wytrzymałym wyświetlaczem ze szkła szafirowego. Nie wiesz, który materiał koperty wybrać? Sprawdź różnice dotyczące m.in. masy czy wykończenia. Pokaż więcej Rozmiar koperty. Wybierz taki, jaki Ci pasuje. 42 mm Od 1899 zł 46 mm Od 2199 zł Nie wiesz, który rozmiar wybrać? Sprawdź różnice w wielkości ekranu i masie koperty. Pokaż więcej Łączność. Bądź w kontakcie nawet bez telefonu pod ręką. GPS Dzwoń i wysyłaj wiadomości, mając w pobliżu iPhone’a. Od 1899 zł GPS + Cellular Możesz dzwonić i wysyłać wiadomości za pomocą samego Apple Watch. Funkcja Apple Watch dla Twoich dzieci wymaga modelu GPS + Cellular Przypis ∆. Od 2399 zł Nie wiesz, która opcja jest dla Ciebie najlepsza? Dowiedz się więcej o łączności komórkowej i dodawaniu zegarka do planu taryfowego. Pokaż więcej Obsł"
   },
   {
    "url": "https://www.apple.com/pl/shop/buy-watch/apple-watch-se",
@@ -758,9 +758,9 @@
    "final_url": "https://www.apple.com/pl/shop/buy-watch/apple-watch-se",
    "title": "Kup Apple Watch SE 3 - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=26f1dd850961c9da8da713a46483c8b4bd1cc0689de014a118b052e50f9bf57166cb73edcce0ba950e5c548c3d4146712c49c308dc61be7f5",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=e0506f6293a94a53866dd439ccfe36d1afa21568f855a1e8c90d37fe99f9621996415573422671166ca3943b7e16a02036dc0bb9b339bf219",
     "https://www.apple.com/pl/shop/favoritesx/fetch"
    ],
    "links": [
@@ -776,14 +776,14 @@
     "Od 1099 zł",
     "Od 1099 zł",
     "Od 1099 zł",
-    "Od 1099 zł",
+    "Od 1299 zł",
     "Od 1099 zł"
    ],
    "items_by_source": {
     "jsonld": 1,
     "dom-price": 1
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Apple Watch SE 3 Od 1099 zł Bezpłatna dostawa Kup Apple Watch SE 3 Od 1099 zł Aluminium. Aluminium pochodzące w 100% z recyklingu. Świetnie sprawdza się podczas codziennych aktywności i każdego rodzaju treningów. Poprzedni obraz w galerii Następny obraz w galerii Koperta. Zacznij od wykończenia. Kolory północ księżycowa poświata Rozmiar koperty. Wybierz taki, jaki Ci pasuje. 40 mm Od 1099 zł 44 mm Od 1299 zł Nie wiesz, który rozmiar wybrać? Sprawdź różnice w wielkości ekranu i masie koperty. Pokaż więcej Łączność. Bądź w kontakcie nawet bez telefonu pod ręką. GPS Dzwoń i wysyłaj wiadomości, mając w pobliżu iPhone’a. Od 1099 zł GPS + Cellular Możesz dzwonić i wysyłać wiadomości za pomocą samego Apple Watch. Funkcja Apple Watch dla Twoich dzieci wymaga modelu GPS + Cellular Przypis ※※. Od 1399 zł Nie wiesz, która opcja jest dla Ciebie najlepsza? Dowiedz się więcej o łączności komórkowej i dodawaniu zegarka do planu taryfowego. Pokaż więcej Obsługiwani operatorzy Pasek. Zobacz różne style i wybierz ulubiony. Guma Elastyczne, wygodne i wodoodporne paski. Materiał tekstylny Miękkie i lekkie tkaniny. Świetne do codziennego noszenia. Stal nierdzewna Wysokiej klasy stal nierdzewna i wyrafinowany, elegancki dizajn. Nie wiesz, który pasek wybrać? Porównaj różnice w materiałach, dopasowaniu, stylu i funkcjach. Pokaż więcej Apple Watch SE 3 Od 1099 zł Kontynuuj Potrzebujesz więcej czasu? Zachowaj wszystki"
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Kup Apple Watch SE 3 Od 1099 zł Aluminium. Aluminium pochodzące w 100% z recyklingu. Świetnie sprawdza się podczas codziennych aktywności i każdego rodzaju treningów. Poprzedni obraz w galerii Następny obraz w galerii Koperta. Zacznij od wykończenia. Kolory północ księżycowa poświata Rozmiar koperty. Wybierz taki, jaki Ci pasuje. 40 mm Od 1099 zł 44 mm Od 1299 zł Nie wiesz, który rozmiar wybrać? Sprawdź różnice w wielkości ekranu i masie koperty. Pokaż więcej Łączność. Bądź w kontakcie nawet bez telefonu pod ręką. GPS Dzwoń i wysyłaj wiadomości, mając w pobliżu iPhone’a. Od 1099 zł GPS + Cellular Możesz dzwonić i wysyłać wiadomości za pomocą samego Apple Watch. Funkcja Apple Watch dla Twoich dzieci wymaga modelu GPS + Cellular Przypis ※※. Od 1399 zł Nie wiesz, która opcja jest dla Ciebie najlepsza? Dowiedz się więcej o łączności komórkowej i dodawaniu zegarka do planu taryfowego. Pokaż więcej Obsługiwani operatorzy Pasek. Zobacz różne style i wybierz ulubiony. Guma Elastyczne, wygodne i wodoodporne paski. Materiał tekstylny Miękkie i lekkie tkaniny. Świetne do codziennego noszenia. Stal nierdzewna Wysokiej klasy stal nierdzewna i wyrafinowany, elegancki dizajn. Nie wiesz, który pasek wybrać? Porównaj różnice w materiałach, dopasowaniu, stylu i funkcjach. Pokaż więcej Apple Watch SE 3 Od 1099 zł Kontynuuj Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych p"
   },
   {
    "url": "https://www.apple.com/pl/shop/buy-airpods/airpods-pro-3-red",
@@ -791,8 +791,8 @@
    "final_url": "https://www.apple.com/pl/shop/buy-airpods/airpods-pro-3-red",
    "title": "Kup produkt Słuchawki AirPods Pro 3 z paskiem na nadgarstek (RED) - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
     "https://www.apple.com/pl/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3_red&step=select&product=ML614ZM%2FA"
    ],
@@ -821,11 +821,11 @@
    "final_url": "https://www.apple.com/pl/shop/buy-airpods/airpods-pro-3",
    "title": "Kup produkt AirPods Pro 3 - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/pl/shop/favoritesx/fetch",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3&step=select&product=MFHP4ZM%2FA",
-    "https://www.apple.com/pl/shop/engrave/json?product=MFHP4ZM%2FA"
+    "https://www.apple.com/pl/shop/engrave/json?product=MFHP4ZM%2FA",
+    "https://www.apple.com/pl/shop/favoritesx/fetch"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-airpods/airpods-pro-3"
@@ -848,6 +848,178 @@
     "dom-price": 1
    },
    "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + AirPods Pro 3 Omówienie Dane techniczne Kup AirPods Pro 3 Bezpłatna dostawa 3 miesiące Apple Fitness+ i Apple Music bez opłat przy zakupie AirPods Pro 3 Przypis ∆, + Wydłużamy czas na bezpłatne zwroty – od teraz do 8 stycznia Pomoc w zakupach: zadzwoń pod 800‑702‑322 Bezpłatny grawerunek Kup AirPods Pro 3 Teraz z niesłychanie skuteczną aktywną redukcją hałasu, pomiarami tętna Przypis ¹ i baterią wystarczającą nawet na 8 godzin Przypis ¹². Bezpłatna personalizacja Dodaj grawerunek Zamów grawerunek łączący emoji, imiona, inicjały i cyfry, a AirPods Pro 3 będą jeszcze bardziej Twoje. To nic nie kosztuje i nie opóźnia dostawy. Bezpłatnie Bez grawerunku AirPods Pro 3 1 099,00 zł Kontynuuj Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Galeria Obraz 1 Galeria Obraz 2 Galeria Obraz 3 Galeria Obraz 4 Galeria Obraz 5 Przełomowe funkcje wspierające zdrowie słuchu Przypis ²¹. Teraz możesz wykonać naukowo zweryfikowane badanie słuchu zaledwie w pięć minut, w zaciszu swojego domu Przypis ⁹. A funkcja Aparat słuchowy działa nawet do 10 godzin na baterii w trybie kontaktu Przypis ¹⁴. Badanie słuchu Przypis ⁹ Sprawdź swój słuch we własnym domu. Aparat słuchowy Przypis ⁹ Wsparcie na poziomie klinicznym dla osób, u których zauważono mały lub średni ubytek słuchu. Ochrona słuchu Pr"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-4",
+   "status": 200,
+   "final_url": "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-4",
+   "title": "AirPods 4 - Świąteczne propozycje - Wszystkie akcesoria - Apple (PL)",
+   "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
+   ],
+   "links": [],
+   "tiles": [],
+   "price_texts": [
+    "149,00 zł",
+    "149,00 zł",
+    "389,00 zł",
+    "389,00 zł",
+    "349,00 zł",
+    "349,00 zł",
+    "299,00 zł",
+    "299,00 zł"
+   ],
+   "items_by_source": {
+    "jsonld": 4
+   },
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + AirPods 4 Świąteczne propozycje Rodzaj akcesorium Zgodność 1 filters active Marka Skasuj Sortuj wg: Polecane Wstecz Obraz - Etui Tech21 EvoClear na AirPods 5 – przezroczyste Dalej Obraz - Etui Tech21 EvoClear na AirPods 5 – przezroczyste Etui Tech21 EvoClear na AirPods 5 – przezroczyste 149,00 zł Wstecz Obraz - Ładowarka Nimble Powerstack z funkcją akumulatora Dalej Obraz - Ładowarka Nimble Powerstack z funkcją akumulatora Nowość Ładowarka Nimble Powerstack z funkcją akumulatora 389,00 zł Tylko w Apple Przenośna ładowarka Belkin UltraCharge Pro 20K z wbudowanym przewodem 349,00 zł Wstecz Obraz - Przenośna ładowarka do akumulatorów Nimble SharePower Dalej Obraz - Przenośna ładowarka do akumulatorów Nimble SharePower Przenośna ładowarka do akumulatorów Nimble SharePower 299,00 zł Akcesoria Przeglądaj wg produktu iPhone iPad Mac Apple Watch AirPods AirTag Dom Beats Przeglądaj wg kategorii Edycja (RED) Akcesoria do inteligentnego domu Słuchawki i głośniki Ładowarki i przejściówki Oprogramowanie Zdrowie i kondycja Dyski twarde i pamięci Etui i zabezpieczenia Akcesoria biurowe Klawiatury i myszy Gry Tworzenie treści Odkryj więcej akcesoriów Wyprawka na studia Nowości Stworzone przez Apple Ułatwienia dostępu Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organizacji zbiorowego zarządzania prawami autorskimi, ale nie obejmują kosztów dostawy, chyba że podano inaczej. Stawka "
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-4",
+   "status": 200,
+   "final_url": "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-4",
+   "title": "AirPods 4 - MagSafe - Wszystkie akcesoria - Apple (PL)",
+   "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
+   ],
+   "links": [],
+   "tiles": [],
+   "price_texts": [
+    "319,00 zł",
+    "319,00 zł",
+    "479,00 zł",
+    "479,00 zł"
+   ],
+   "items_by_source": {
+    "jsonld": 2
+   },
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + AirPods 4 MagSafe Rodzaj akcesorium Zgodność 1 filters active Marka Kolor Materiał Tylko w Apple Skasuj Sortuj wg: Polecane Wstecz Obraz - Bezprzewodowa przenośna ładowarka Nimble Champ 10k Dalej Obraz - Bezprzewodowa przenośna ładowarka Nimble Champ 10k Bezprzewodowa przenośna ładowarka Nimble Champ 10k 319,00 zł Wstecz Obraz - Przenośna ładowarka Belkin BoostCharge Pro Magnetic Charging Power Bank 10K z przewodem Dalej Obraz - Przenośna ładowarka Belkin BoostCharge Pro Magnetic Charging Power Bank 10K z przewodem Przenośna ładowarka Belkin BoostCharge Pro Magnetic Charging Power Bank 10K z przewodem 479,00 zł Akcesoria Przeglądaj wg produktu iPhone iPad Mac Apple Watch AirPods AirTag Dom Beats Przeglądaj wg kategorii Edycja (RED) Akcesoria biurowe Oprogramowanie Klawiatury i myszy Tworzenie treści Zdrowie i kondycja Słuchawki i głośniki Etui i zabezpieczenia Dyski twarde i pamięci Ładowarki i przejściówki Gry Akcesoria do inteligentnego domu Odkryj więcej akcesoriów Wyprawka na studia Nowości Stworzone przez Apple Ułatwienia dostępu Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organizacji zbiorowego zarządzania prawami autorskimi, ale nie obejmują kosztów dostawy, chyba że podano inaczej. Stawka podatku VAT dla oprogramowania do pobrania w formie elektronicznej lub innych produktów firmy Apple sklasyfikowanych jako usługi zgodnie z przepisami UE dotyczącymi podat"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-pro-2",
+   "status": 200,
+   "final_url": "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-pro-2",
+   "title": "AirPods Pro 2 - Świąteczne propozycje - Wszystkie akcesoria - Apple (PL)",
+   "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
+   ],
+   "links": [],
+   "tiles": [],
+   "price_texts": [
+    "389,00 zł",
+    "389,00 zł",
+    "349,00 zł",
+    "349,00 zł",
+    "299,00 zł",
+    "299,00 zł",
+    "249,00 zł",
+    "249,00 zł",
+    "379,00 zł",
+    "379,00 zł"
+   ],
+   "items_by_source": {
+    "jsonld": 9
+   },
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + AirPods Pro 2 Świąteczne propozycje Rodzaj akcesorium Zgodność 1 filters active Marka Skasuj Sortuj wg: Polecane Wstecz Obraz - Ładowarka Nimble Powerstack z funkcją akumulatora Dalej Obraz - Ładowarka Nimble Powerstack z funkcją akumulatora Nowość Ładowarka Nimble Powerstack z funkcją akumulatora 389,00 zł Tylko w Apple Przenośna ładowarka Belkin UltraCharge Pro 20K z wbudowanym przewodem 349,00 zł Wstecz Obraz - Przenośna ładowarka do akumulatorów Nimble SharePower Dalej Obraz - Przenośna ładowarka do akumulatorów Nimble SharePower Przenośna ładowarka do akumulatorów Nimble SharePower 299,00 zł Wstecz Obraz - Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką Dalej Obraz - Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką Tylko w Apple Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką 249,00 zł Wstecz Obraz - Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 Dalej Obraz - Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 379,00 zł Wstecz Obraz - Ładowarka podróżna mophie Roam 3-w-1 Dalej Obraz - Ładowarka podróżna mophie Roam 3-w-1 Ładowarka podróżna mophie Roam 3-w-1 579,00 zł Wstecz Obraz - Składana ładowarka magnetyczna Belkin UltraCharge Pro 2-w-1 Dalej Obraz - Składana ładowarka magnetyczna Belkin UltraCharge Pr"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-pro-2",
+   "status": 200,
+   "final_url": "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-pro-2",
+   "title": "AirPods Pro 2 - MagSafe - Wszystkie akcesoria - Apple (PL)",
+   "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
+   ],
+   "links": [],
+   "tiles": [],
+   "price_texts": [
+    "199,00 zł",
+    "199,00 zł",
+    "249,00 zł",
+    "249,00 zł",
+    "219,00 zł",
+    "219,00 zł",
+    "249,00 zł",
+    "249,00 zł",
+    "239,00 zł",
+    "239,00 zł"
+   ],
+   "items_by_source": {
+    "jsonld": 20
+   },
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + AirPods Pro 2 MagSafe Rodzaj akcesorium Zgodność 1 filters active Marka Kolor Materiał Tylko w Apple Skasuj Sortuj wg: Polecane Wstecz Obraz - Ładowarka MagSafe (1 m) Dalej Obraz - Ładowarka MagSafe (1 m) Ładowarka MagSafe (1 m) 199,00 zł Wstecz Obraz - Ładowarka MagSafe (2 m) Dalej Obraz - Ładowarka MagSafe (2 m) Ładowarka MagSafe (2 m) 249,00 zł Wstecz Obraz - Ładowarka Twelve South PowerBug Qi2.2 Dalej Obraz - Ładowarka Twelve South PowerBug Qi2.2 Ładowarka Twelve South PowerBug Qi2.2 219,00 zł Wstecz Obraz - Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką Dalej Obraz - Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką Tylko w Apple Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką 249,00 zł Wstecz Obraz - Podstawka Twelve South Forté do ładowarki MagSafe Dalej Obraz - Podstawka Twelve South Forté do ładowarki MagSafe Tylko w Apple Podstawka Twelve South Forté do ładowarki MagSafe 239,00 zł Wstecz Obraz - Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 Dalej Obraz - Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 379,00 zł Wstecz Obraz - Ładowarka podróżna mophie Roam 3-w-1 Dalej Obraz - Ładowarka podróżna mophie Roam 3-w-1 Ładowarka podróżna mophie Roam 3-w-1 579,00 zł Wstecz Obraz - Składana ładowarka magne"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini",
+   "status": 200,
+   "final_url": "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini",
+   "title": "HomePod mini - Świąteczne propozycje - Wszystkie akcesoria - Apple (PL)",
+   "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
+   ],
+   "links": [],
+   "tiles": [],
+   "price_texts": [
+    "1 499,00 zł",
+    "1 499,00 zł",
+    "229,00 zł",
+    "229,00 zł",
+    "249,00 zł",
+    "249,00 zł"
+   ],
+   "items_by_source": {
+    "jsonld": 3
+   },
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + HomePod mini Świąteczne propozycje Rodzaj akcesorium Zgodność 1 filters active Marka Skasuj Sortuj wg: Polecane Nowość Apple TV 4K 1 499,00 zł Wstecz Obraz - Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) Dalej Obraz - Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) 229,00 zł Wstecz Obraz - Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) Dalej Obraz - Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) 249,00 zł Akcesoria Przeglądaj wg produktu iPhone iPad Mac Apple Watch AirPods AirTag Dom Beats Przeglądaj wg kategorii Edycja (RED) Akcesoria do inteligentnego domu Słuchawki i głośniki Ładowarki i przejściówki Oprogramowanie Zdrowie i kondycja Dyski twarde i pamięci Etui i zabezpieczenia Akcesoria biurowe Klawiatury i myszy Gry Tworzenie treści Odkryj więcej akcesoriów Wyprawka na studia Nowości Stworzone przez Apple Ułatwienia dostępu Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organiza"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini-2",
+   "status": 200,
+   "final_url": "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini-2",
+   "title": "HomePod mini 2 - Świąteczne propozycje - Wszystkie akcesoria - Apple (PL)",
+   "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
+   ],
+   "links": [],
+   "tiles": [],
+   "price_texts": [
+    "1 499,00 zł",
+    "1 499,00 zł",
+    "229,00 zł",
+    "229,00 zł",
+    "249,00 zł",
+    "249,00 zł"
+   ],
+   "items_by_source": {
+    "jsonld": 3
+   },
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + HomePod mini 2 Świąteczne propozycje Rodzaj akcesorium Zgodność 1 filters active Marka Skasuj Sortuj wg: Polecane Nowość Apple TV 4K 1 499,00 zł Wstecz Obraz - Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) Dalej Obraz - Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) 229,00 zł Wstecz Obraz - Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) Dalej Obraz - Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) 249,00 zł Akcesoria Przeglądaj wg produktu iPhone iPad Mac Apple Watch AirPods AirTag Dom Beats Przeglądaj wg kategorii Zdrowie i kondycja Klawiatury i myszy Akcesoria do inteligentnego domu Dyski twarde i pamięci Etui i zabezpieczenia Edycja (RED) Akcesoria biurowe Słuchawki i głośniki Oprogramowanie Ładowarki i przejściówki Gry Tworzenie treści Odkryj więcej akcesoriów Wyprawka na studia Nowości Stworzone przez Apple Ułatwienia dostępu Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organi"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/accessories/all/new-arrivals/homepod-mini-2",
+   "status": 200,
+   "final_url": "https://www.apple.com/pl/shop/accessories/all/new-arrivals/homepod-mini-2",
+   "title": "HomePod mini 2 - Nowości - Wszystkie akcesoria - Apple (PL)",
+   "json_urls": [
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
+   ],
+   "links": [],
+   "tiles": [],
+   "price_texts": [
+    "1 499,00 zł",
+    "1 499,00 zł"
+   ],
+   "items_by_source": {
+    "jsonld": 1
+   },
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + HomePod mini 2 Nowości Rodzaj akcesorium Zgodność 1 filters active Marka Kolor Tylko w Apple Skasuj Sortuj wg: Polecane Nowość Apple TV 4K 1 499,00 zł Akcesoria Przeglądaj wg produktu iPhone iPad Mac Apple Watch AirPods AirTag Dom Beats Przeglądaj wg kategorii Edycja (RED) Tworzenie treści Zdrowie i kondycja Słuchawki i głośniki Klawiatury i myszy Dyski twarde i pamięci Akcesoria do inteligentnego domu Etui i zabezpieczenia Akcesoria biurowe Gry Oprogramowanie Ładowarki i przejściówki Odkryj więcej akcesoriów Wyprawka na studia Nowości Stworzone przez Apple Ułatwienia dostępu Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organizacji zbiorowego zarządzania prawami autorskimi, ale nie obejmują kosztów dostawy, chyba że podano inaczej. Stawka podatku VAT dla oprogramowania do pobrania w formie elektronicznej lub innych produktów firmy Apple sklasyfikowanych jako usługi zgodnie z przepisami UE dotyczącymi podatku VAT wynosi 23%, ponieważ podatek VAT jest naliczany w kraju lub regionie, w którym firma Apple Distribution International Ltd. dostarcza takie produkty, czyli w Irlandii. Apple Wszystkie akcesoria Nowości Kupuj i poznawaj Sklep Mac iPad iPhone Watch AirPods TV i Dom AirTag Akcesoria Karty upominkowe Portfel Apple Apple Pay Konto Zarządzaj swoim kontem Apple Konto w Apple Store iCloud.com Rozrywka Apple One Apple TV Apple Music Apple Arcade App Store Apple St"
   }
  ],
  "watchlist": {
@@ -859,49 +1031,57 @@
    "HomePod mini 2"
   ],
   "sitemaps": [
-   "https://www.apple.com/autopush/sitemap/ae-ar/sitemap-image.xml",
-   "https://www.apple.com/autopush/sitemap/ae-ar/sitemap-video.xml",
-   "https://www.apple.com/autopush/sitemap/ae-ar/sitemap.xml",
-   "https://www.apple.com/autopush/sitemap/ae/sitemap-image.xml",
-   "https://www.apple.com/autopush/sitemap/ae/sitemap-video.xml",
-   "https://www.apple.com/autopush/sitemap/ae/sitemap.xml",
-   "https://www.apple.com/autopush/sitemap/am/sitemap-image.xml",
-   "https://www.apple.com/autopush/sitemap/am/sitemap-video.xml",
-   "https://www.apple.com/autopush/sitemap/am/sitemap.xml",
-   "https://www.apple.com/autopush/sitemap/at/sitemap-image.xml",
-   "https://www.apple.com/autopush/sitemap/at/sitemap-video.xml",
-   "https://www.apple.com/autopush/sitemap/at/sitemap.xml",
-   "https://www.apple.com/autopush/sitemap/au/sitemap-image.xml",
-   "https://www.apple.com/autopush/sitemap/au/sitemap-video.xml",
-   "https://www.apple.com/autopush/sitemap/au/sitemap.xml",
-   "https://www.apple.com/autopush/sitemap/az/sitemap-image.xml",
-   "https://www.apple.com/autopush/sitemap/az/sitemap-video.xml",
-   "https://www.apple.com/autopush/sitemap/az/sitemap.xml",
-   "https://www.apple.com/autopush/sitemap/befr/sitemap-image.xml",
-   "https://www.apple.com/autopush/sitemap/befr/sitemap-video.xml",
-   "https://www.apple.com/autopush/sitemap/befr/sitemap.xml",
-   "https://www.apple.com/autopush/sitemap/pl/sitemap-image.xml",
-   "https://www.apple.com/autopush/sitemap/pl/sitemap-video.xml",
-   "https://www.apple.com/autopush/sitemap/pl/sitemap.xml",
-   "https://www.apple.com/autopush/sitemap/sitemap-index.xml",
    "https://www.apple.com/be-fr/shop/sitemap-index.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/browse.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/buy.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/campaign.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/category.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/filtercategory.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/grid.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/help.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/home.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/product.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/refurbished.xml",
    "https://www.apple.com/be-fr/shop/sitemaps/segment.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/splitter.xml",
+   "https://www.apple.com/be-fr/shop/sitemaps/watchpdp.xml",
    "https://www.apple.com/be-nl/shop/sitemap-index.xml",
-   "https://www.apple.com/ch-de/shop/sitemap-index.xml",
-   "https://www.apple.com/ch-fr/shop/sitemap-index.xml",
-   "https://www.apple.com/ch-fr/shop/sitemaps/product.xml",
-   "https://www.apple.com/hk-zh/shop/sitemap-index.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/browse.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/buy.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/campaign.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/category.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/filtercategory.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/grid.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/help.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/home.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/product.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/refurbished.xml",
    "https://www.apple.com/pl/shop/sitemap-index.xml",
-   "https://www.apple.com/sa-ar/shop/sitemap-index.xml",
-   "https://www.apple.com/sa-ar/shop/sitemaps/filtercategory.xml",
-   "https://www.apple.com/sa-en/shop/sitemap-index.xml",
-   "https://www.apple.com/sa-en/shop/sitemaps/category.xml",
-   "https://www.apple.com/shop/sitemap.xml",
-   "https://www.apple.com/th-en/shop/sitemap-index.xml",
-   "https://www.apple.com/th-en/shop/sitemaps/campaign.xml"
+   "https://www.apple.com/pl/shop/sitemaps/browse.xml",
+   "https://www.apple.com/pl/shop/sitemaps/buy.xml",
+   "https://www.apple.com/pl/shop/sitemaps/campaign.xml",
+   "https://www.apple.com/pl/shop/sitemaps/category.xml",
+   "https://www.apple.com/pl/shop/sitemaps/filtercategory.xml",
+   "https://www.apple.com/pl/shop/sitemaps/grid.xml",
+   "https://www.apple.com/pl/shop/sitemaps/help.xml",
+   "https://www.apple.com/pl/shop/sitemaps/home.xml",
+   "https://www.apple.com/pl/shop/sitemaps/product.xml",
+   "https://www.apple.com/pl/shop/sitemaps/refurbished.xml",
+   "https://www.apple.com/pl/shop/sitemaps/segment.xml",
+   "https://www.apple.com/pl/shop/sitemaps/splitter.xml",
+   "https://www.apple.com/pl/shop/sitemaps/watchpdp.xml",
+   "https://www.apple.com/shop/sitemap.xml"
   ],
-  "sitemap_urls": 0,
-  "visit": []
+  "sitemap_urls": 10078,
+  "visit": [
+   "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-4",
+   "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-4",
+   "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-pro-2",
+   "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-pro-2",
+   "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini",
+   "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini-2",
+   "https://www.apple.com/pl/shop/accessories/all/new-arrivals/homepod-mini-2"
+  ]
  },
  "raw_names": [
   "Adapter Bluetooth Twelve South AirFly Pro 2 Deluxe | 369.0 | jsonld",
@@ -956,26 +1136,44 @@
   "Apple | 8999.0 | apple-bootstrap",
   "Apple | 9499.0 | apple-bootstrap",
   "Apple | 9999.0 | apple-bootstrap",
+  "Apple TV 4K | 1499.0 | jsonld",
   "Beats Flex — bezprzewodowe słuchawki douszne zapewniające komfort użyt | 399.0 | jsonld",
   "Beats Studio Buds + prawdziwie bezprzewodowe słuchawki douszne z reduk | 949.0 | jsonld",
   "Beats Pill — bezprzewodowy głośnik Bluetooth® — szampański | 749.0 | jsonld",
   "Beats Solo 4 — bezprzewodowe słuchawki nauszne — skalny błękit | 999.0 | jsonld",
   "Beats Solo Buds — prawdziwie bezprzewodowe słuchawki douszne — przezro | 429.0 | jsonld",
+  "Bezprzewodowa przenośna ładowarka Nimble Champ 10k | 319.0 | jsonld",
   "EarPods (USB‑C) | 99.0 | jsonld",
   "EarPods (złącze Lightning) | 99.0 | jsonld",
   "Etui Tech21 EvoClear na AirPods 5 – przezroczyste | 149.0 | jsonld",
   "Etui Tech21 EvoClear do AirPods Max | 199.0 | jsonld",
+  "Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiam | 229.0 | jsonld",
+  "Magnetyczna podkładka ładująca 2 w 1 Belkin BoostCharge Pro w wersji p | 579.0 | jsonld",
+  "Magnetyczna podstawka ładująca Belkin BoostCharge Pro 3‑w‑1 | 599.0 | jsonld",
+  "Magnetyczna stacja dokująca Belkin UltraCharge Pro 3-w-1 | 579.0 | jsonld",
+  "Podstawka Twelve South Forté do ładowarki MagSafe | 239.0 | jsonld",
+  "Podstawka do ładowania bezprzewodowego mophie 3-w-1 | 579.0 | jsonld",
+  "Podstawka do ładowania bezprzewodowego mophie 4-w-1 | 699.0 | jsonld",
   "Poduszki do AirPods Max – północ | 349.0 | jsonld",
   "Powerbeats Fit – bezprzewodowe douszne słuchawki sportowe – turboróżow | 999.0 | jsonld",
   "Powerbeats Pro 2 — bezkompromisowe słuchawki douszne — elektryzujący p | 1349.0 | jsonld",
   "Przejściówka Belkin Connect USB‑C Data + Charge | 269.0 | jsonld",
+  "Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z p | 249.0 | jsonld",
+  "Przenośna ładowarka Belkin BoostCharge Pro Magnetic Charging Power Ban | 479.0 | jsonld",
+  "Przenośna ładowarka Belkin UltraCharge Pro 20K z wbudowanym przewodem | 349.0 | jsonld",
+  "Przenośna ładowarka do akumulatorów Nimble SharePower | 299.0 | jsonld",
+  "Składana ładowarka magnetyczna Belkin BoostCharge 2-w-1 | 329.0 | jsonld",
+  "Składana ładowarka magnetyczna Belkin UltraCharge Pro 2-w-1 | 599.0 | jsonld",
   "Smycz Tech21 Lanyard (2 szt.) | 99.0 | jsonld",
+  "Stacja dokująca do ładowania bezprzewodowego Belkin BOOST↑CHARGE™ PRO  | 529.0 | jsonld",
+  "Stacja do ładowania bezprzewodowego Twelve South HiRise 3 Deluxe 3-w-1 | 779.0 | jsonld",
   "Słuchawki AirPods Pro 3 z paskiem na nadgarstek (RED) | 1199.0 | jsonld",
   "Słuchawki bezprzewodowe Beats Studio Pro — ciemnobrązowy | 1299.0 | jsonld",
   "Słuchawki wokółuszne Beats 360 – biały obłok z poduszkami Performance  | 1499.0 | jsonld",
+  "Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Mat | 249.0 | jsonld",
   "Wkładki douszne do AirPods Pro 3 – 2 komplety (M) | 49.0 | jsonld",
+  "Wkładki douszne do AirPods Pro 3 – 2 komplety (S) | 49.0 | jsonld",
   "Wkładki douszne do AirPods Pro 3 – 2 komplety (XXS) | 49.0 | jsonld",
-  "Wkładki douszne do słuchawek AirPods Pro 2 – 4 pary | 59.0 | jsonld",
   "Wkładki douszne do słuchawek AirPods Pro 3 – 5 par | 69.0 | jsonld",
   "Zestaw Belkin do czyszczenia AirPods | 59.0 | jsonld",
   "Zestaw poduszek do słuchawek Beats 360 – poduszki Performance Knit do  | 249.0 | jsonld",
@@ -1175,6 +1373,14 @@
   "iPhone’a Duo | 10999.0 | dom-tile",
   "iPhone’a Duo | 12999.0 | dom-tile",
   "iPhone’a Duo | 15999.0 | dom-tile",
-  "iPhone’a Duo | 9999.0 | dom-tile"
+  "iPhone’a Duo | 9999.0 | dom-tile",
+  "Ładowarka Anker Cube 3‑w‑1 z Qi2 – biała | 449.0 | jsonld",
+  "Ładowarka MagSafe (1 m) | 199.0 | jsonld",
+  "Ładowarka MagSafe (2 m) | 249.0 | jsonld",
+  "Ładowarka Nimble Powerstack z funkcją akumulatora | 389.0 | jsonld",
+  "Ładowarka Twelve South PowerBug Qi2.2 | 219.0 | jsonld",
+  "Ładowarka bezprzewodowa Nimble Podium 3-w-1 | 539.0 | jsonld",
+  "Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 | 379.0 | jsonld",
+  "Ładowarka podróżna mophie Roam 3-w-1 | 579.0 | jsonld"
  ]
 }
