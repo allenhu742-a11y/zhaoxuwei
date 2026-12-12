@@ -8,11 +8,11 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone",
    "title": "Kup iPhone’a - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/pl/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true",
     "https://www.apple.com/pl/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/shop/shld/work/v3/q?jr=30",
-    "https://www.apple.com/pl/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true"
+    "https://www.apple.com/shop/shld/work/v3/q?jr=30"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -39,20 +39,20 @@
    "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Kup iPhone’a Potrzebujesz pomocy w zakupach? Zadzwoń pod numer 800‑702‑322. Wszystkie modele Dodatki do iPhone’a Tylko w Apple Konfiguracja i wsparcie Radość z iPhone’a Wszystkie modele. Który dla Ciebie? NOWOŚĆ iPhone Duo - NOWOŚĆ W zbliżeniu - iPhone Duo Od 9999 zł Kup - iPhone Duo NOWOŚĆ iPhone 18 Pro i iPhone 18 Pro Max - NOWOŚĆ W zbliżeniu - iPhone 18 Pro i iPhone 18 Pro Max Od 6299 zł Kup - iPhone 18 Pro i iPhone 18 Pro Max iPhone Air W zbliżeniu - iPhone Air Od 5799 zł Kup - iPhone Air iPhone 17 W zbliżeniu - iPhone 17 Od 4499 zł Kup - iPhone 17 iPhone 17e W zbliżeniu - iPhone 17e Od 3499 zł Kup - iPhone 17e iPhone 16 W zbliżeniu - iPhone 16 Od 3999 zł Kup - iPhone 16 PORÓWNAJ WSZYSTKIE MODELE Który dla Ciebie? - (Otwiera się w nowym oknie) Zobacz akcesoria do iPhone’a. Wstecz - Wszystkie modele. Dalej - Wszystkie modele. Dodatki do iPhone’a. Wybierz idealny prezent. AKCESORIA NA ŚWIĘTA Razem lepsze. - (Otwiera się w nowym oknie) Nowość Etui z tkaniny TechWoven z MagSafe do iPhone’a 18 Pro - burgund - Nowość 319,00 zł Nowość Etui Folio do iPhone’a Duo z podpórką – jasnobeżowe - Nowość 629,00 zł Nowość Słuchawki AirPods Pro 3 z paskiem na nadgarstek (RED) - Nowość 1 199,00 zł Nowość AirTag z brelokiem z tkaniny FineWoven do AirTaga (RED) - Nowość 299,00 zł Tylko w Apple etui mophie Frost z podpórką do iPhone’a 18 Pro Max - Tylko w Apple 229,00 zł Tylko w Apple Etui Tech21 FlexPulse Fauxven Art",
    "json_samples": [
     {
-     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"e75b7bde\", \"title\": \"Podręczne łącza\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"658469ae\", \"text\": \"Stan zamówienia\", \"url\": \"/pl/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"54dfd434\", \"title\": \"Sklepy specjalne\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"9a8ea065\", \"text\": \"Odnowione i certyfikowane\", \"url\": \"/pl/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"cb6f090b\", \"text\": \"Edukacja\", \"url\": \"/pl/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"3478ae43\", \"title\": \"Zobacz\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"864fbe43\", \"text\": \"Kup prezenty\", \"url\": \"/pl/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"087afb59\", \"text\": \"Mac\", \"url\": \"/pl/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"626ee1c2\", \"text\": \"iPad\", \"url\": \"/pl/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"b5a39f77\", \"text\": \"iPhone\", \"url\": \"/pl/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"8b2c2f5a\", \"text\": \"Apple Watch\", \"url\": \"/pl/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple watch\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b69ecf\", \"text\": \"AirPods\", \"url\": \"/pl/shop/goto/airpods/accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"airpods\"}], \"ariaLabel\": \"\"}, {\"id\": \"a1ca647c\", \"text\": \"Akcesoria\", \"url\": \"/pl/shop/goto/buy_accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"va"
+     "url": "https://www.apple.com/pl/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true",
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"iPhone Duo\", \"familyTypes\": [{\"productImages\": {\"items\": [{\"index\": 0, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-digitalmat-gallery-1-202609?wid=728&hei=666&fmt=p-jpg&qlt=95&.v=M3NBNHJUYm1WZk0wSUFyTWVpZlREbTYrc3EwZ1VoVGgyY0J1bS9COCtualgwdmw0U1pnMm50SkNrM3p5b1FjVVFuOTJXc2JVdks4czlZWHJTOHkzNk1GVzRVVUpjS0JNWFhFWllRR0pDZ045Uk90V3NROUtkQ3lodG52czlhQVM\", \"type\": \"image/jpeg\"}], \"width\": \"364\", \"height\": \"333\", \"attrs\": \"\", \"imageName\": \"iphone-duo-digitalmat-gallery-1-202609\", \"originalImageName\": \"iphone-duo-digitalmat-gallery-1-202609\", \"alt\": \"iPhone Duo, dwa dostępne kolory: tył urządzenia w kolorze nocnego nieba (ciemnoniebieskim) i gwiezdnej bieli. Wyświetlacz wewnętrzny po same krawędzie, zaokrąglone rogi\", \"noImage\": false, \"deferSrc\": false, \"singleElementSources\": true, \"scaleFactor\": \"2X\"}, \"position\": 1, \"even\": true, \"first\": true, \"last\": false}, {\"index\": 1, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-digitalmat-gallery-2-202609_GEO_PL?wid=728&hei=666&fmt=p-jpg&qlt=95&.v=M3NBNHJUYm1WZk0wSUFyTWVpZlREdVBCRHJhQ0hmOWpiYTg5dm5FQWI3dUhrSFFwVmUzdlJVMktYaVlhQXNOSjZTVUxOdG0zaHNqSmN0d21aK0xQK2Rrb3YwRE90eklmVkIwdHovcEFheWdRbWc3elFObHZpMUd6NkZzTWwvTjE\", \"type\": \"image/jpeg\"}], \"width\": \"364\", \"height\": \"333\", \"attrs\": \"\", \"imageName\": \"iphone-duo-digitalmat-gallery-2-202609_GEO_PL\", \"originalImageName\": \"iphone-duo-digitalmat-gallery-2-202609_GEO_PL\", \"alt\": \"iPhone Duo w kolorze gwiezdnej bieli w układzie poziomym trzymany w dwóch dłoniach, urządzenie jest rozłożone, widoczny wyświetlacz wewnętrzny z ekranem głównym\", \"noImage\": false, \"deferSrc\": false, \"singleElementSources\": true, \"scaleFactor\": \"2X\"}, \"position\": 2, \"even\": false, \"first\": false, \"last\": false}, {\"index\": 2, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-digitalmat-gallery-3-202609?wid=728&hei=666&fmt=p-jpg&qlt=95&.v=M3NBNHJUYm1WZk0wSUFyTWVpZlREdDJ1T24yemhudm9NaWo1cUl6SVN6SFgwdmw0U1pnMm50SkNrM3p5b1FjVVFuOTJXc2JVdks4czlZWHJTOHkzNkhqdy81VXoxOUd5U0l6SDFKbDdia2V4NnRkQnhSaWFCblN1KzZ6dWlsNGE\", \"type\": \"image/jpeg\"}], \"width\": \"364\", \"height\": \"333\", \"attrs\": \"\", \"imageName\": \"iphone-duo-digitalmat-gallery-3-202609\", \"originalImageName\": \"iphone-duo-digitalmat-gallery-3-202609\", \"alt\": \"iPhone Duo w kolorze nocnego nieba "
     },
     {
      "url": "https://www.apple.com/pl/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
      "body": "{\"items\": 0, \"ttl\": 180, \"api\": {\"flyout\": \"/%5Bstorefront%5D/shop/bag/flyout\", \"addToBag\": \"/%5Bstorefront%5D/shop/bag/add?product=%5Bpart%5D\"}}"
     },
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-     "body": "{\"id\": \"HoNbY5XLS762e0Zv0Ng83A\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"e75b7bde\", \"title\": \"Podręczne łącza\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"658469ae\", \"text\": \"Stan zamówienia\", \"url\": \"/pl/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"54dfd434\", \"title\": \"Sklepy specjalne\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"9a8ea065\", \"text\": \"Odnowione i certyfikowane\", \"url\": \"/pl/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"cb6f090b\", \"text\": \"Edukacja\", \"url\": \"/pl/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"3478ae43\", \"title\": \"Zobacz\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"864fbe43\", \"text\": \"Kup prezenty\", \"url\": \"/pl/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"087afb59\", \"text\": \"Mac\", \"url\": \"/pl/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"626ee1c2\", \"text\": \"iPad\", \"url\": \"/pl/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"b5a39f77\", \"text\": \"iPhone\", \"url\": \"/pl/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"8b2c2f5a\", \"text\": \"Apple Watch\", \"url\": \"/pl/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple watch\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b69ecf\", \"text\": \"AirPods\", \"url\": \"/pl/shop/goto/airpods/accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"airpods\"}], \"ariaLabel\": \"\"}, {\"id\": \"a1ca647c\", \"text\": \"Akcesoria\", \"url\": \"/pl/shop/goto/buy_accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"va"
     },
     {
-     "url": "https://www.apple.com/shop/shld/work/v3/q?jr=30",
-     "body": "{\"signature\": \"ee51e8d4404455d1bc37fb8262b011d1c382adc6a6cd669bb3c37ed31325bc1e\", \"timeout\": 3000, \"X\": \"933d8c24b98b6f06ff4297a64772f960428170beaf520ee92a854dd008a12874\", \"algorithm\": \"SHA-384\", \"challenge\": \"8e440e8228019bdcc7078306093eba1c1e2d94e26ecf4791f72893ac826c06443aa324c93a87c841c865fc5adc4ce95d\", \"t\": 1796953222.747, \"challenge_version\": 3, \"salt\": \"b53d87c5fc372b4878b5dbb17bf51e0ec5ec8e4574cb6910bccfd6b8061a059ad7630784eaaeb92706c2c9aad3877b1b\"}"
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+     "body": "{\"id\": \"121wLC3GT4aJN8lGQ_-GRQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     }
    ]
   },
@@ -62,8 +62,8 @@
    "final_url": "https://www.apple.com/pl/shop/buy-ipad",
    "title": "Kup iPada - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/api/digital-mat?path=library/step0_ipad/digitalmat&fae=true"
    ],
    "links": [
@@ -89,16 +89,16 @@
    "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Kup iPada Potrzebujesz pomocy w zakupach? Zadzwoń pod numer 800‑702‑322. Wszystkie modele Dodatki do iPada Tak zaoszczędzisz Tylko w Apple Konfiguracja i wsparcie Radość z iPada Wyjątkowe okazje Wszystkie modele. Który dla Ciebie? iPad Pro W zbliżeniu - iPad Pro Od 5999 zł Kup - iPad Pro iPad Air W zbliżeniu - iPad Air Od 3699 zł Kup - iPad Air iPad W zbliżeniu - iPad Od 2199 zł Kup - iPad NOWOŚĆ iPad mini - NOWOŚĆ W zbliżeniu - iPad mini Od 3499 zł Kup - iPad mini PORÓWNAJ WSZYSTKIE MODELE Który iPad jest właśnie dla Ciebie? - (Otwiera się w nowym oknie) Zobacz wszystkie akcesoria do iPada. Wstecz - Wszystkie modele Dalej - Wszystkie modele Dodatki do iPada. Perfekcyjny, jak by nie patrzeć. AKCESORIA NA ŚWIĘTA Razem lepsze. - (Otwiera się w nowym oknie) Bezpłatny grawerunek Apple Pencil Pro - Bezpłatny grawerunek 649,00 zł Klawiatura Magic Keyboard do iPada Air 13 cali (M4) – angielski (międzynarodowy) – czarny 1 499,00 zł Cel. Współpraca. Rezultat. Każdy zakup (RED) wspiera Globalny Fundusz w walce z AIDS Przypis ※※. Nowość Słuchawki AirPods Pro 3 z paskiem na nadgarstek (RED) - Nowość 1 199,00 zł Nowość AirPods 5 - Nowość 599,00 zł Klawiatura Magic Keyboard do iPada Pro 13 cali (M5) – angielski (międzynarodowy) – czarna 1 799,00 zł Apple Pencil (USB‑C) 399,00 zł Nowość Słuchawki wokółuszne Beats 360 – czarne z poduszkami Performance Knit w kolorze czarnym - Nowość 1 499,00 zł Etui Tech",
    "json_samples": [
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-     "body": "{\"id\": \"HoNbY5XLS762e0Zv0Ng83A\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
-    },
-    {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"e75b7bde\", \"title\": \"Podręczne łącza\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"658469ae\", \"text\": \"Stan zamówienia\", \"url\": \"/pl/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"54dfd434\", \"title\": \"Sklepy specjalne\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"9a8ea065\", \"text\": \"Odnowione i certyfikowane\", \"url\": \"/pl/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"cb6f090b\", \"text\": \"Edukacja\", \"url\": \"/pl/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"3478ae43\", \"title\": \"Zobacz\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"864fbe43\", \"text\": \"Kup prezenty\", \"url\": \"/pl/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"087afb59\", \"text\": \"Mac\", \"url\": \"/pl/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"626ee1c2\", \"text\": \"iPad\", \"url\": \"/pl/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"b5a39f77\", \"text\": \"iPhone\", \"url\": \"/pl/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"8b2c2f5a\", \"text\": \"Apple Watch\", \"url\": \"/pl/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple watch\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b69ecf\", \"text\": \"AirPods\", \"url\": \"/pl/shop/goto/airpods/accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"airpods\"}], \"ariaLabel\": \"\"}, {\"id\": \"a1ca647c\", \"text\": \"Akcesoria\", \"url\": \"/pl/shop/goto/buy_accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"va"
     },
     {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+     "body": "{\"id\": \"121wLC3GT4aJN8lGQ_-GRQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+    },
+    {
      "url": "https://www.apple.com/pl/shop/api/digital-mat?path=library/step0_ipad/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"iPad Pro\", \"tabDescriptionLabel\": \"Rozmiar wyświetlacza\", \"enableDarkTheme\": false, \"familyTypes\": [{\"colorGallery\": {\"galleryTitle\": \"Dostępne kolory:\", \"gallery\": {\"size\": 2, \"items\": [{\"index\": 1, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-11-select-wifi-spaceblack-202405_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=cU5SNnZmTmg3VlFoaGg3dW5WUnQvOHpCNlo3Y2trYUx2VGtnRmoxbk1mQ2x3ZWY0OW00WVZYQ1NsNTlSc3FSeWlFN3lUb0NWUXZTcExoS1A0cEp2eFV1RGVGY05iMGVCVXhlTE1BQUZjMDJxMkZKNFpWZ1FTbDRJN3duS1U5a2Q\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"gwiezdna czerń\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"ipad-pro-11-select-wifi-spaceblack-202405_SW_COLOR\", \"originalImageName\": \"ipad-pro-11-select-wifi-spaceblack-202405_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MDWK4HC/A\"}, \"colorText\": \"gwiezdna czerń\"}}, {\"index\": 2, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-11-select-wifi-silver-202405_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=cU5SNnZmTmg3VlFoaGg3dW5WUnQvMkxGdWdkb2NmaG1yVzIvWDFuNS82L0tJdFV5Ni9ZTlFvQjRwaDNYVkZXY1M1aVZHQ0o5QmVGWm9LcW9jdEFqSThlcC9qYU9xUXZmS1NmbGxtTVBCNVBqYkRoMGpMVjFLSWx5TG5McHJOeXg\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"srebrny\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"ipad-pro-11-select-wifi-silver-202405_SW_COLOR\", \"originalImageName\": \"ipad-pro-11-select-wifi-silver-202405_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MDWL4HC/A\"}, \"colorText\": \"srebrny\"}}]}}, \"productPrice\": {\"priceData\": {\"fullPrice\": {\"priceString\": \"Od <span class=\\\"nowrap\\\">5999 zł</span>\", \"raw\": {\"price\": \"5999.00\"}}, \"refurbProduct\": false, \"priceFeeDisclaimer\": {\"priceString\": \"Łączna cena urządzenia zawiera podatek VAT w wysokości ok. 1 122,00 zł<as-footnote data-id=\\\"c797ec623451481bcb7b6f5ad02aa26a\\\" data-assigned=\\\"false\\\"><sup data-autom=\\\"footnote-sub\\\" class=\\\"as-footnote\\\"><span class=\\\"visuallyhidden\\\">&nbsp;Przypis&nbsp;</span></sup></as-footnote>.\"}}, \"templateId\": \"NO_MONTHLY\", \"staticAssets\": {\"priceSeparator\": \" \"}}, \"basePart\": \"MDWK4\", \"footer\": \"<ol>\\n    <li>System Apple&nbsp;Intelligence jest dostępny z&nbsp;Siri i&nbsp;językiem urządzenia ustawionym na angielski, chiński (trad"
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"familyTypes\": [{\"productPrice\": {\"priceData\": {\"fullPrice\": {\"priceString\": \"Od <span class=\\\"nowrap\\\">5999 zł</span>\", \"raw\": {\"price\": \"5999.00\"}}, \"refurbProduct\": false, \"priceFeeDisclaimer\": {\"priceString\": \"Łączna cena urządzenia zawiera podatek VAT w wysokości ok. 1 122,00 zł<as-footnote data-id=\\\"c797ec623451481bcb7b6f5ad02aa26a\\\" data-assigned=\\\"false\\\"><sup data-autom=\\\"footnote-sub\\\" class=\\\"as-footnote\\\"><span class=\\\"visuallyhidden\\\">&nbsp;Przypis&nbsp;</span></sup></as-footnote>.\"}}, \"templateId\": \"NO_MONTHLY\", \"staticAssets\": {\"priceSeparator\": \" \"}}, \"exploreLink\": {\"url\": \"https://www.apple.com/pl/ipad-pro\", \"text\": \"Więcej o iPadzie Pro\", \"dataVar\": {}, \"omnitureData\": {\"linkText\": \"Więcej o iPadzie Pro\", \"commitCodeId\": 0}, \"newTab\": false, \"isLinkAsButton\": false, \"deeplink\": [], \"link\": \"https://www.apple.com/pl/ipad-pro\"}, \"availableInText\": \"Dostępny w {count} kolorach\", \"valuePropsTitle\": \"Apple robi różnicę\", \"valuePropsContent\": {\"items\": [{\"index\": 0, \"value\": \"\", \"position\": 1, \"even\": true, \"first\": true, \"last\": false}, {\"index\": 1, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n\\t<div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n\\t\\t\\n<svg width=\\\"23\\\" height=\\\"25\\\" viewBox=\\\"0 0 23 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m22.4825 12.8467-2.9209-3.2085c-.4121-.4473-.8828-.6382-1.5752-.6382h-1.9863v-2.505c0-1.3807-1.1194-2.5-2.5-2.5h-11.0001c-1.3806 0-2.5 1.1194-2.5 2.5v9.75c0 1.3808 1.1194 2.5 2.5 2.5h.5479c.2258 1.2913 1.3462 2.275 2.7021 2.275s2.28-.7235 2.6721-2.0201h6.6808c.3199 1.1639 1.3814 2.02 2.647 2.02 1.3477 0 2.4639-.9707 2.6997-2.25h.7349c1.1367 0 1.8154-.6689 1.8154-1.7896v-2.8081c0-.498-.1914-.9849-.5176-1.3257zm-15.0562 5.8984c-.2087.7333-.8772 1.275-1.6763 1.275s-1.4675-.5417-1.6763-1.275c-.0432-.152-.0737-.3093-.0737-.475 0-.1841.0364-.3582.0894-.525.2246-.7075.8799-1.225 1.6606-1.225s1.436.5175 1.6606 1.225c.053.1668.0894.3409.0894.525 0 .1657-.0305.3229-.0737.475zm1.0208-.745c-.1238-1.3988-1.3582-2.4799-2.697-2.4799s-2.4517.9578-2.697 2.225h-.553c-.8271 0-1.5-.6729-1.5-1.5v-9.7502c0-.8271.6729-1.5 1.5-1.5h10.9999c.8271 0 1.5.6729 1.5 1.5v11.505h-6.553zm10.9714.7701c-.2168.7203-.8784 1.25-1.6685 1.25s-1.4517-.5297-1.6685-1.25c-.0479-.1595-.0815-.3251-.0815-.5s.0337-.3405.0815-.5c.2168-.7203.8784-1.25 1.6685-1.25s1.4517.5297 1.6685 1.25c.0479.1595.0815.3251.0815.5s-.0337.3405-.0815.5z"
     }
    ]
   },
@@ -108,8 +108,8 @@
    "final_url": "https://www.apple.com/pl/shop/buy-watch",
    "title": "Kup Apple Watch - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true"
    ],
    "links": [
@@ -133,16 +133,16 @@
    "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Kup Apple Watch Potrzebujesz pomocy w zakupach? Zadzwoń pod numer 800‑702‑322. Wszystkie modele Dodatki do Apple Watch Tylko w Apple Niezbędniki do ładowania Apple Watch Radość z Apple Watch Konfiguracja i wsparcie Wszystkie modele. Który dla Ciebie? NOWOŚĆ Apple Watch Series 12 - NOWOŚĆ W zbliżeniu - Apple Watch Series 12 + Od 1899 zł Kup - Apple Watch Series 12 NOWOŚĆ Apple Watch Series 12 z paskiem sportowym (RED) - NOWOŚĆ W zbliżeniu - Apple Watch Series 12 z paskiem sportowym (RED) + Od 3299 zł Kup - Apple Watch Series 12 z paskiem sportowym (RED) NOWOŚĆ Apple Watch Ultra 4 - NOWOŚĆ W zbliżeniu - Apple Watch Ultra 4 Od 3799 zł Kup - Apple Watch Ultra 4 Apple Watch SE 3 W zbliżeniu - Apple Watch SE 3 Od 1099 zł Kup - Apple Watch SE 3 PORÓWNAJ WSZYSTKIE MODELE Który Apple Watch Ci pasuje? - (Otwiera się w nowym oknie) Zobacz wszystkie akcesoria do Apple Watch. Wstecz - Wszystkie modele Dalej - Wszystkie modele Dodatki do Apple Watch. Czas świętować. AKCESORIA NA ŚWIĘTA Razem lepsze. - (Otwiera się w nowym oknie) + Nowość Opaska sportowa w kolorze burgunda w kratę do koperty 40 mm - Nowość 199,00 zł Nowość Bransoleta mediolańska w kolorze ciemnego brązu do koperty 42 mm - Nowość 499,00 zł + Nowość Pasek sportowy w kolorze oliwki do koperty 40 mm – rozmiar S/M - Nowość 199,00 zł Nowość Pasek sportowy Nike w kolorze czerni po zmroku do koperty 40 mm – rozmiar M/L - Nowość 199,00 zł Nowość Opaska spo",
    "json_samples": [
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-     "body": "{\"id\": \"HoNbY5XLS762e0Zv0Ng83A\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
-    },
-    {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"e75b7bde\", \"title\": \"Podręczne łącza\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"658469ae\", \"text\": \"Stan zamówienia\", \"url\": \"/pl/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"54dfd434\", \"title\": \"Sklepy specjalne\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"9a8ea065\", \"text\": \"Odnowione i certyfikowane\", \"url\": \"/pl/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"cb6f090b\", \"text\": \"Edukacja\", \"url\": \"/pl/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"3478ae43\", \"title\": \"Zobacz\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"864fbe43\", \"text\": \"Kup prezenty\", \"url\": \"/pl/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"087afb59\", \"text\": \"Mac\", \"url\": \"/pl/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"626ee1c2\", \"text\": \"iPad\", \"url\": \"/pl/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"b5a39f77\", \"text\": \"iPhone\", \"url\": \"/pl/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"8b2c2f5a\", \"text\": \"Apple Watch\", \"url\": \"/pl/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple watch\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b69ecf\", \"text\": \"AirPods\", \"url\": \"/pl/shop/goto/airpods/accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"airpods\"}], \"ariaLabel\": \"\"}, {\"id\": \"a1ca647c\", \"text\": \"Akcesoria\", \"url\": \"/pl/shop/goto/buy_accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"va"
     },
     {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+     "body": "{\"id\": \"121wLC3GT4aJN8lGQ_-GRQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+    },
+    {
      "url": "https://www.apple.com/pl/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"familyTypes\": [{\"availableInText\": \"Dostępny w {count} kolorach\", \"valuePropsTitle\": \"Apple robi różnicę\", \"valuePropsContent\": {\"items\": [{\"index\": 0, \"value\": \"\", \"position\": 1, \"even\": true, \"first\": true, \"last\": false}, {\"index\": 1, \"value\": \"\", \"position\": 2, \"even\": false, \"first\": false, \"last\": false}, {\"index\": 2, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n\\t<div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n\\t\\t\\n<svg width=\\\"23\\\" height=\\\"25\\\" viewBox=\\\"0 0 23 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m22.4825 12.8467-2.9209-3.2085c-.4121-.4473-.8828-.6382-1.5752-.6382h-1.9863v-2.505c0-1.3807-1.1194-2.5-2.5-2.5h-11.0001c-1.3806 0-2.5 1.1194-2.5 2.5v9.75c0 1.3808 1.1194 2.5 2.5 2.5h.5479c.2258 1.2913 1.3462 2.275 2.7021 2.275s2.28-.7235 2.6721-2.0201h6.6808c.3199 1.1639 1.3814 2.02 2.647 2.02 1.3477 0 2.4639-.9707 2.6997-2.25h.7349c1.1367 0 1.8154-.6689 1.8154-1.7896v-2.8081c0-.498-.1914-.9849-.5176-1.3257zm-15.0562 5.8984c-.2087.7333-.8772 1.275-1.6763 1.275s-1.4675-.5417-1.6763-1.275c-.0432-.152-.0737-.3093-.0737-.475 0-.1841.0364-.3582.0894-.525.2246-.7075.8799-1.225 1.6606-1.225s1.436.5175 1.6606 1.225c.053.1668.0894.3409.0894.525 0 .1657-.0305.3229-.0737.475zm1.0208-.745c-.1238-1.3988-1.3582-2.4799-2.697-2.4799s-2.4517.9578-2.697 2.225h-.553c-.8271 0-1.5-.6729-1.5-1.5v-9.7502c0-.8271.6729-1.5 1.5-1.5h10.9999c.8271 0 1.5.6729 1.5 1.5v11.505h-6.553zm10.9714.7701c-.2168.7203-.8784 1.25-1.6685 1.25s-1.4517-.5297-1.6685-1.25c-.0479-.1595-.0815-.3251-.0815-.5s.0337-.3405.0815-.5c.2168-.7203.8784-1.25 1.6685-1.25s1.4517.5297 1.6685 1.25c.0479.1595.0815.3251.0815.5s-.0337.3405-.0815.5zm2.5815-1.7896c0 .5684-.2285.7896-.8154.7896h-.7349c-.2358-1.2794-1.3521-2.25-2.6997-2.25-.6687 0-1.2734.2482-1.75.645v-6.165h1.9863c.4102 0 .623.0796.8379.3135l2.9268 3.2148c.1562.1636.249.4043.249.644zm-1.3238-3.3608c.1084.1198.1738.2113.1738.3803h-3.3066c-.3335 0-.5435-.2042-.5435-.5282v-2.4718h1.0725c.2534 0 .4419.0986.594.2676l2.0097 2.3521z\\\" />\\n</svg>\\n\\t</div>\\n</div>\\n<div class=\\\"rf-digitalmat-valueprops-description\\\">\\n\\t<h3 class=\\\"rf-digitalmat-valueprops-header\\\">\\n\\t\\tBezpłatna dostawa\\n\\t</h3>\\n\\tI&nbsp;bezpłatne zwroty. Daty dostawy zostaną podane po&nbsp;przejściu do&nbsp;kasy.\\n</div>\", \"position\": 3, \"even\": true, \"first\": false, \"last\": true}], \"size\": 3}, \"exploreLink\": {\"url\": \"https://www.apple.com/pl/apple-watch-serie"
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"Apple Watch Series 12\", \"enableDarkTheme\": false, \"familyTypes\": [{\"productName\": \"Apple Watch Series 12\", \"priceString\": \"Od <span class=\\\"nowrap\\\">1899 zł</span>\", \"productPrice\": {\"priceData\": {\"fullPrice\": {\"priceString\": \"Od <span class=\\\"nowrap\\\">1899 zł</span>\", \"raw\": {\"price\": \"1899.00\"}}, \"refurbProduct\": false}, \"templateId\": \"NO_MONTHLY\", \"staticAssets\": {\"priceSeparator\": \" \"}}, \"basePart\": \"MJE74\", \"primaryButton\": \"Kup\", \"productImages\": {\"items\": [{\"index\": 0, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-s12-digitalmat-gallery-1-202609?wid=728&hei=666&fmt=webp-alpha&qlt=90&.v=VDhiOElCSFVwSmNzdTJnVGVnWWM4dlRhSXFkOFhqdTgvUmc4VitXa2VzZUJqUFlDdy9iaUJUTWRWbGhWN3pHbHVnNjVCMjg1Y2dIcnBCekJQUXZlemZvZUk3ZVZqK0FuWVJRM3FKNkVncGNhdUl1VVJZMkNUMm1MdWtiK2prYWQ&traceId=1\", \"type\": \"image/webp\"}, {\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-s12-digitalmat-gallery-1-202609?wid=728&hei=666&fmt=png-alpha&.v=VDhiOElCSFVwSmNzdTJnVGVnWWM4dlRhSXFkOFhqdTgvUmc4VitXa2VzZUJqUFlDdy9iaUJUTWRWbGhWN3pHbFRnWXNaUGkzWFF6Q0FVUXZLQlA2QVp5REh0YURpVFcybGVDU1hZMXhuSzhWYkdkc2R5di82ZFJZVmlhaXhBWng&traceId=1\", \"type\": \"image/png\", \"last\": \"true\"}], \"width\": \"364\", \"height\": \"333\", \"attrs\": \"\", \"imageName\": \"watch-s12-digitalmat-gallery-1-202609\", \"originalImageName\": \"watch-s12-digitalmat-gallery-1-202609\", \"alt\": \"Apple Watch Series 12 z aluminiową kopertą w kolorze ciemnego brązu i paskiem sportowym w kolorze oliwki (ziemistej zieleni) wyświetla na ekranie ikonę czerwonego serca i monitorowanie tętna. Ekran sięga krawędzi koperty.\", \"noImage\": false, \"deferSrc\": false, \"singleElementSources\": false, \"scaleFactor\": \"2X\"}, \"position\": 1, \"first\": true, \"even\": true, \"last\": false}, {\"index\": 1, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-s12-digitalmat-gallery-2-202609?wid=728&hei=666&fmt=webp-alpha&qlt=90&.v=VDhiOElCSFVwSmNzdTJnVGVnWWM4dHp0bzhwRTZxYVNNMnVRTXVpMUZES0JqUFlDdy9iaUJUTWRWbGhWN3pHbHVnNjVCMjg1Y2dIcnBCekJQUXZlemZvZUk3ZVZqK0FuWVJRM3FKNkVncGUyREpkK1B0TFdDZ2JEbm1Oa0RoOTA&traceId=1\", \"type\": \"image/webp\"}, {\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-s12-digitalmat-gallery-2-202609?wid=728&hei=666&fmt=png-alpha&.v=VDhiOElCSFVwSmNzdTJnVGVnWWM4dHp0bzhwRTZxYVNNMnVRTXVpMUZES0JqUFlDdy9iaUJUTWRWbGhWN3pHbFRnWXNa"
     }
    ]
   },
@@ -152,8 +152,8 @@
    "final_url": "https://www.apple.com/pl/shop/accessories/all/headphones-speakers",
    "title": "Słuchawki i głośniki - Wszystkie akcesoria - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL"
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-airpods/airpods-pro-3-red",
@@ -183,8 +183,8 @@
    "final_url": "https://www.apple.com/pl/shop/buy-airpods",
    "title": "Nie znaleziono strony - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL"
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
    ],
    "links": [],
    "tiles": [],
@@ -193,12 +193,12 @@
    "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Nie znaleziono wybranej przez Ciebie strony. Szukaj w apple.com submit Lub skorzystaj z mapy witryny Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organizacji zbiorowego zarządzania prawami autorskimi, ale nie obejmują kosztów dostawy, chyba że podano inaczej. Stawka podatku VAT dla oprogramowania do pobrania w formie elektronicznej lub innych produktów firmy Apple sklasyfikowanych jako usługi zgodnie z przepisami UE dotyczącymi podatku VAT wynosi 23%, ponieważ podatek VAT jest naliczany w kraju lub regionie, w którym firma Apple Distribution International Ltd. dostarcza takie produkty, czyli w Irlandii. Apple Nie znaleziono strony Kupuj i poznawaj Sklep Mac iPad iPhone Watch AirPods TV i Dom AirTag Akcesoria Karty upominkowe Portfel Apple Apple Pay Konto Zarządzaj swoim kontem Apple Konto w Apple Store iCloud.com Rozrywka Apple One Apple TV Apple Music Apple Arcade App Store Apple Store Aplikacja Apple Store Produkty odnowione i certyfikowane Stan zamówienia Pomoc w zakupach Dla biznesu Apple i biznes Kupuj do firmy Dla edukacji Apple i edukacja Zakupy na uczelnię Wartości Apple Prywatność O firmie Apple Newsroom Apple Leadership Praca Gwarancja Inwestorzy Etyka i zgodność z prawem Kontakt z Apple Inne sposoby zakupu: znajdź sprzedawcę w pobliżu. Lub zadzwoń pod numer 800‑702‑322. Copyright © 2026 Apple Inc. Wszelkie prawa zastrzeżone. Polityka prywatności Wyko",
    "json_samples": [
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-     "body": "{\"id\": \"HoNbY5XLS762e0Zv0Ng83A\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
-    },
-    {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"e75b7bde\", \"title\": \"Podręczne łącza\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"658469ae\", \"text\": \"Stan zamówienia\", \"url\": \"/pl/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"54dfd434\", \"title\": \"Sklepy specjalne\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"9a8ea065\", \"text\": \"Odnowione i certyfikowane\", \"url\": \"/pl/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"cb6f090b\", \"text\": \"Edukacja\", \"url\": \"/pl/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"3478ae43\", \"title\": \"Zobacz\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"864fbe43\", \"text\": \"Kup prezenty\", \"url\": \"/pl/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"087afb59\", \"text\": \"Mac\", \"url\": \"/pl/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"626ee1c2\", \"text\": \"iPad\", \"url\": \"/pl/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"b5a39f77\", \"text\": \"iPhone\", \"url\": \"/pl/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"8b2c2f5a\", \"text\": \"Apple Watch\", \"url\": \"/pl/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple watch\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b69ecf\", \"text\": \"AirPods\", \"url\": \"/pl/shop/goto/airpods/accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"airpods\"}], \"ariaLabel\": \"\"}, {\"id\": \"a1ca647c\", \"text\": \"Akcesoria\", \"url\": \"/pl/shop/goto/buy_accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"va"
+    },
+    {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+     "body": "{\"id\": \"121wLC3GT4aJN8lGQ_-GRQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     }
    ]
   },
@@ -208,8 +208,8 @@
    "final_url": "https://www.apple.com/pl/shop/buy-homepod",
    "title": "Nie znaleziono strony - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL"
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
    ],
    "links": [],
    "tiles": [],
@@ -218,12 +218,12 @@
    "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Nie znaleziono wybranej przez Ciebie strony. Szukaj w apple.com submit Lub skorzystaj z mapy witryny Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organizacji zbiorowego zarządzania prawami autorskimi, ale nie obejmują kosztów dostawy, chyba że podano inaczej. Stawka podatku VAT dla oprogramowania do pobrania w formie elektronicznej lub innych produktów firmy Apple sklasyfikowanych jako usługi zgodnie z przepisami UE dotyczącymi podatku VAT wynosi 23%, ponieważ podatek VAT jest naliczany w kraju lub regionie, w którym firma Apple Distribution International Ltd. dostarcza takie produkty, czyli w Irlandii. Apple Nie znaleziono strony Kupuj i poznawaj Sklep Mac iPad iPhone Watch AirPods TV i Dom AirTag Akcesoria Karty upominkowe Portfel Apple Apple Pay Konto Zarządzaj swoim kontem Apple Konto w Apple Store iCloud.com Rozrywka Apple One Apple TV Apple Music Apple Arcade App Store Apple Store Aplikacja Apple Store Produkty odnowione i certyfikowane Stan zamówienia Pomoc w zakupach Dla biznesu Apple i biznes Kupuj do firmy Dla edukacji Apple i edukacja Zakupy na uczelnię Wartości Apple Prywatność O firmie Apple Newsroom Apple Leadership Praca Gwarancja Inwestorzy Etyka i zgodność z prawem Kontakt z Apple Inne sposoby zakupu: znajdź sprzedawcę w pobliżu. Lub zadzwoń pod numer 800‑702‑322. Copyright © 2026 Apple Inc. Wszelkie prawa zastrzeżone. Polityka prywatności Wyko",
    "json_samples": [
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-     "body": "{\"id\": \"HoNbY5XLS762e0Zv0Ng83A\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
-    },
-    {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"e75b7bde\", \"title\": \"Podręczne łącza\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"658469ae\", \"text\": \"Stan zamówienia\", \"url\": \"/pl/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"54dfd434\", \"title\": \"Sklepy specjalne\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"9a8ea065\", \"text\": \"Odnowione i certyfikowane\", \"url\": \"/pl/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"cb6f090b\", \"text\": \"Edukacja\", \"url\": \"/pl/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"3478ae43\", \"title\": \"Zobacz\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"864fbe43\", \"text\": \"Kup prezenty\", \"url\": \"/pl/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"087afb59\", \"text\": \"Mac\", \"url\": \"/pl/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"626ee1c2\", \"text\": \"iPad\", \"url\": \"/pl/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"b5a39f77\", \"text\": \"iPhone\", \"url\": \"/pl/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"8b2c2f5a\", \"text\": \"Apple Watch\", \"url\": \"/pl/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple watch\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b69ecf\", \"text\": \"AirPods\", \"url\": \"/pl/shop/goto/airpods/accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"airpods\"}], \"ariaLabel\": \"\"}, {\"id\": \"a1ca647c\", \"text\": \"Akcesoria\", \"url\": \"/pl/shop/goto/buy_accessories\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"va"
+    },
+    {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+     "body": "{\"id\": \"121wLC3GT4aJN8lGQ_-GRQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Zobacz prezenty\", \"url\": \"https://www.apple.com/pl/shop/goto/store\"}, {\"label\": \"Kupuj w internetowym sklepie Apple Store\", \"url\": \"https://www.apple.com/pl/shop/goto/shop\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/pl/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/pl/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     }
    ]
   },
@@ -236,7 +236,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=59e3540fefb3e6faf699398702fb39bedb23a6445c39cea14f8ef2f625c0091aa3d4ebe90d353ea6a01dc7ab966b25677a9bfad435063ab25"
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=427535422cb0ab3c4a257b50961ebea2ed9a45d5b99165e7feb46fdb763f1d6f93f432d532f51a625f9b84719ed9758f9dd0cd0cb95ad7059"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -284,10 +284,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-18-pro",
    "title": "iPhone 18 Pro i iPhone 18 Pro Max - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/pl/shop/favoritesx/fetch",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=aaf6df77eef58d3806bfcba263512d7b26a1bf1d31b61b025d7a05110b33bbf0ce22b8d98809cb015c99e8a986c62a910841fe461d5a783d9"
+    "https://www.apple.com/pl/shop/favoritesx/fetch",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=27a2d3fef85bc8b3d381c4472b92aea136afa82bd0e3fd7f707840858ecfec4dcbea5c072f24d1a30ef31ebd2c18cc984366248ff420613cb"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -338,10 +338,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-air",
    "title": "Kup iPhone’a Air - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/pl/shop/favoritesx/fetch",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=7da8aea2c303b07ca535f78527f29811730de7bdca34f549cfde95d1c237abd70414579f3a99856b139d39631ee33604209156dd70f8badd7"
+    "https://www.apple.com/pl/shop/favoritesx/fetch",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=c762028f3ae725196debd47fd49d107ada8f00a0126d3b39cf94d4fb1fbcf39280022ed8c61488bfa05c17be2842b3897fc3054254d6ae5b2"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -392,10 +392,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-17",
    "title": "Kup iPhone’a 17 - Apple (PL)",
    "json_urls": [
+    "https://www.apple.com/pl/shop/favoritesx/fetch",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=cc3f1f3e9551b9f807d30bc944b6d6e1773c1cf4097456db0f1faad3a67e6f8e0ac31a0233dbdba3a2a6d6e03c76197919e554bfe79a43f59"
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=dfd63af078525b161254fd85d3474058c63ca50756c863e516032e31cb9f5e74f9838dbe6dc1050a62d8b1ba51b310873e46c48e5fcac71d6"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -443,10 +443,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-17e",
    "title": "Kup iPhone’a 17e - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=73a9a7978d8de9406a2a2dbbeaaf50fbba97f34a68a93f5ffae34a1cdcd63efdeab1d364e97b0332e82573d58511680df408160a600c12a84"
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=c8842eda3615336e20aff5509b475814fe7367f4a2e6e7ec1936c73ffb8cd02e736744bd0061bc3eba29d5b3d4b8811c7b78573cf136bc8b7"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-iphone/iphone-duo",
@@ -490,10 +490,10 @@
    "final_url": "https://www.apple.com/pl/shop/buy-iphone/iphone-16",
    "title": "Kup iPhone’a 16 - Apple (PL)",
    "json_urls": [
-    "https://www.apple.com/pl/shop/favoritesx/fetch",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=4a0c2386ded8edaf2e71140fbf1eb2860f1ae454b95a2279d50aacab3ba1845648bdad2adcabae801426e9e37f3d66e8c3db7f98dbb7784e4",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=7cbcecdf1334718b6c5ecfcece9b3a7b6914abe4dd1d57b718e49d42264ed8fcf350851e3f16bc78ccc6da03930a84f0fce06623defbd9c88",
+    "https://www.apple.com/pl/shop/favoritesx/fetch",
     "https://www.apple.com/pl/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch",
     "https://www.apple.com/pl/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch"
    ],
@@ -535,7 +535,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=cee039689772362dd5d23b5b7c0f4541ac935251016842b2f82790252cc2c872da44a9be4889e21dec158801f10e7e0a8623782a96c327a08",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=ed2da9e2b359e2ca2f8cba5f69aab67e50d0ea02ae06ba4c00e9680c57c30e3b34e26e74910576fbba24b40525e91a557dd3e11fcb62d1d95",
     "https://www.apple.com/pl/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -579,7 +579,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=6de2336999f14b4e0628d646d995f8ad0ca7d5aee3ea0333f8024855550b64e6c1152a07df38067e8cc6d121ced187f7cd78d76531eb72f5d",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=c533678a958b6a40215dd2ee162ae380db5e96013840b9e4ef90735b87d3d8a90534df8f3f337582c265152940d0635b8973e9b0491c422f9",
     "https://www.apple.com/pl/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -633,7 +633,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=c3a24af2a45ac2c8cd90545aa952ba799f645a9b39fdd07c090527e10c936dd9a84332bbfcfe89d38b67c3e7f1d5e6dbb06b835c025241c40"
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=4c2c910a322801be9251b9ce30d648a656e727fca208a03699f37352613dc2515aa2f02facd5faf58ce6068e598bd058520af21786ed42f5b"
    ],
    "links": [
     "https://www.apple.com/pl/shop/buy-ipad/ipad-pro",
@@ -686,7 +686,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=2e303c24b46d12bb45c17a060aecd6a01bd6c9b9063de3ad9845f878cc6b77999bbb36850bd9b743ab96203345bddf9b3034037e7191bf763",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=864a15a7e9c562899d048a135881aade300f11763445637e37389f0195532d804b6f5b2b2d1797c5b4d81751df462a7a5a66462caf2d599df",
     "https://www.apple.com/pl/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -728,12 +728,10 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=372605f848ed7ed53c8167c02ea1695c87b0bad3e8515a28cf5c4f85aa6ae793467ad827482b4e99acb9e7d67e0f9342e70564774c33f2d97",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=8b051da5df4aa4f1f955006cd45df5372a49fdf63491153a8a9398d9bde9cd6f64494b55dbdb779be443218938a1a604e476f9e7079c63753",
     "https://www.apple.com/pl/shop/favoritesx/fetch"
    ],
-   "links": [
-    "https://www.apple.com/pl/shop/buy-watch/apple-watch"
-   ],
+   "links": [],
    "tiles": [],
    "price_texts": [
     "Od 1899 zł",
@@ -761,12 +759,10 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/pl/shop/sba/d/init?fnode=07984c6c00c9597167a8dcfcab8d4d9270b3ad957623fe3efbd881c093525234dc5718818a8d49d70d6593c921ebb46a6cd9bffd6806e77f6",
+    "https://www.apple.com/pl/shop/sba/d/init?fnode=9b98626356b095e7214b9903368b6cbbb61c904940e51be71ff366980598b416196238212029e2124056c82405b29e3991dceabec520e9dd5",
     "https://www.apple.com/pl/shop/favoritesx/fetch"
    ],
-   "links": [
-    "https://www.apple.com/pl/shop/buy-watch/apple-watch-se"
-   ],
+   "links": [],
    "tiles": [],
    "price_texts": [
     "Od 1099 zł",
@@ -824,8 +820,8 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
-    "https://www.apple.com/pl/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3&step=select&product=MFHP4ZM%2FA",
     "https://www.apple.com/pl/shop/favoritesx/fetch",
+    "https://www.apple.com/pl/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3&step=select&product=MFHP4ZM%2FA",
     "https://www.apple.com/pl/shop/engrave/json?product=MFHP4ZM%2FA"
    ],
    "links": [
@@ -851,176 +847,62 @@
    "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + AirPods Pro 3 Omówienie Dane techniczne Kup AirPods Pro 3 Bezpłatna dostawa 3 miesiące Apple Fitness+ i Apple Music bez opłat przy zakupie AirPods Pro 3 Przypis ∆, + Wydłużamy czas na bezpłatne zwroty – od teraz do 8 stycznia Pomoc w zakupach: zadzwoń pod 800‑702‑322 Bezpłatny grawerunek Kup AirPods Pro 3 Teraz z niesłychanie skuteczną aktywną redukcją hałasu, pomiarami tętna Przypis ¹ i baterią wystarczającą nawet na 8 godzin Przypis ¹². Bezpłatna personalizacja Dodaj grawerunek Zamów grawerunek łączący emoji, imiona, inicjały i cyfry, a AirPods Pro 3 będą jeszcze bardziej Twoje. To nic nie kosztuje i nie opóźnia dostawy. Bezpłatnie Bez grawerunku AirPods Pro 3 1 099,00 zł Kontynuuj Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Galeria Obraz 1 Galeria Obraz 2 Galeria Obraz 3 Galeria Obraz 4 Galeria Obraz 5 Przełomowe funkcje wspierające zdrowie słuchu Przypis ²¹. Teraz możesz wykonać naukowo zweryfikowane badanie słuchu zaledwie w pięć minut, w zaciszu swojego domu Przypis ⁹. A funkcja Aparat słuchowy działa nawet do 10 godzin na baterii w trybie kontaktu Przypis ¹⁴. Badanie słuchu Przypis ⁹ Sprawdź swój słuch we własnym domu. Aparat słuchowy Przypis ⁹ Wsparcie na poziomie klinicznym dla osób, u których zauważono mały lub średni ubytek słuchu. Ochrona słuchu Pr"
   },
   {
-   "url": "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-4",
+   "url": "https://www.apple.com/pl/shop/product/mc4v4zm/a/wk%C5%82adki-douszne-do-s%C5%82uchawek-airpods-pro-2-4-pary",
    "status": 200,
-   "final_url": "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-4",
-   "title": "AirPods 4 - Świąteczne propozycje - Wszystkie akcesoria - Apple (PL)",
+   "final_url": "https://www.apple.com/pl/shop/product/mc4v4zm/a/wk%C5%82adki-douszne-do-s%C5%82uchawek-airpods-pro-2-4-pary",
+   "title": "Wkładki douszne do słuchawek AirPods Pro 2 – 4 pary - Apple (PL)",
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+    "https://www.apple.com/pl/shop/favoritesx/fetch",
+    "https://www.apple.com/pl/shop/product-recommendations?mainPart=MC4V4ZM%2FA"
    ],
    "links": [],
    "tiles": [],
    "price_texts": [
-    "149,00 zł",
-    "149,00 zł",
-    "389,00 zł",
-    "389,00 zł",
-    "349,00 zł",
-    "349,00 zł",
-    "299,00 zł",
-    "299,00 zł"
+    "59,00 zł",
+    "59,00 zł",
+    "59,00 zł",
+    "59,00 zł",
+    "59,00 zł",
+    "1 099,00 zł",
+    "59,00 zł",
+    "49,00 zł"
    ],
    "items_by_source": {
-    "jsonld": 4
+    "jsonld": 1,
+    "dom-price": 1
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + AirPods 4 Świąteczne propozycje Rodzaj akcesorium Zgodność 1 filters active Marka Skasuj Sortuj wg: Polecane Wstecz Obraz - Etui Tech21 EvoClear na AirPods 5 – przezroczyste Dalej Obraz - Etui Tech21 EvoClear na AirPods 5 – przezroczyste Etui Tech21 EvoClear na AirPods 5 – przezroczyste 149,00 zł Wstecz Obraz - Ładowarka Nimble Powerstack z funkcją akumulatora Dalej Obraz - Ładowarka Nimble Powerstack z funkcją akumulatora Nowość Ładowarka Nimble Powerstack z funkcją akumulatora 389,00 zł Tylko w Apple Przenośna ładowarka Belkin UltraCharge Pro 20K z wbudowanym przewodem 349,00 zł Wstecz Obraz - Przenośna ładowarka do akumulatorów Nimble SharePower Dalej Obraz - Przenośna ładowarka do akumulatorów Nimble SharePower Przenośna ładowarka do akumulatorów Nimble SharePower 299,00 zł Akcesoria Przeglądaj wg produktu iPhone iPad Mac Apple Watch AirPods AirTag Dom Beats Przeglądaj wg kategorii Edycja (RED) Etui i zabezpieczenia Gry Akcesoria do inteligentnego domu Słuchawki i głośniki Ładowarki i przejściówki Zdrowie i kondycja Tworzenie treści Dyski twarde i pamięci Akcesoria biurowe Klawiatury i myszy Oprogramowanie Odkryj więcej akcesoriów Wyprawka na studia Nowości Stworzone przez Apple Ułatwienia dostępu Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organizacji zbiorowego zarządzania prawami autorskimi, ale nie obejmują kosztów dostawy, chyba że podano inaczej. Stawka "
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Akcesoria Lokalna nawigacja: Otwórz menu Przeglądaj wszystkie Wkładki douszne do słuchawek AirPods Pro 2 – 4 pary 59,00 zł Włóż do torby Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Zgodność z AirPods Pro 2. Informacje o produkcie Przegląd Wielopak zawierający cztery pary pasujących do AirPods Pro 2 silikonowych wkładek dousznych w różnych rozmiarach. Wybierz rozmiar idealnie dopasowany do kształtu Twoich uszu dla większej wygody i lepszej jakości dźwięku. Zawartość opakowania Zawiera cztery pary wkładek dousznych do AirPods Pro 2. Do wyboru w rozmiarze XS, S, M i L. Produkt Apple. Informacje producenta Numer części Nr UPC lub EAN: 195949871290 Zgodność Może Ci się spodobać Bezpłatny grawerunek AirPods Pro 3 1 099,00 zł Zestaw Belkin do czyszczenia AirPods 59,00 zł Wkładki douszne do słuchawek AirPods Pro 2 – 2 pary (rozmiar M) 49,00 zł Wstecz Dalej Stopka przypisy Informacje na temat napraw i serwisu naszych produktów dostępne są na stronie support.apple.com/pl-pl (Otwiera się w nowym oknie) . Informacje dotyczące bezpieczeństwa i ostrzeżeń dla tego produktu są dostępne w podręczniku użytkownika: https://support.apple.com/pl-pl/docs (otwiera się w nowym oknie) Producent: Apple Inc., One Apple Park Way, Cupertino, CA 95014, USA Podmiot odpowiedzialny w UE: Apple Distri"
   },
   {
-   "url": "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-4",
+   "url": "https://www.apple.com/pl/shop/product/mwu33zm/a/wk%C5%82adki-douszne-do-s%C5%82uchawek-airpods-pro-2-2-pary-rozmiar-m",
    "status": 200,
-   "final_url": "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-4",
-   "title": "AirPods 4 - MagSafe - Wszystkie akcesoria - Apple (PL)",
+   "final_url": "https://www.apple.com/pl/shop/product/mwu33zm/a/wk%C5%82adki-douszne-do-s%C5%82uchawek-airpods-pro-2-2-pary-rozmiar-m",
+   "title": "Wkładki douszne do słuchawek AirPods Pro 2 – 2 pary (rozmiar M) - Apple (PL)",
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL",
+    "https://www.apple.com/pl/shop/favoritesx/fetch",
+    "https://www.apple.com/pl/shop/product-recommendations?mainPart=MWU33ZM%2FA"
    ],
    "links": [],
    "tiles": [],
    "price_texts": [
-    "479,00 zł",
-    "479,00 zł",
-    "319,00 zł",
-    "319,00 zł"
+    "49,00 zł",
+    "49,00 zł",
+    "49,00 zł",
+    "49,00 zł",
+    "49,00 zł",
+    "1 099,00 zł",
+    "59,00 zł",
+    "59,00 zł"
    ],
    "items_by_source": {
-    "jsonld": 2
+    "jsonld": 1,
+    "dom-price": 1
    },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + AirPods 4 MagSafe Rodzaj akcesorium Zgodność 1 filters active Marka Kolor Materiał Tylko w Apple Skasuj Sortuj wg: Polecane Wstecz Obraz - Przenośna ładowarka Belkin BoostCharge Pro Magnetic Charging Power Bank 10K z przewodem Dalej Obraz - Przenośna ładowarka Belkin BoostCharge Pro Magnetic Charging Power Bank 10K z przewodem Przenośna ładowarka Belkin BoostCharge Pro Magnetic Charging Power Bank 10K z przewodem 479,00 zł Wstecz Obraz - Bezprzewodowa przenośna ładowarka Nimble Champ 10k Dalej Obraz - Bezprzewodowa przenośna ładowarka Nimble Champ 10k Bezprzewodowa przenośna ładowarka Nimble Champ 10k 319,00 zł Akcesoria Przeglądaj wg produktu iPhone iPad Mac Apple Watch AirPods AirTag Dom Beats Przeglądaj wg kategorii Edycja (RED) Etui i zabezpieczenia Gry Akcesoria do inteligentnego domu Słuchawki i głośniki Ładowarki i przejściówki Zdrowie i kondycja Tworzenie treści Dyski twarde i pamięci Akcesoria biurowe Klawiatury i myszy Oprogramowanie Odkryj więcej akcesoriów Wyprawka na studia Nowości Stworzone przez Apple Ułatwienia dostępu Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organizacji zbiorowego zarządzania prawami autorskimi, ale nie obejmują kosztów dostawy, chyba że podano inaczej. Stawka podatku VAT dla oprogramowania do pobrania w formie elektronicznej lub innych produktów firmy Apple sklasyfikowanych jako usługi zgodnie z przepisami UE dotyczącymi podat"
-  },
-  {
-   "url": "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-pro-2",
-   "status": 200,
-   "final_url": "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-pro-2",
-   "title": "AirPods Pro 2 - Świąteczne propozycje - Wszystkie akcesoria - Apple (PL)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "389,00 zł",
-    "389,00 zł",
-    "349,00 zł",
-    "349,00 zł",
-    "299,00 zł",
-    "299,00 zł",
-    "249,00 zł",
-    "249,00 zł",
-    "379,00 zł",
-    "379,00 zł"
-   ],
-   "items_by_source": {
-    "jsonld": 9
-   },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + AirPods Pro 2 Świąteczne propozycje Rodzaj akcesorium Zgodność 1 filters active Marka Skasuj Sortuj wg: Polecane Wstecz Obraz - Ładowarka Nimble Powerstack z funkcją akumulatora Dalej Obraz - Ładowarka Nimble Powerstack z funkcją akumulatora Nowość Ładowarka Nimble Powerstack z funkcją akumulatora 389,00 zł Tylko w Apple Przenośna ładowarka Belkin UltraCharge Pro 20K z wbudowanym przewodem 349,00 zł Wstecz Obraz - Przenośna ładowarka do akumulatorów Nimble SharePower Dalej Obraz - Przenośna ładowarka do akumulatorów Nimble SharePower Przenośna ładowarka do akumulatorów Nimble SharePower 299,00 zł Wstecz Obraz - Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką Dalej Obraz - Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką Tylko w Apple Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką 249,00 zł Wstecz Obraz - Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 Dalej Obraz - Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 379,00 zł Wstecz Obraz - Ładowarka podróżna mophie Roam 3-w-1 Dalej Obraz - Ładowarka podróżna mophie Roam 3-w-1 Ładowarka podróżna mophie Roam 3-w-1 579,00 zł Wstecz Obraz - Składana ładowarka magnetyczna Belkin UltraCharge Pro 2-w-1 Dalej Obraz - Składana ładowarka magnetyczna Belkin UltraCharge Pr"
-  },
-  {
-   "url": "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-pro-2",
-   "status": 200,
-   "final_url": "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-pro-2",
-   "title": "AirPods Pro 2 - MagSafe - Wszystkie akcesoria - Apple (PL)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "199,00 zł",
-    "199,00 zł",
-    "249,00 zł",
-    "249,00 zł",
-    "219,00 zł",
-    "219,00 zł",
-    "249,00 zł",
-    "249,00 zł",
-    "239,00 zł",
-    "239,00 zł"
-   ],
-   "items_by_source": {
-    "jsonld": 20
-   },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + AirPods Pro 2 MagSafe Rodzaj akcesorium Zgodność 1 filters active Marka Kolor Materiał Tylko w Apple Skasuj Sortuj wg: Polecane Wstecz Obraz - Ładowarka MagSafe (1 m) Dalej Obraz - Ładowarka MagSafe (1 m) Ładowarka MagSafe (1 m) 199,00 zł Wstecz Obraz - Ładowarka MagSafe (2 m) Dalej Obraz - Ładowarka MagSafe (2 m) Ładowarka MagSafe (2 m) 249,00 zł Wstecz Obraz - Ładowarka Twelve South PowerBug Qi2.2 Dalej Obraz - Ładowarka Twelve South PowerBug Qi2.2 Ładowarka Twelve South PowerBug Qi2.2 219,00 zł Wstecz Obraz - Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką Dalej Obraz - Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką Tylko w Apple Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z podstawką 249,00 zł Wstecz Obraz - Podstawka Twelve South Forté do ładowarki MagSafe Dalej Obraz - Podstawka Twelve South Forté do ładowarki MagSafe Tylko w Apple Podstawka Twelve South Forté do ładowarki MagSafe 239,00 zł Wstecz Obraz - Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 Dalej Obraz - Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 379,00 zł Wstecz Obraz - Ładowarka podróżna mophie Roam 3-w-1 Dalej Obraz - Ładowarka podróżna mophie Roam 3-w-1 Ładowarka podróżna mophie Roam 3-w-1 579,00 zł Wstecz Obraz - Składana ładowarka magne"
-  },
-  {
-   "url": "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini",
-   "status": 200,
-   "final_url": "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini",
-   "title": "HomePod mini - Świąteczne propozycje - Wszystkie akcesoria - Apple (PL)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "1 499,00 zł",
-    "1 499,00 zł",
-    "229,00 zł",
-    "229,00 zł",
-    "249,00 zł",
-    "249,00 zł"
-   ],
-   "items_by_source": {
-    "jsonld": 3
-   },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + HomePod mini Świąteczne propozycje Rodzaj akcesorium Zgodność 1 filters active Marka Skasuj Sortuj wg: Polecane Nowość Apple TV 4K 1 499,00 zł Wstecz Obraz - Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) Dalej Obraz - Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) 229,00 zł Wstecz Obraz - Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) Dalej Obraz - Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) 249,00 zł Akcesoria Przeglądaj wg produktu iPhone iPad Mac Apple Watch AirPods AirTag Dom Beats Przeglądaj wg kategorii Edycja (RED) Etui i zabezpieczenia Gry Akcesoria do inteligentnego domu Słuchawki i głośniki Ładowarki i przejściówki Zdrowie i kondycja Tworzenie treści Dyski twarde i pamięci Akcesoria biurowe Klawiatury i myszy Oprogramowanie Odkryj więcej akcesoriów Wyprawka na studia Nowości Stworzone przez Apple Ułatwienia dostępu Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organiza"
-  },
-  {
-   "url": "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini-2",
-   "status": 200,
-   "final_url": "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini-2",
-   "title": "HomePod mini 2 - Świąteczne propozycje - Wszystkie akcesoria - Apple (PL)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "1 499,00 zł",
-    "1 499,00 zł",
-    "229,00 zł",
-    "229,00 zł",
-    "249,00 zł",
-    "249,00 zł"
-   ],
-   "items_by_source": {
-    "jsonld": 3
-   },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + HomePod mini 2 Świąteczne propozycje Rodzaj akcesorium Zgodność 1 filters active Marka Skasuj Sortuj wg: Polecane Nowość Apple TV 4K 1 499,00 zł Wstecz Obraz - Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) Dalej Obraz - Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiami Bluetooth i Thread – białe i kolorowe światło (3 szt.) 229,00 zł Wstecz Obraz - Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) Dalej Obraz - Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Matter Smart Multicolor HD (5 m) 249,00 zł Akcesoria Przeglądaj wg produktu iPhone iPad Mac Apple Watch AirPods AirTag Dom Beats Przeglądaj wg kategorii Edycja (RED) Etui i zabezpieczenia Gry Akcesoria do inteligentnego domu Słuchawki i głośniki Ładowarki i przejściówki Zdrowie i kondycja Tworzenie treści Dyski twarde i pamięci Akcesoria biurowe Klawiatury i myszy Oprogramowanie Odkryj więcej akcesoriów Wyprawka na studia Nowości Stworzone przez Apple Ułatwienia dostępu Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organi"
-  },
-  {
-   "url": "https://www.apple.com/pl/shop/accessories/all/new-arrivals/homepod-mini-2",
-   "status": 200,
-   "final_url": "https://www.apple.com/pl/shop/accessories/all/new-arrivals/homepod-mini-2",
-   "title": "HomePod mini 2 - Nowości - Wszystkie akcesoria - Apple (PL)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=pl_PL",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=pl_PL"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "1 499,00 zł",
-    "1 499,00 zł"
-   ],
-   "items_by_source": {
-    "jsonld": 1
-   },
-   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + HomePod mini 2 Nowości Rodzaj akcesorium Zgodność 1 filters active Marka Kolor Tylko w Apple Skasuj Sortuj wg: Polecane Nowość Apple TV 4K 1 499,00 zł Akcesoria Przeglądaj wg produktu iPhone iPad Mac Apple Watch AirPods AirTag Dom Beats Przeglądaj wg kategorii Edycja (RED) Etui i zabezpieczenia Gry Akcesoria do inteligentnego domu Słuchawki i głośniki Ładowarki i przejściówki Zdrowie i kondycja Tworzenie treści Dyski twarde i pamięci Akcesoria biurowe Klawiatury i myszy Oprogramowanie Odkryj więcej akcesoriów Wyprawka na studia Nowości Stworzone przez Apple Ułatwienia dostępu Stopka przypisy Ceny zawierają podatek VAT (23%) oraz stosowne opłaty na rzecz organizacji zbiorowego zarządzania prawami autorskimi, ale nie obejmują kosztów dostawy, chyba że podano inaczej. Stawka podatku VAT dla oprogramowania do pobrania w formie elektronicznej lub innych produktów firmy Apple sklasyfikowanych jako usługi zgodnie z przepisami UE dotyczącymi podatku VAT wynosi 23%, ponieważ podatek VAT jest naliczany w kraju lub regionie, w którym firma Apple Distribution International Ltd. dostarcza takie produkty, czyli w Irlandii. Apple Wszystkie akcesoria Nowości Kupuj i poznawaj Sklep Mac iPad iPhone Watch AirPods TV i Dom AirTag Akcesoria Karty upominkowe Portfel Apple Apple Pay Konto Zarządzaj swoim kontem Apple Konto w Apple Store iCloud.com Rozrywka Apple One Apple TV Apple Music Apple Arcade App Store Apple St"
+   "text_sample": "Apple Sklep Mac iPad iPhone Watch AirPods Dom Rozrywka Akcesoria Wsparcie 0 + Akcesoria Lokalna nawigacja: Otwórz menu Przeglądaj wszystkie Wkładki douszne do słuchawek AirPods Pro 2 – 2 pary (rozmiar M) 49,00 zł Rozmiar XS S M L Włóż do torby Potrzebujesz więcej czasu? Zachowaj wszystkie wybory, zapisując to urządzenie w Zapisanych produktach tak, by wrócić do zakupów w dogodnej chwili. Zapisz na później Zgodność z AirPods Pro (2. generacji). Informacje o produkcie Przegląd Zamienne wkładki douszne pasujące tylko do słuchawek AirPods Pro 2. Zawartość opakowania Dwie pary wkładek dousznych do słuchawek AirPods Pro 2. Do wyboru w rozmiarze XS, S, M i L. Produkt Apple. Informacje producenta Numer części Nr UPC lub EAN: 195949506260 Zgodność Może Ci się spodobać Bezpłatny grawerunek AirPods Pro 3 1 099,00 zł Zestaw Belkin do czyszczenia AirPods 59,00 zł Wkładki douszne do słuchawek AirPods Pro 2 – 4 pary 59,00 zł Wstecz Dalej Stopka przypisy Informacje na temat napraw i serwisu naszych produktów dostępne są na stronie support.apple.com/pl-pl (Otwiera się w nowym oknie) . Informacje dotyczące bezpieczeństwa i ostrzeżeń dla tego produktu są dostępne w podręczniku użytkownika: https://support.apple.com/pl-pl/docs (otwiera się w nowym oknie) Producent: Apple Inc., One Apple Park Way, Cupertino, CA 95014, USA Podmiot odpowiedzialny w UE: Apple Distribution International Limited, Hollyhill Industrial Estate, Hollyhill, Cork, Irlandia apple.com (otwiera się w nowym oknie) "
   }
  ],
  "watchlist": {
@@ -1037,7 +919,6 @@
    "https://www.apple.com/be-fr/shop/sitemaps/buy.xml",
    "https://www.apple.com/be-fr/shop/sitemaps/campaign.xml",
    "https://www.apple.com/be-fr/shop/sitemaps/category.xml",
-   "https://www.apple.com/be-fr/shop/sitemaps/filtercategory.xml",
    "https://www.apple.com/be-fr/shop/sitemaps/grid.xml",
    "https://www.apple.com/be-fr/shop/sitemaps/help.xml",
    "https://www.apple.com/be-fr/shop/sitemaps/home.xml",
@@ -1051,18 +932,19 @@
    "https://www.apple.com/be-nl/shop/sitemaps/buy.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/campaign.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/category.xml",
-   "https://www.apple.com/be-nl/shop/sitemaps/filtercategory.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/grid.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/help.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/home.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/product.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/refurbished.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/segment.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/splitter.xml",
+   "https://www.apple.com/be-nl/shop/sitemaps/watchpdp.xml",
    "https://www.apple.com/pl/shop/sitemap-index.xml",
    "https://www.apple.com/pl/shop/sitemaps/browse.xml",
    "https://www.apple.com/pl/shop/sitemaps/buy.xml",
    "https://www.apple.com/pl/shop/sitemaps/campaign.xml",
    "https://www.apple.com/pl/shop/sitemaps/category.xml",
-   "https://www.apple.com/pl/shop/sitemaps/filtercategory.xml",
    "https://www.apple.com/pl/shop/sitemaps/grid.xml",
    "https://www.apple.com/pl/shop/sitemaps/help.xml",
    "https://www.apple.com/pl/shop/sitemaps/home.xml",
@@ -1073,15 +955,10 @@
    "https://www.apple.com/pl/shop/sitemaps/watchpdp.xml",
    "https://www.apple.com/shop/sitemap.xml"
   ],
-  "sitemap_urls": 10088,
+  "sitemap_urls": 4717,
   "visit": [
-   "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-4",
-   "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-4",
-   "https://www.apple.com/pl/shop/accessories/all/gifts/airpods-pro-2",
-   "https://www.apple.com/pl/shop/accessories/all/magsafe/airpods-pro-2",
-   "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini",
-   "https://www.apple.com/pl/shop/accessories/all/gifts/homepod-mini-2",
-   "https://www.apple.com/pl/shop/accessories/all/new-arrivals/homepod-mini-2"
+   "https://www.apple.com/pl/shop/product/mc4v4zm/a/wk%C5%82adki-douszne-do-s%C5%82uchawek-airpods-pro-2-4-pary",
+   "https://www.apple.com/pl/shop/product/mwu33zm/a/wk%C5%82adki-douszne-do-s%C5%82uchawek-airpods-pro-2-2-pary-rozmiar-m"
   ]
  },
  "raw_names": [
@@ -1137,45 +1014,30 @@
   "Apple | 8999.0 | apple-bootstrap",
   "Apple | 9499.0 | apple-bootstrap",
   "Apple | 9999.0 | apple-bootstrap",
-  "Apple TV 4K | 1499.0 | jsonld",
   "Beats Flex — bezprzewodowe słuchawki douszne zapewniające komfort użyt | 399.0 | jsonld",
   "Beats Studio Buds + prawdziwie bezprzewodowe słuchawki douszne z reduk | 949.0 | jsonld",
   "Beats Pill — bezprzewodowy głośnik Bluetooth® — szampański | 749.0 | jsonld",
   "Beats Solo 4 — bezprzewodowe słuchawki nauszne — skalny błękit | 999.0 | jsonld",
   "Beats Solo Buds — prawdziwie bezprzewodowe słuchawki douszne — przezro | 429.0 | jsonld",
-  "Bezprzewodowa przenośna ładowarka Nimble Champ 10k | 319.0 | jsonld",
   "EarPods (USB‑C) | 99.0 | jsonld",
   "EarPods (złącze Lightning) | 99.0 | jsonld",
   "Etui Tech21 EvoClear na AirPods 5 – przezroczyste | 149.0 | jsonld",
   "Etui Tech21 EvoClear do AirPods Max | 199.0 | jsonld",
-  "Inteligentna żarówka LED Nanoleaf Essentials Matter E27 z technologiam | 229.0 | jsonld",
-  "Magnetyczna podkładka ładująca 2 w 1 Belkin BoostCharge Pro w wersji p | 579.0 | jsonld",
-  "Magnetyczna podstawka ładująca Belkin BoostCharge Pro 3‑w‑1 | 599.0 | jsonld",
-  "Magnetyczna stacja dokująca Belkin UltraCharge Pro 3-w-1 | 579.0 | jsonld",
-  "Podstawka Twelve South Forté do ładowarki MagSafe | 239.0 | jsonld",
-  "Podstawka do ładowania bezprzewodowego mophie 3-w-1 | 579.0 | jsonld",
-  "Podstawka do ładowania bezprzewodowego mophie 4-w-1 | 699.0 | jsonld",
   "Poduszki do AirPods Max – północ | 349.0 | jsonld",
   "Powerbeats Fit – bezprzewodowe douszne słuchawki sportowe – turboróżow | 999.0 | jsonld",
   "Powerbeats Pro 2 — bezkompromisowe słuchawki douszne — elektryzujący p | 1349.0 | jsonld",
-  "Przenośna ładowarka Belkin BoostCharge Slim Magnetic Power Bank 5K z p | 249.0 | jsonld",
-  "Przenośna ładowarka Belkin BoostCharge Pro Magnetic Charging Power Ban | 479.0 | jsonld",
-  "Przenośna ładowarka Belkin UltraCharge Pro 20K z wbudowanym przewodem | 349.0 | jsonld",
-  "Przenośna ładowarka do akumulatorów Nimble SharePower | 299.0 | jsonld",
-  "Składana ładowarka magnetyczna Belkin BoostCharge 2-w-1 | 329.0 | jsonld",
-  "Składana ładowarka magnetyczna Belkin UltraCharge Pro 2-w-1 | 599.0 | jsonld",
   "Smycz Tech21 Lanyard (2 szt.) | 99.0 | jsonld",
-  "Stacja dokująca do ładowania bezprzewodowego Belkin BOOST↑CHARGE™ PRO  | 529.0 | jsonld",
-  "Stacja do ładowania bezprzewodowego Twelve South HiRise 3 Deluxe 3-w-1 | 779.0 | jsonld",
   "Słuchawki AirPods Pro 3 z paskiem na nadgarstek (RED) | 1199.0 | jsonld",
   "Słuchawki bezprzewodowe Beats Studio Pro — ciemnobrązowy | 1299.0 | jsonld",
   "Słuchawki wokółuszne Beats 360 – biały obłok z poduszkami Performance  | 1499.0 | jsonld",
-  "Wielokolorowa inteligentna taśma oświetleniowa Nanoleaf Essentials Mat | 249.0 | jsonld",
   "Wkładki douszne do AirPods Pro 3 – 2 komplety (L) | 49.0 | jsonld",
   "Wkładki douszne do AirPods Pro 3 – 2 komplety (M) | 49.0 | jsonld",
   "Wkładki douszne do AirPods Pro 3 – 2 komplety (XXS) | 49.0 | jsonld",
+  "Wkładki douszne do słuchawek AirPods Pro 2 – 2 pary (rozmiar M) | 49.0 | dom-price",
+  "Wkładki douszne do słuchawek AirPods Pro 2 – 4 pary | 59.0 | dom-price",
   "Wkładki douszne do słuchawek AirPods Pro 2 – 4 pary | 59.0 | jsonld",
   "Wkładki douszne do słuchawek AirPods Pro 3 – 5 par | 69.0 | jsonld",
+  "Wkładki douszne do słuchawek AirPods Pro 2 – 2 pary (rozmiar M) | 49.0 | jsonld",
   "Zestaw Belkin do czyszczenia AirPods | 59.0 | jsonld",
   "Zestaw poduszek do słuchawek Beats 360 – poduszki Performance Knit do  | 249.0 | jsonld",
   "Zestaw poduszek do słuchawek Beats 360 – poduszki UltraPlush do nauszn | 249.0 | jsonld",
@@ -1374,14 +1236,6 @@
   "iPhone’a Duo | 10999.0 | dom-tile",
   "iPhone’a Duo | 12999.0 | dom-tile",
   "iPhone’a Duo | 15999.0 | dom-tile",
-  "iPhone’a Duo | 9999.0 | dom-tile",
-  "Ładowarka Anker Cube 3‑w‑1 z Qi2 – biała | 449.0 | jsonld",
-  "Ładowarka MagSafe (1 m) | 199.0 | jsonld",
-  "Ładowarka MagSafe (2 m) | 249.0 | jsonld",
-  "Ładowarka Nimble Powerstack z funkcją akumulatora | 389.0 | jsonld",
-  "Ładowarka Twelve South PowerBug Qi2.2 | 219.0 | jsonld",
-  "Ładowarka bezprzewodowa Nimble Podium 3-w-1 | 539.0 | jsonld",
-  "Ładowarka podróżna Twelve South ButterFly SE 2-w-1 z USB‑C Qi 2.2 | 379.0 | jsonld",
-  "Ładowarka podróżna mophie Roam 3-w-1 | 579.0 | jsonld"
+  "iPhone’a Duo | 9999.0 | dom-tile"
  ]
 }
