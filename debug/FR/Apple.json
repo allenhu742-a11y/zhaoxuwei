@@ -8,11 +8,11 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone",
    "title": "Acheter un iPhone - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
-    "https://www.apple.com/shop/shld/work/v3/q?jr=30",
-    "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true"
+    "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true",
+    "https://www.apple.com/shop/shld/work/v3/q?jr=30"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-duo",
@@ -36,23 +36,23 @@
     "TVA et frais inclus : env. 162,00 € Note de bas de page ◊◊"
    ],
    "items_by_source": {},
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez un iPhone à 0 % TAEG sur une durée maximale de 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊. En savoir plus Acheter un iPhone Contacter nos Spécialistes (s’ouvre dans une nouvelle fenêtre) Trouver un Apple Store (s’ouvre dans une nouvelle fenêtre) Tous les modèles La sélection iPhone Économisez Exclusivement chez Apple Configuration et Assistance L’expérience iPhone Tous les modèles sont là. Faites votre choix. NOUVEAU iPhone Duo - NOUVEAU Découvrir - iPhone Duo À partir de 2 339 € ou 97,46 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone Duo NOUVEAU iPhone 18 Pro et iPhone 18 Pro Max - NOUVEAU Découvrir - iPhone 18 Pro et iPhone 18 Pro Max À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone 18 Pro et iPhone 18 Pro Max iPhone Air Découvrir - iPhone Air À partir de 1 329 € ou 55,38 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone Air iPhone 17 Découvrir - iPhone 17 À partir de 1 119 € ou 46,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone 17 iPhone 17e Découvrir - iPhone 17e À partir de 869 € ou 36,21 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone 17e iPhone 16 Découvrir - iPhone 16 À ",
+   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Commandez avant le 22/12 pour la livraison gratuite des articles en stock avant le 24/12. Validez votre commande pour connaître les options et les dates. Achetez un iPhone à 0 % TAEG sur une durée maximale de 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊. En savoir plus Commandez avant le 22/12 pour la livraison gratuite des articles en stock avant le 24/12. Validez votre commande pour connaître les options et les dates. Précédent Suivant Acheter un iPhone Contacter nos Spécialistes (s’ouvre dans une nouvelle fenêtre) Trouver un Apple Store (s’ouvre dans une nouvelle fenêtre) Tous les modèles La sélection iPhone Économisez Exclusivement chez Apple Configuration et Assistance L’expérience iPhone Tous les modèles sont là. Faites votre choix. NOUVEAU iPhone Duo - NOUVEAU Découvrir - iPhone Duo À partir de 2 339 € ou 97,46 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone Duo NOUVEAU iPhone 18 Pro et iPhone 18 Pro Max - NOUVEAU Découvrir - iPhone 18 Pro et iPhone 18 Pro Max À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone 18 Pro et iPhone 18 Pro Max iPhone Air Découvrir - iPhone Air À partir de 1 329 € ou 55,38 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPhone Air iPhone 17 Découvrir",
    "json_samples": [
+    {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+     "body": "{\"id\": \"ravyveJ7Q6Ock3xdv4Mv1w\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+    },
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
-    },
-    {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-     "body": "{\"id\": \"_omiRDzSQyyGmcYXTt9aBQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/fr/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
      "body": "{\"items\": 0, \"ttl\": 180, \"api\": {\"flyout\": \"/%5Bstorefront%5D/shop/bag/flyout\", \"addToBag\": \"/%5Bstorefront%5D/shop/bag/add?product=%5Bpart%5D\"}}"
     },
     {
-     "url": "https://www.apple.com/shop/shld/work/v3/q?jr=30",
-     "body": "{\"algorithm\": \"SHA-384\", \"salt\": \"eeb35d01b0bcd764265bc1e58375e596f6536032f5eacbc0e577a473a796b76ac35b6123fc388c559a47ea768626b8eb\", \"challenge_version\": 3, \"t\": 1797312015.57, \"signature\": \"0ce1fec217256a34184222a1223df9c1cab5072d137e30f8433b636e7652d105\", \"X\": \"fa139b8ae53b355b4f58e1f02158cbbb85f570792c57e73f99233fb938df2db7\", \"challenge\": \"f7559adc36eba315cdcefa7f740a3d4cc59e4e53880899518ce7daf9c44fbc5369dbb1adecf782c385366ea0980988a3\", \"timeout\": 3000}"
+     "url": "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true",
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"iPhone Duo\", \"tabDescriptionLabel\": \"Taille d’affichage\", \"enableDarkTheme\": false, \"familyTypes\": [{\"basePart\": \"MK2D4\", \"productLink\": {\"link\": {\"omnitureData\": {\"slotName\": \"digitalMat-1\", \"linkText\": \"iPhone Duo Main\", \"partNumber\": \"IPHONEDUO_MAIN\"}, \"dataVar\": {}, \"text\": \"iPhone Duo\", \"url\": \"https://www.apple.com/fr/shop/buy-iphone/iphone-duo\"}}, \"complianceModel\": {\"energyLabel\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/a3720-energy-label?wid=520&hei=1040&fmt=png-alpha&.v=aFBmMkx1WE9FU2hrQVNHRGdoRGI3MitOSFJGVENabzZhcUdLNmtnLzlsaDdERlVmc0RydW5JVTQxeGZrVkg3ZnErUGYycVlzSENJYTBlNEMwYWoySW4wNHhvUHQxNHZ4MERLMWI4MmVvbTQ\", \"type\": \"image/png\"}], \"width\": \"260\", \"height\": \"520\", \"attrs\": \"\", \"imageName\": \"a3720-energy-label\", \"originalImageName\": \"a3720-energy-label\", \"alt\": \"\", \"noImage\": false, \"deferSrc\": false, \"singleElementSources\": true, \"scaleFactor\": \"2X\"}, \"accessibilityText\": \"Étiquette énergétique de l’UE\"}, \"energyRating\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/a3720-energy-rating?wid=64&hei=34&fmt=png-alpha&.v=VWVUS3NoVmthWFVwbHZkeEUvTGVPcHdLMk5lQzQwVExKL1NqZEI1T000Q3JaL2ROTnRZcUdteU9LdWJLTTdWT09ZdFc0VlVHZmdGYXZKRXZXMVhFUm41cU1XNzliRmYrYjhjMnhmd2RlR2M\", \"type\": \"image/png\"}], \"width\": \"32\", \"height\": \"17\", \"attrs\": \"\", \"imageName\": \"a3720-energy-rating\", \"originalImageName\": \"a3720-energy-rating\", \"alt\": \"\", \"noImage\": false, \"deferSrc\": false, \"singleElementSources\": true, \"scaleFactor\": \"2X\"}, \"accessibilityText\": \"En savoir plus\"}, \"productInformationSheet\": {\"text\": \"Voir la fiche d’informations produit complète (PDF)\", \"url\": \"https://regulatoryinfo.apple.com/cwt/api/ext/file?fileId=energyLabels/A3720_V1/A3720/A3720_PIS_LotX_FR_French.pdf\", \"title\": \"Fiche d’informations produit PDF, iPhone Duo\"}, \"overlayHeader\": \"iPhone Duo Informations énergétiques\", \"productName\": \"iPhone Duo\"}, \"primaryButton\": \"Acheter\", \"productImages\": {\"items\": [{\"index\": 0, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-digitalmat-gallery-1-202609?wid=728&hei=666&fmt=p-jpg&qlt=95&.v=M3NBNHJUYm1WZk0wSUFyTWVpZlREbTYrc3EwZ1VoVGgyY0J1bS9COCtualgwdmw0U1pnMm50SkNrM3p5b1FjVVFuOTJXc2JVdks4czlZWHJTOHkzNk1GVzRVVUpjS0JNWFhFWllRR0pDZ045Uk90V3NROUtkQ3lodG52czlhQVM\", \"type\": \"image/jpeg\"}], \"width\": \"364\", \"height\":"
     }
    ]
   },
@@ -62,9 +62,8 @@
    "final_url": "https://www.apple.com/fr/shop/buy-ipad",
    "title": "Acheter un iPad - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/shop/shld/work/v3/q?jr=30",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
     "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_ipad/digitalmat&fae=true"
    ],
    "links": [
@@ -87,23 +86,19 @@
     "79,95 €"
    ],
    "items_by_source": {},
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez un iPad à 4,79 % TAEG sur une durée maximale de 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊. En savoir plus Acheter un iPad Contacter nos Spécialistes (s’ouvre dans une nouvelle fenêtre) Trouver un Apple Store (s’ouvre dans une nouvelle fenêtre) Tous les modèles La sélection iPad Économisez Exclusivement chez Apple Configuration et Assistance L’expérience iPad Programmes spéciaux Précédent - local navigation link Tous les modèles sont là. Faites votre choix. iPad Pro Découvrir - iPad Pro À partir de 1 319 € ou 57,74 €/mois par mois pour 24 mois à 4,79 % taux débiteur Note de bas de page ◊ Acheter - iPad Pro iPad Air Découvrir - iPad Air À partir de 819 € ou 68,25 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPad Air iPad Découvrir - iPad À partir de 509 € ou 42,42 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPad NOUVEAU iPad mini - NOUVEAU Découvrir - iPad mini À partir de 759 € ou 63,25 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPad mini COMPARER TOUS LES MODÈLES Quel iPad vous faut‑il ? - (s’ouvre dans une nouvelle fenêtre) Découvrez tous les accessoires pour iPad. Précédent - Tous les modèles Suivant - Tous les modèles Sélection iPad. Tout pour plaire. ACCESSOIRES POUR LES FÊTES L’union",
+   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Commandez avant le 22/12 pour la livraison gratuite des articles en stock avant le 24/12. Validez votre commande pour connaître les options et les dates. Achetez un iPad à 4,79 % TAEG sur une durée maximale de 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊. En savoir plus Commandez avant le 22/12 pour la livraison gratuite des articles en stock avant le 24/12. Validez votre commande pour connaître les options et les dates. Précédent Suivant Acheter un iPad Contacter nos Spécialistes (s’ouvre dans une nouvelle fenêtre) Trouver un Apple Store (s’ouvre dans une nouvelle fenêtre) Tous les modèles La sélection iPad Économisez Exclusivement chez Apple Configuration et Assistance L’expérience iPad Programmes spéciaux Précédent - local navigation link Tous les modèles sont là. Faites votre choix. iPad Pro Découvrir - iPad Pro À partir de 1 319 € ou 57,74 €/mois par mois pour 24 mois à 4,79 % taux débiteur Note de bas de page ◊ Acheter - iPad Pro iPad Air Découvrir - iPad Air À partir de 819 € ou 68,25 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPad Air iPad Découvrir - iPad À partir de 509 € ou 42,42 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - iPad NOUVEAU iPad mini - NOUVEAU Découvrir - iPad mini À partir de 759 € ou 63,25 €/mois par mois pour 12",
    "json_samples": [
-    {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-     "body": "{\"id\": \"_omiRDzSQyyGmcYXTt9aBQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
-    },
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
     },
     {
-     "url": "https://www.apple.com/shop/shld/work/v3/q?jr=30",
-     "body": "{\"algorithm\": \"SHA-384\", \"salt\": \"4301c32f0f9f32d2e4e9ffb078a94a282a5c35417734241eed36e0c38f1ad759e6ad25c6cc20822fa7d3a0766962a28d\", \"challenge_version\": 3, \"t\": 1797312024.313, \"signature\": \"68be8dcde8f12835527ed4d205e525d01414a858a17c92de0c5fa61005797de6\", \"X\": \"30abd18a17e32188aa28500b35f50cc16de048e73664757ec4961cb4a689dd90\", \"challenge\": \"3548c83a05e902549aef957821577f5d6327b239141d735b97378067f41256d2a4a3664c8876ef97a7bc066806c9c05d\", \"timeout\": 3000}"
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+     "body": "{\"id\": \"7AbYuvYbRNeuSHi4PuYdZg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_ipad/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"iPad Pro\", \"tabDescriptionLabel\": \"Taille d’affichage\", \"enableDarkTheme\": false, \"familyTypes\": [{\"colorGallery\": {\"galleryTitle\": \"Couleurs disponibles :\", \"gallery\": {\"size\": 2, \"items\": [{\"index\": 1, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-11-select-wifi-spaceblack-202405_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=cU5SNnZmTmg3VlFoaGg3dW5WUnQvOHpCNlo3Y2trYUx2VGtnRmoxbk1mQ2x3ZWY0OW00WVZYQ1NsNTlSc3FSeWlFN3lUb0NWUXZTcExoS1A0cEp2eFV1RGVGY05iMGVCVXhlTE1BQUZjMDJxMkZKNFpWZ1FTbDRJN3duS1U5a2Q\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Noir sidéral\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"ipad-pro-11-select-wifi-spaceblack-202405_SW_COLOR\", \"originalImageName\": \"ipad-pro-11-select-wifi-spaceblack-202405_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MDWK4TY/A\"}, \"colorText\": \"Noir sidéral\"}}, {\"index\": 2, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-11-select-wifi-silver-202405_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=cU5SNnZmTmg3VlFoaGg3dW5WUnQvMkxGdWdkb2NmaG1yVzIvWDFuNS82L0tJdFV5Ni9ZTlFvQjRwaDNYVkZXY1M1aVZHQ0o5QmVGWm9LcW9jdEFqSThlcC9qYU9xUXZmS1NmbGxtTVBCNVBqYkRoMGpMVjFLSWx5TG5McHJOeXg\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Argent\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"ipad-pro-11-select-wifi-silver-202405_SW_COLOR\", \"originalImageName\": \"ipad-pro-11-select-wifi-silver-202405_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MDWL4TY/A\"}, \"colorText\": \"Argent\"}}]}}, \"productPrice\": {\"priceData\": {\"fullPrice\": {\"priceString\": \"À partir de <span class=\\\"nowrap\\\">1 319 €</span>\", \"raw\": {\"price\": \"1319.00\"}}, \"monthlyPrice\": {\"priceString\": \" ou <span><span class=\\\"nowrap\\\">57,74 €<span aria-hidden=\\\"true\\\">/mois </span><span class=\\\"visuallyhidden\\\">par mois</span></span>\\n<span class=\\\"as-price-acinstallmentmonths nowrap\\\">pour 24 mois</span> <span class=\\\"nowrap\\\">à 4,79 %</span> taux débiteur<span class=\\\"as-price-acinstallmentterms-footnotes\\\"><as-footnote data-id=\\\"6f4ecf5aa7ceba6cee65f07185b66644\\\" data-assigned=\\\"false\\\"><sup data-autom=\\\"footnote-sub\\\" class=\\\"as-footnote\\\"><span class=\\\"visuallyhidden\\\">&nbsp;Note de bas de page&nbsp;</span></sup></as-footnote></span>\"}, \""
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"iPad Pro\", \"tabDescriptionLabel\": \"Taille d’affichage\", \"enableDarkTheme\": false, \"familyTypes\": [{\"basePart\": \"MDWK4\", \"productLink\": {\"link\": {\"omnitureData\": {\"slotName\": \"digitalMat-1\", \"linkText\": \"11-inch iPad Pro (2025)\", \"partNumber\": \"IPADPRO_11_2025\"}, \"dataVar\": {}, \"text\": \"iPad Pro 11 pouces\", \"url\": \"/fr/shop/buy-ipad/ipad-pro\"}}, \"footer\": \"<ol>\\n    <li>Apple Intelligence est disponible en version bêta. La disponibilité des fonctionnalités peut varier en fonction des régions et des langues. Pour connaître la disponibilité des fonctionnalités et des langues et la configuration requise, veuillez consulter la page <a href=\\\"https://support.apple.com/fr-fr/121115\\\" target=\\\"_blank\\\">support.apple.com/121115<span class=\\\"a11y\\\"> (s’ouvre dans une nouvelle fenêtre)</span></a>.</li>\\n    <li>Les écrans ont des angles arrondis. Lorsqu’on les mesure en diagonale comme des rectangles, l’iPad Pro 13 pouces fait 13 pouces et l’iPad Pro 11 pouces fait 11,1 pouces. La zone d’affichage réelle est moindre.</li>\\n    \\n    <li>Accessoires vendus séparément et sous réserve de disponibilité.</li>\\n</ol>\\n<p>Rendez-vous sur copieprivee.culture.gouv.fr afin d'accéder à une note d’information sur la rémunération pour copie privée et le remboursement pour usage professionnel. Apple ne partage pas forcément les opinions qui y sont exprimées. <br /><br />\\n\\n<strong>iPad Pro</strong><br />\\niPad Pro 11 pouces Wi‑Fi (2ᵉ génération) : DAS tronc : 0,96 W/kg ; DAS membre : 0,96 W/kg<br />\\niPad Pro 11 pouces Wi‑Fi + Cellular (2ᵉ génération) : DAS tronc : 0,99 W/kg ; DAS membre : 0,99 W/kg<br />\\niPad Pro 11 pouces Wi‑Fi (3ᵉ génération) : DAS tronc : 0,51 W/kg ; DAS membre : 0,51 W/kg<br />\\niPad Pro 11 pouces Wi‑Fi + Cellular (3ᵉ génération) : DAS tronc : 0,99 W/kg ; DAS membre : 0,99 W/kg<br />\\niPad Pro 12,9 pouces Wi‑Fi (3ᵉ génération) : DAS tronc : 0,97 W/kg ; DAS membre : 0,97 W/kg<br />\\niPad Pro 12,9 pouces Wi‑Fi + Cellular (3ᵉ génération) : DAS tronc : 0,99 W/kg ; DAS membre : 0,99 W/kg<br />\\niPad Pro 12,9 pouces Wi‑Fi (4ᵉ génération) : DAS tronc : 0,85 W/kg ; DAS membre : 0,85 W/kg<br />\\niPad Pro 12,9 pouces Wi‑Fi + Cellular (4ᵉ génération) : DAS tronc : 0,99 W/kg ; DAS membre : 0,99 W/kg<br />\\niPad Pro 12,9 pouces Wi‑Fi (5ᵉ génération) : DAS tronc : 0,36 W/kg ; DAS membre : 0,36 W/kg<br />\\niPad Pro 12,9 pouces Wi‑Fi + Cellular (5ᵉ génération) : DAS tronc : 0,99 W/kg ; DAS mem"
     }
    ]
   },
@@ -113,8 +108,8 @@
    "final_url": "https://www.apple.com/fr/shop/buy-watch",
    "title": "Acheter l’Apple Watch - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true"
    ],
    "links": [
@@ -136,19 +131,19 @@
     "45,00 €"
    ],
    "items_by_source": {},
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez une Apple Watch à 0 % TAEG sur une durée maximale de 12 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊. En savoir plus Acheter une Apple Watch Contacter nos Spécialistes (s’ouvre dans une nouvelle fenêtre) Trouver un Apple Store (s’ouvre dans une nouvelle fenêtre) Tous les modèles Apple Watch Économisez Exclusivement chez Apple Recharge de l’Apple Watch : les indispensables L’expérience Apple Watch Configuration et Assistance Précédent - local navigation link Tous les modèles sont là. Faites votre choix. NOUVEAU Apple Watch Series 12 - NOUVEAU Découvrir - Apple Watch Series 12 + À partir de 449 € ou 37,42 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - Apple Watch Series 12 NOUVEAU Apple Watch Series 12 avec Bracelet Sport (RED) - NOUVEAU Découvrir - Apple Watch Series 12 avec Bracelet Sport (RED) + À partir de 799 € ou 66,58 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - Apple Watch Series 12 avec Bracelet Sport (RED) NOUVEAU Apple Watch Ultra 4 - NOUVEAU Découvrir - Apple Watch Ultra 4 À partir de 899 € ou 74,92 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - Apple Watch Ultra 4 Apple Watch SE 3 Découvrir - Apple Watch SE 3 À partir de 269 € ou 22,42 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de p",
+   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Commandez avant le 22/12 pour la livraison gratuite des articles en stock avant le 24/12. Validez votre commande pour connaître les options et les dates. Achetez une Apple Watch à 0 % TAEG sur une durée maximale de 12 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊. En savoir plus Commandez avant le 22/12 pour la livraison gratuite des articles en stock avant le 24/12. Validez votre commande pour connaître les options et les dates. Précédent Suivant Acheter une Apple Watch Contacter nos Spécialistes (s’ouvre dans une nouvelle fenêtre) Trouver un Apple Store (s’ouvre dans une nouvelle fenêtre) Tous les modèles Apple Watch Économisez Exclusivement chez Apple Recharge de l’Apple Watch : les indispensables L’expérience Apple Watch Configuration et Assistance Précédent - local navigation link Tous les modèles sont là. Faites votre choix. NOUVEAU Apple Watch Series 12 - NOUVEAU Découvrir - Apple Watch Series 12 + À partir de 449 € ou 37,42 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - Apple Watch Series 12 NOUVEAU Apple Watch Series 12 avec Bracelet Sport (RED) - NOUVEAU Découvrir - Apple Watch Series 12 avec Bracelet Sport (RED) + À partir de 799 € ou 66,58 €/mois par mois pour 12 mois à 0 % taux débiteur Note de bas de page ◊ Acheter - Apple Watch Series 12 avec Bracelet Sport (RED) NOUVEAU Apple W",
    "json_samples": [
+    {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+     "body": "{\"id\": \"7AbYuvYbRNeuSHi4PuYdZg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+    },
     {
      "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
     },
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-     "body": "{\"id\": \"_omiRDzSQyyGmcYXTt9aBQ\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
-    },
-    {
      "url": "https://www.apple.com/fr/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"Apple Watch Series 12\", \"enableDarkTheme\": false, \"familyTypes\": [{\"productImages\": {\"items\": [{\"index\": 0, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-s12-digitalmat-gallery-1-202609_GEO_FR?wid=728&hei=666&fmt=webp-alpha&qlt=90&.v=VDhiOElCSFVwSmNzdTJnVGVnWWM4dlRhSXFkOFhqdTgvUmc4VitXa2VzY3JjSk5Ta2dDQ0ZlZHJkQWlBOFhKTVdwS3BmOE5lS0dKc1dRREcrSXh5V1B6K2NoQ2wwWkU3MFJ2bWRXKzVvOFk4NExjc3RPVDYwUWdSWnY4Sng1aTNkc1k1T3ZvYldldVQxcU5GWVViTzVR&traceId=1\", \"type\": \"image/webp\"}, {\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-s12-digitalmat-gallery-1-202609_GEO_FR?wid=728&hei=666&fmt=png-alpha&.v=VDhiOElCSFVwSmNzdTJnVGVnWWM4dlRhSXFkOFhqdTgvUmc4VitXa2VzY3JjSk5Ta2dDQ0ZlZHJkQWlBOFhKTVdwS3BmOE5lS0dKc1dRREcrSXh5V01lcC9qYU9xUXZmS1NmbGxtTVBCNU9jNzUwekJlSzRIY0RsWlgzUGlVdkY&traceId=1\", \"type\": \"image/png\", \"last\": \"true\"}], \"width\": \"364\", \"height\": \"333\", \"attrs\": \"\", \"imageName\": \"watch-s12-digitalmat-gallery-1-202609_GEO_FR\", \"originalImageName\": \"watch-s12-digitalmat-gallery-1-202609_GEO_FR\", \"alt\": \"Apple Watch Series 12, écran affichant un cœur rouge, suivi de la fréquence cardiaque, boîtier en aluminium, bronze sombre, écran bord à bord, associée à un Bracelet Sport, olive (vert terreux)\", \"noImage\": false, \"deferSrc\": false, \"singleElementSources\": false, \"scaleFactor\": \"2X\"}, \"position\": 1, \"first\": true, \"even\": true, \"last\": false}, {\"index\": 1, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-s12-digitalmat-gallery-2-202609_GEO_FR?wid=728&hei=666&fmt=webp-alpha&qlt=90&.v=VDhiOElCSFVwSmNzdTJnVGVnWWM4dHp0bzhwRTZxYVNNMnVRTXVpMUZESXJjSk5Ta2dDQ0ZlZHJkQWlBOFhKTVdwS3BmOE5lS0dKc1dRREcrSXh5V1B6K2NoQ2wwWkU3MFJ2bWRXKzVvOFkvNVZCRmE0QlZGVHBjVFFmUGtxNXIrRWV5d081TGFMWGVwOFVsL3N2d1VB&traceId=1\", \"type\": \"image/webp\"}, {\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-s12-digitalmat-gallery-2-202609_GEO_FR?wid=728&hei=666&fmt=png-alpha&.v=VDhiOElCSFVwSmNzdTJnVGVnWWM4dHp0bzhwRTZxYVNNMnVRTXVpMUZESXJjSk5Ta2dDQ0ZlZHJkQWlBOFhKTVdwS3BmOE5lS0dKc1dRREcrSXh5V01lcC9qYU9xUXZmS1NmbGxtTVBCNU9haWxMUnNzbU5tVXNGdW9PWk1mNXM&traceId=1\", \"type\": \"image/png\", \"last\": \"true\"}], \"width\": \"364\", \"height\": \"333\", \"attrs\": \"\", \"imageName\": \"watch-s12-digitalmat-gallery-2-202609_GEO_FR\", \"originalImageName\": \"watch-s12-digitalmat-gallery-2-202609_GEO"
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"Apple Watch Series 12\", \"enableDarkTheme\": false, \"familyTypes\": [{\"productName\": \"Apple Watch Series 12\", \"colorGallery\": {\"galleryTitle\": \"Couleurs disponibles :\", \"gallery\": {\"size\": 9, \"items\": [{\"index\": 1, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-42-aluminum-darkbronze-cell-s12_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=Tmx5N2FJN2lxM3QwMWlJbWNYWU5zcVhxWG4zWHptS3BubVNzMHpQa25qcjhEOE5tOUZxUHhJeUR3bVNXSWtnQi94Y0ZNTE5FNCtPbFc2QlRLbTNaSmFkYzJyNDZucEFPaGl5YjJKbWpsa01NLy9wSDMrQzl6L1p5NjlDaFExMllmbW94YnYxc1YvNXZ4emJGL0IxNFp3\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Bronze sombre\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"watch-case-42-aluminum-darkbronze-cell-s12_SW_COLOR\", \"originalImageName\": \"watch-case-42-aluminum-darkbronze-cell-s12_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MJJG4ZR/A\"}, \"colorText\": \"Bronze sombre\"}}, {\"index\": 2, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-46-aluminum-lightgold-cell-s12_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=ZkpvU2VZQXB3RnNRVENEZS9Wb2Y3K0VUeEVkek1mVzQ2Wk1VYk4xU05BS3FMWjh5UFc1M1k1cFVuUDNmaHRFMGlFN3lUb0NWUXZTcExoS1A0cEp2eFV1RGVGY05iMGVCVXhlTE1BQUZjMDJUWXNuYTJrMTNjdG42a0xya1I3cVk\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Or clair\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"watch-case-46-aluminum-lightgold-cell-s12_SW_COLOR\", \"originalImageName\": \"watch-case-46-aluminum-lightgold-cell-s12_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MJJK4ZR/A\"}, \"colorText\": \"Or clair\"}}, {\"index\": 3, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-42-titanium-radiantgold-cell-s12_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=MWF5bnRSQ0xkL2IyaVkvcXV5Rmd4b3F4ZzFudWxqZUJVais3Q09adjY5V1p0SndPb0NBZ1JjVmZESVdHd3pEZTlsaEJPWElIOUhDNTY1c0x6M3EzWHh4RXRyTW5LclZTcFZDRnlzM3kwUWxEcG84b3JCeHpOYlRRaVorR1lhSVYvdW5uSjR2YkZNVkdPa3lzQzROY3h3\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Or brillant\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"watch-case-42-titanium-radiantgold-cell-s12_SW_COLOR\", \"originalImageName\": \"watch-case-42-titanium-radiantgold-cell-s12_SW_COLOR\""
     }
    ]
   },
@@ -158,8 +153,8 @@
    "final_url": "https://www.apple.com/fr/shop/accessories/all/headphones-speakers",
    "title": "Casques et enceintes - Tous les accessoires - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-airpods/airpods-pro-3-red",
@@ -189,8 +184,8 @@
    "final_url": "https://www.apple.com/fr/shop/buy-airpods",
    "title": "Page introuvable - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR"
    ],
    "links": [],
    "tiles": [],
@@ -199,12 +194,12 @@
    "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + La page que vous demandez est introuvable. Rechercher sur apple.com submit Ou consultez le plan du site Pied de page Notes de bas de page Apple Page introuvable S’informer et acheter Store Mac iPad iPhone Watch Vision AirPods TV & Maison AirTag Accessoires Cartes Cadeaux Apple Cartes Apple Pay Compte Gérer le compte Apple Compte Apple Store iCloud.com Divertissements Apple One Apple TV Apple Music Apple Arcade Apple Fitness+ Apple Podcasts Apple Books App Store Apple Store Trouver un Apple Store Genius Bar Today at Apple Stage d’été Apple App Apple Store Produits reconditionnés et soldés Apple Trade In Financement État de votre commande Aide à l’achat Pour les entreprises Apple et les entreprises Acheter pour votre entreprise Pour l’Éducation Apple et l’Éducation Acheter pour l’université Pour la santé Apple dans le secteur de la santé La santé sur Apple Watch Valeurs d’Apple Accessibilité Environnement Confidentialité Chaîne logistique À propos d’Apple Newsroom Direction d’Apple Travailler chez Apple Garantie Investisseurs Éthique et conformité Évènements Création d’emplois en Europe Contacter Apple Vous pouvez aussi faire vos achats dans un Apple Store ou chez un revendeur. Ou appeler le 0800 046 046. Copyright © 2026 Apple Inc. Tous droits réservés. Engagement de confidentialité Utilisation des cookies Conditions d’utilisation Ventes et remboursements Mentions légales Plan",
    "json_samples": [
     {
-     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+     "body": "{\"id\": \"7AbYuvYbRNeuSHi4PuYdZg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-     "body": "{\"id\": \"WOSdUTa1TqGIGlHB1go8sA\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
     }
    ]
   },
@@ -214,8 +209,8 @@
    "final_url": "https://www.apple.com/fr/shop/buy-homepod",
    "title": "Page introuvable - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR"
    ],
    "links": [],
    "tiles": [],
@@ -224,12 +219,12 @@
    "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + La page que vous demandez est introuvable. Rechercher sur apple.com submit Ou consultez le plan du site Pied de page Notes de bas de page Apple Page introuvable S’informer et acheter Store Mac iPad iPhone Watch Vision AirPods TV & Maison AirTag Accessoires Cartes Cadeaux Apple Cartes Apple Pay Compte Gérer le compte Apple Compte Apple Store iCloud.com Divertissements Apple One Apple TV Apple Music Apple Arcade Apple Fitness+ Apple Podcasts Apple Books App Store Apple Store Trouver un Apple Store Genius Bar Today at Apple Stage d’été Apple App Apple Store Produits reconditionnés et soldés Apple Trade In Financement État de votre commande Aide à l’achat Pour les entreprises Apple et les entreprises Acheter pour votre entreprise Pour l’Éducation Apple et l’Éducation Acheter pour l’université Pour la santé Apple dans le secteur de la santé La santé sur Apple Watch Valeurs d’Apple Accessibilité Environnement Confidentialité Chaîne logistique À propos d’Apple Newsroom Direction d’Apple Travailler chez Apple Garantie Investisseurs Éthique et conformité Évènements Création d’emplois en Europe Contacter Apple Vous pouvez aussi faire vos achats dans un Apple Store ou chez un revendeur. Ou appeler le 0800 046 046. Copyright © 2026 Apple Inc. Tous droits réservés. Engagement de confidentialité Utilisation des cookies Conditions d’utilisation Ventes et remboursements Mentions légales Plan",
    "json_samples": [
     {
-     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+     "body": "{\"id\": \"7AbYuvYbRNeuSHi4PuYdZg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-     "body": "{\"id\": \"WOSdUTa1TqGIGlHB1go8sA\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Acheter des cadeaux\", \"url\": \"https://www.apple.com/fr/shop/goto/store\"}, {\"label\": \"Trouver un magasin\", \"url\": \"https://www.apple.com/fr/retail/\"}, {\"label\": \"Apple Gift Card\", \"url\": \"https://www.apple.com/fr/shop/goto/giftcards\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/fr/apple-intelligence/\"}, {\"label\": \"Apple Trade In\", \"url\": \"https://www.apple.com/fr/shop/goto/trade_in\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"91fefabe\", \"title\": \"Liens rapides\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"4eae6786\", \"text\": \"Trouver un magasin\", \"url\": \"/fr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"81b2e503\", \"text\": \"État de votre commande\", \"url\": \"/fr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"1eb5f35d\", \"text\": \"Apple Trade In\", \"url\": \"/fr/shop/goto/trade_in\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple trade in\"}], \"ariaLabel\": \"\"}, {\"id\": \"86b3aa75\", \"text\": \"Financement\", \"url\": \"/fr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}, {\"id\": \"29a6fed4\", \"text\": \"Configuration personnalisée\", \"url\": \"/fr/shop/goto/personal_setup\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"personal setup\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"69d648e3\", \"title\": \"Acheter - Programmes spéciaux\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"67f938c4\", \"text\": \"Produits reconditionnés\", \"url\": \"/fr/shop/goto/special_deals\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"certified refurbished\"}], \"ariaLabel\": \"\"}, {\"id\": \"8bac97fc\", \"text\": \"Éducation\", \"url\": \"/fr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"ef376e9f\", \"text\": \"Entreprises\", \"url\": \"/fr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"74195cde\", \"title\": \"Acheter\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"75d2342b\", \"text\": \"Acheter des cadeaux\", \"url\": \"/fr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"bc945808\", \"text\": \"Mac\", \"url\": \"/fr/shop/goto"
     }
    ]
   },
@@ -239,10 +234,10 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone/iphone-duo",
    "title": "Acheter un iPhone Duo - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=d17fdc6ff6065053788874be698116995657a03a1e2fbd5f7ffa5e8e873bdd756c659b730a1d7e039ccceef39aca591704e394d4aa39a64ed"
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=e0ea06c67a133f20f2bfec6df79bef6b1e916519a603d6ab0be0b58ffc760f73395a9c6c9c42055a14c8706162b9441e5ed8467faec3f05be"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-duo",
@@ -291,13 +286,12 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone/iphone-18-pro",
    "title": "Acheter l’iPhone 18 Pro et l’iPhone 18 Pro Max - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/fr/shop/experience-meta",
-    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=0b05be77480a45f39a0007f85c81172c&version=2.11.8",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=1fd1275bb4c543e8bd2b181a53310460&version=2.11.8",
+    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=2&endDate=null",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=1797659940",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=233d54c96472a634f37c9d274b7a72e99fc0bd0e183ab37b299a0c430de4d4ec15f5e5ec31548bd08cadbdc3aac51e7f88800448aba6ce865",
-    "https://www.apple.com/fr/shop/favoritesx/fetch"
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/favoritesx/fetch",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=6fa40d95899185edab422df1a5a385f69e03861be911bffe6a74c213621038664d77d45cffebda8570781c6b29f14a9170ac272c992c5a2a9"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-18-pro",
@@ -341,7 +335,7 @@
     "jsonld": 2,
     "dom-price": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez un iPhone à 0 % TAEG sur 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊◊. En savoir plus iPhone 18 Pro À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Livraison gratuite Retrait en Apple Store Nouveau Acheter un iPhone 18 Pro À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Apple Intelligence Note de bas de page 4 En savoir plus, iPhone 18 Pro Payez par mensualités avec Cetelem Note de bas de page ◊◊ Image précédente de la galerie Image suivante de la galerie Modèle. Quel modèle vous faut‑il ? iPhone 18 Pro Écran de 6,3 pouces Note de bas de page 2 À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ iPhone 18 Pro Max Écran de 6,9 pouces Note de bas de page 2 À partir de 1 629 € ou 67,88 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Besoin d’aide pour choisir un modèle ? Découvrez les différences en termes de taille d’écran et d’autonomie de la batterie. Afficher plus Finition. Choisissez votre coloris préféré. Coloris Bordeaux Glacier Argent Noir Stockage. De combien d’espace avez-vous besoin ? 256 Go Note de bas de page 1 À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page "
+   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + iPhone 18 Pro À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Livraison gratuite Retrait en Apple Store Nouveau Acheter un iPhone 18 Pro À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Apple Intelligence Note de bas de page 4 En savoir plus, iPhone 18 Pro Payez par mensualités avec Cetelem Note de bas de page ◊◊ Image précédente de la galerie Image suivante de la galerie Modèle. Quel modèle vous faut‑il ? iPhone 18 Pro Écran de 6,3 pouces Note de bas de page 2 À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ iPhone 18 Pro Max Écran de 6,9 pouces Note de bas de page 2 À partir de 1 629 € ou 67,88 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Besoin d’aide pour choisir un modèle ? Découvrez les différences en termes de taille d’écran et d’autonomie de la batterie. Afficher plus Finition. Choisissez votre coloris préféré. Coloris Bordeaux Glacier Argent Noir Stockage. De combien d’espace avez-vous besoin ? 256 Go Note de bas de page 1 À partir de 1 479 € ou 61,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ 512 Go Note de bas de page 1 À partir de 1 729 € ou 72,04 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ 1 To N"
   },
   {
    "url": "https://www.apple.com/fr/shop/buy-iphone/iphone-air",
@@ -350,12 +344,12 @@
    "title": "Acheter un iPhone Air - Apple (FR)",
    "json_urls": [
     "https://www.apple.com/fr/shop/experience-meta",
-    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=0b05be77480a45f39a0007f85c81172c&version=2.11.8",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=null",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=587b99d6eeae9121677475994128b3a6e77e82fc4b0a1d90a4e740e7f638b60d2d23c83b0618f533069e7fcf9c3d8bdc1a0cb86efde7f6015",
+    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=1fd1275bb4c543e8bd2b181a53310460&version=2.11.8",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=ed56646bbf561104f49c50d1aabf6397b96182c096a489b43917b95a8b90b2dd6e91067ded656dd3d982c24a2f311475b2b47f6641e8569bf"
+    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=2&endDate=1797659940"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-air",
@@ -399,7 +393,7 @@
     "jsonld": 1,
     "dom-price": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez un iPhone à 0 % TAEG sur 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊◊. En savoir plus Acheter un iPhone Air À partir de 1 329 € ou 55,38 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Apple Intelligence Note de bas de page 4 En savoir plus, iPhone Air Payez par mensualités avec Cetelem Note de bas de page ◊◊ Image précédente de la galerie Image suivante de la galerie Finition. Choisissez votre coloris préféré. Coloris Bleu ciel Blanc nuage Noir sidéral Or clair Stockage. De combien d’espace avez-vous besoin ? 256 Go Note de bas de page 1 À partir de 1 329 € ou 55,38 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ 512 Go Note de bas de page 1 À partir de 1 579 € ou 65,79 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ 1 To Note de bas de page 1 À partir de 2 079 € ou 86,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Vous ne savez pas pour quel espace de stockage opter ? Voici des conseils pour déterminer l’espace qu’il vous faut. Afficher plus Apple Trade In.Obtenez un crédit de 30 € à 1 050 € à valoir sur l’achat de votre nouvel iPhone Note de bas de page ◊. Ajouter une reprise Répondez à quelques questions pour obtenir votre estimation. Pas de reprise Comment le processus d’échange fonctionne‑t‑i"
+   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Acheter un iPhone Air À partir de 1 329 € ou 55,38 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Apple Intelligence Note de bas de page 4 En savoir plus, iPhone Air Payez par mensualités avec Cetelem Note de bas de page ◊◊ Image précédente de la galerie Image suivante de la galerie Finition. Choisissez votre coloris préféré. Coloris Bleu ciel Blanc nuage Noir sidéral Or clair Stockage. De combien d’espace avez-vous besoin ? 256 Go Note de bas de page 1 À partir de 1 329 € ou 55,38 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ 512 Go Note de bas de page 1 À partir de 1 579 € ou 65,79 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ 1 To Note de bas de page 1 À partir de 2 079 € ou 86,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Vous ne savez pas pour quel espace de stockage opter ? Voici des conseils pour déterminer l’espace qu’il vous faut. Afficher plus Apple Trade In.Obtenez un crédit de 30 € à 1 050 € à valoir sur l’achat de votre nouvel iPhone Note de bas de page ◊. Ajouter une reprise Répondez à quelques questions pour obtenir votre estimation. Pas de reprise Comment le processus d’échange fonctionne‑t‑il ? Découvrez comment économiser sur votre achat en faisant reprendre un appareil. Ou faites recycler votre appareil gratuitement. Afficher plus C"
   },
   {
    "url": "https://www.apple.com/fr/shop/buy-iphone/iphone-17",
@@ -407,13 +401,12 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone/iphone-17",
    "title": "Acheter un iPhone 17 - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/fr/shop/experience-meta",
-    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=0b05be77480a45f39a0007f85c81172c&version=2.11.8",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=1fd1275bb4c543e8bd2b181a53310460&version=2.11.8",
+    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=2&endDate=null",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=1797659940",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=b4ff27b7be7769c1110aeed03267e7a3cf83a21a16c925c2b617e751876472eb12ae14b3a3cff230149df4d3224bccac829945362d9d75129"
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=84c38ac5928be6d4744bb9474bb7a2c2543d8ca4e6808f4af54a6ef567ffcefd85ef5eb423ef2e194f2892245c2e518f4223d84c8796ef81d"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-17",
@@ -454,7 +447,7 @@
     "jsonld": 1,
     "dom-price": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez un iPhone à 0 % TAEG sur 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊◊. En savoir plus Acheter un iPhone 17 À partir de 1 119 € ou 46,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Apple Intelligence Note de bas de page 4 En savoir plus, iPhone 17 Payez par mensualités avec Cetelem Note de bas de page ◊◊ Image précédente de la galerie Image suivante de la galerie Finition. Choisissez votre coloris préféré. Coloris Lavande Brume Blanc Sauge Noir Stockage. De combien d’espace avez-vous besoin ? 256 Go Note de bas de page 1 À partir de 1 119 € ou 46,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ 512 Go Note de bas de page 1 À partir de 1 369 € ou 57,04 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Vous ne savez pas pour quel espace de stockage opter ? Voici des conseils pour déterminer l’espace qu’il vous faut. Afficher plus Apple Trade In.Obtenez un crédit de 30 € à 1 050 € à valoir sur l’achat de votre nouvel iPhone Note de bas de page ◊. Ajouter une reprise Répondez à quelques questions pour obtenir votre estimation. Pas de reprise Comment le processus d’échange fonctionne‑t‑il ? Découvrez comment économiser sur votre achat en faisant reprendre un appareil. Ou faites recycler votre appareil gratuitement. Afficher plus Cou"
+   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Acheter un iPhone 17 À partir de 1 119 € ou 46,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Apple Intelligence Note de bas de page 4 En savoir plus, iPhone 17 Payez par mensualités avec Cetelem Note de bas de page ◊◊ Image précédente de la galerie Image suivante de la galerie Finition. Choisissez votre coloris préféré. Coloris Lavande Brume Blanc Sauge Noir Stockage. De combien d’espace avez-vous besoin ? 256 Go Note de bas de page 1 À partir de 1 119 € ou 46,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ 512 Go Note de bas de page 1 À partir de 1 369 € ou 57,04 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Vous ne savez pas pour quel espace de stockage opter ? Voici des conseils pour déterminer l’espace qu’il vous faut. Afficher plus Apple Trade In.Obtenez un crédit de 30 € à 1 050 € à valoir sur l’achat de votre nouvel iPhone Note de bas de page ◊. Ajouter une reprise Répondez à quelques questions pour obtenir votre estimation. Pas de reprise Comment le processus d’échange fonctionne‑t‑il ? Découvrez comment économiser sur votre achat en faisant reprendre un appareil. Ou faites recycler votre appareil gratuitement. Afficher plus Couverture AppleCare. Plusieurs options. Zéro souci Note de bas de page ※. AppleCare+ avec couverture en cas de perte ou de vol Couvrir ce produit "
   },
   {
    "url": "https://www.apple.com/fr/shop/buy-iphone/iphone-17e",
@@ -462,12 +455,12 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone/iphone-17e",
    "title": "Acheter l’iPhone 17e - Apple (FR)",
    "json_urls": [
-    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=0b05be77480a45f39a0007f85c81172c&version=2.11.8",
-    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=null",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=1fd1275bb4c543e8bd2b181a53310460&version=2.11.8",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=2&endDate=null",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=f60f5c018d0f6ed513bd2049f962c94120f6d5d85c6670b6ef33b0b399b0fbee9486286d08168f694df8bd6deed5f48a1f54264817091115e"
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=dc511ec0b77983b45652d46b6aba51e209a3c8a65e3b22cbc7c2781ac0449f14ba6839b780c9c49b2221abc044cbde0345c452c444297bca1"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-iphone/iphone-17e",
@@ -504,7 +497,7 @@
     "jsonld": 1,
     "dom-price": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez un iPhone à 0 % TAEG sur 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊◊. En savoir plus Acheter un iPhone 17e À partir de 869 € ou 36,21 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Apple Intelligence Note de bas de page 4 En savoir plus, iPhone 17e Payez par mensualités avec Cetelem Note de bas de page ◊◊ Image précédente de la galerie Image suivante de la galerie Finition. Choisissez votre coloris préféré. Coloris Rose pastel Blanc Noir Stockage. De combien d’espace avez-vous besoin ? 256 Go Note de bas de page 1 À partir de 869 € ou 36,21 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ 512 Go Note de bas de page 1 À partir de 1 119 € ou 46,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Vous ne savez pas pour quel espace de stockage opter ? Voici des conseils pour déterminer l’espace qu’il vous faut. Afficher plus Apple Trade In.Obtenez un crédit de 30 € à 1 050 € à valoir sur l’achat de votre nouvel iPhone Note de bas de page ◊. Ajouter une reprise Répondez à quelques questions pour obtenir votre estimation. Pas de reprise Comment le processus d’échange fonctionne‑t‑il ? Découvrez comment économiser sur votre achat en faisant reprendre un appareil. Ou faites recycler votre appareil gratuitement. Afficher plus Couverture Ap"
+   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Acheter un iPhone 17e À partir de 869 € ou 36,21 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Apple Intelligence Note de bas de page 4 En savoir plus, iPhone 17e Payez par mensualités avec Cetelem Note de bas de page ◊◊ Image précédente de la galerie Image suivante de la galerie Finition. Choisissez votre coloris préféré. Coloris Rose pastel Blanc Noir Stockage. De combien d’espace avez-vous besoin ? 256 Go Note de bas de page 1 À partir de 869 € ou 36,21 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ 512 Go Note de bas de page 1 À partir de 1 119 € ou 46,63 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Vous ne savez pas pour quel espace de stockage opter ? Voici des conseils pour déterminer l’espace qu’il vous faut. Afficher plus Apple Trade In.Obtenez un crédit de 30 € à 1 050 € à valoir sur l’achat de votre nouvel iPhone Note de bas de page ◊. Ajouter une reprise Répondez à quelques questions pour obtenir votre estimation. Pas de reprise Comment le processus d’échange fonctionne‑t‑il ? Découvrez comment économiser sur votre achat en faisant reprendre un appareil. Ou faites recycler votre appareil gratuitement. Afficher plus Couverture AppleCare. Plusieurs options. Zéro souci Note de bas de page ※. AppleCare+ avec couverture en cas de perte ou de vol Couvrir ce produit uniquement"
   },
   {
    "url": "https://www.apple.com/fr/shop/buy-iphone/iphone-16",
@@ -512,13 +505,13 @@
    "final_url": "https://www.apple.com/fr/shop/buy-iphone/iphone-16",
    "title": "Acheter un iPhone 16 - Apple (FR)",
    "json_urls": [
-    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=0b05be77480a45f39a0007f85c81172c&version=2.11.8",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://securemvt.apple.com/rest/v1/delivery?client=apple&sessionId=1fd1275bb4c543e8bd2b181a53310460&version=2.11.8",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=0&endDate=null",
+    "https://www.apple.com/fr/shop/experience-meta?activityId=683170&experienceId=2&endDate=null",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=87bda9c4c25692a3e6541700f0e85ff77a1e1e851c4e42f5e20f76af2ccdad50a47ef6ee82666927d3739891a91a9ae60cf9f95b6d187f39a",
     "https://www.apple.com/fr/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=cbb8c3d021f1c4dde24e6af9ad8441f83ff7cf3db25e9d7c2fe1d6f674680e5cc4d73edcfa7abcfcbf674599b989ea3612f888bfe24371c53",
     "https://www.apple.com/fr/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch"
    ],
    "links": [
@@ -548,7 +541,7 @@
     "jsonld": 1,
     "dom-price": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Achetez un iPhone à 0 % TAEG sur 24 mois. Et faites reprendre un appareil pour réduire vos mensualités Note de bas de page ◊◊. En savoir plus Acheter un iPhone 16 À partir de 1 019 € ou 42,46 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Apple Intelligence Note de bas de page 3 En savoir plus, iPhone 16 Payez par mensualités avec Cetelem Note de bas de page ◊◊ Image précédente de la galerie Image suivante de la galerie Finition. Choisissez votre coloris préféré. Coloris Outremer Sarcelle Blanc Rose Noir Le stockage par défaut est de 128 Go Apple Trade In.Obtenez un crédit de 30 € à 1 050 € à valoir sur l’achat de votre nouvel iPhone Note de bas de page ◊. Ajouter une reprise Répondez à quelques questions pour obtenir votre estimation. Pas de reprise Comment le processus d’échange fonctionne‑t‑il ? Découvrez comment économiser sur votre achat en faisant reprendre un appareil. Ou faites recycler votre appareil gratuitement. Afficher plus Couverture AppleCare. Plusieurs options. Zéro souci Note de bas de page ※. AppleCare+ avec couverture en cas de perte ou de vol Couvrir ce produit uniquement Réparations illimitées en cas de chute ou de renversement de liquide accidentels Couverture contre le vol et les pertes pour un maximum de 2 demandes tous les 12 mois Assistance prioritaire par les expertes et experts Apple Service de remplacement expr"
+   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Acheter un iPhone 16 À partir de 1 019 € ou 42,46 €/mois par mois pour 24 mois à 0 % taux débiteur Note de bas de page ◊◊ Apple Intelligence Note de bas de page 3 En savoir plus, iPhone 16 Payez par mensualités avec Cetelem Note de bas de page ◊◊ Image précédente de la galerie Image suivante de la galerie Finition. Choisissez votre coloris préféré. Coloris Outremer Sarcelle Blanc Rose Noir Le stockage par défaut est de 128 Go Apple Trade In.Obtenez un crédit de 30 € à 1 050 € à valoir sur l’achat de votre nouvel iPhone Note de bas de page ◊. Ajouter une reprise Répondez à quelques questions pour obtenir votre estimation. Pas de reprise Comment le processus d’échange fonctionne‑t‑il ? Découvrez comment économiser sur votre achat en faisant reprendre un appareil. Ou faites recycler votre appareil gratuitement. Afficher plus Couverture AppleCare. Plusieurs options. Zéro souci Note de bas de page ※. AppleCare+ avec couverture en cas de perte ou de vol Couvrir ce produit uniquement Réparations illimitées en cas de chute ou de renversement de liquide accidentels Couverture contre le vol et les pertes pour un maximum de 2 demandes tous les 12 mois Assistance prioritaire par les expertes et experts Apple Service de remplacement express : nous vous fournirons un appareil de remplacement pendant toute la durée des réparations Inclut la taxe sur les primes d’assurance au taux ap"
   },
   {
    "url": "https://www.apple.com/fr/shop/buy-ipad/ipad-pro",
@@ -556,10 +549,10 @@
    "final_url": "https://www.apple.com/fr/shop/buy-ipad/ipad-pro",
    "title": "Acheter l’iPad Pro - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=5a3c79b4600bd20801ceed339160c39e84ce702f469a6f879baa9f952560c313b60f0a36570f1f15945430b98a8c1bb6266bd8b210e1e1365",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=92bc6fc197b061a9bda55c815d11059b055f31af0cb5a722e0dd621148ad84b882eb6b26714c7c727543ba3dada7443d71ed7f0f5defe310c",
     "https://www.apple.com/fr/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -595,10 +588,10 @@
    "final_url": "https://www.apple.com/fr/shop/buy-ipad/ipad-air",
    "title": "Acheter un iPad Air - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=b0ad6c71be0534efc8590e9a8254cbb58289943924da6b4d25eb4e7256d80d571482a54140d390c9dfbf83bb77cb917a36c3b50c1f31059ad",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=39ece232c798cd80314b7b3b25512a86a300367ab3dda07440cb1efe74e22b6cc85a1c194f193298a2cd4c9279775fa3717d6d6413954016f",
     "https://www.apple.com/fr/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -650,10 +643,10 @@
    "final_url": "https://www.apple.com/fr/shop/buy-ipad/ipad",
    "title": "Acheter un iPad - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=9718a0aad2c9b40c7d957d619437313ee759afea1f473b4accd6407bde27b8de978baa7a58543eb325c289c622ee1729359f388b119524a75"
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=6dfed2bc9a96d5e5b45f7c0d30536f1066b9fb2240fa5f26367d6284cab014a1521894b2291af3d24edbf0ff544089f85923c50c5cfd60ba7"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-ipad/ipad",
@@ -704,10 +697,10 @@
    "final_url": "https://www.apple.com/fr/shop/buy-ipad/ipad-mini",
    "title": "Acheter un iPad mini - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=ed01387c408b28393a6c43566f0966da26b80d5c8b7de8f91031d4b83bd254c7e0b523c917ea33e26cb4e8cdfce252cd75df7a78d1f8573be",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=53d7444a29330d0f3ac8c05f4eaf12ea8771da5e6bf2631539951f338b4c06266bccb603e05c0444d68eaadd436270b03eb84bef5bc7296d9",
     "https://www.apple.com/fr/shop/engrave/json?fae=true&product=MX2D3ZM%2FA"
    ],
    "links": [
@@ -743,9 +736,9 @@
    "final_url": "https://www.apple.com/fr/shop/buy-watch/apple-watch",
    "title": "Acheter une Apple Watch Series 12 - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=dae8184c1722623b01d509cf84fccb608c6ae61c65fab3c06827bcf8a396149541c2080571a94d64c762109f84b16616248126305fc7dbba2",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=4999f940443a23b5e8e44b3ed43955a9fd4d69263f67f4a120630f063744cbbeab01590ef734e1079f207c636227bd429ff4dac2fa3afa483",
     "https://www.apple.com/fr/shop/favoritesx/fetch"
    ],
    "links": [
@@ -776,9 +769,9 @@
    "final_url": "https://www.apple.com/fr/shop/buy-watch/apple-watch-se",
    "title": "Acheter une Apple Watch SE 3 - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=e9af4aca4b0f7a67a8df79632b06ab3b140ceccbffd48cef0489e16f1706027c3702d2822b0296222763f3f404f518bc8c1ee7a16b8adce16",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=7cdd0c1f890a74e9485001aa3c3f9c3ca15622b71acc6155a422c148da8dbfe25e41fa76af7619b8d0c2dfe74a43fc487cfb5bc69222df34f",
     "https://www.apple.com/fr/shop/favoritesx/fetch"
    ],
    "links": [
@@ -809,9 +802,9 @@
    "final_url": "https://www.apple.com/fr/shop/buy-watch/apple-watch-hermes",
    "title": "Acheter une Apple Watch Hermès Series 12 - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/sba/d/init?fnode=22463fe94dafcd9db0a47b21eb1a1b99fba90ed8dd29291648a77d16da19b739e7961ebbeacf8261aeed8827778ae6a9d1d94b27dd937739a",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/sba/d/init?fnode=8c3474e00bca8d0ed08de1f13aaa33f38588c0c4b3b177e0bbb930be926eeee8340f57b24e9d3041ad54684f4d2421a0c9abfaaa61d115a21",
     "https://www.apple.com/fr/shop/favoritesx/fetch"
    ],
    "links": [
@@ -842,10 +835,11 @@
    "final_url": "https://www.apple.com/fr/shop/buy-airpods/airpods-pro-3-red",
    "title": "Acheter un modèle AirPods Pro 3 avec Dragonne (RED) - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3_red&step=select&product=ML614ZM%2FA"
+    "https://www.apple.com/fr/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3_red&step=select&product=ML614ZM%2FA",
+    "https://www.apple.com/fr/shop/fulfillment-messages?little=false&parts.0=ML614ZM/A&mts.0=regular&fts=true"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-airpods/airpods-pro-3-red"
@@ -874,11 +868,12 @@
    "final_url": "https://www.apple.com/fr/shop/buy-airpods/airpods-pro-3",
    "title": "Acheter un modèle AirPods Pro 3 - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
+    "https://www.apple.com/fr/shop/engrave/json?product=MFHP4ZM%2FA",
     "https://www.apple.com/fr/shop/updateSummary?node=home%2Fshop_airpods%2Ffamily%2Fairpods_pro_3&step=select&product=MFHP4ZM%2FA",
-    "https://www.apple.com/fr/shop/engrave/json?product=MFHP4ZM%2FA"
+    "https://www.apple.com/fr/shop/fulfillment-messages?little=false&parts.0=MFHP4ZM/A&mts.0=regular&fts=true"
    ],
    "links": [
     "https://www.apple.com/fr/shop/buy-airpods/airpods-pro-3"
@@ -903,44 +898,16 @@
    "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + AirPods Pro 3 Vue d’ensemble Caractéristiques Acheter des AirPods Pro 3 Livraison gratuite le lendemain Profitez d’Apple Fitness+ et d’Apple Music gratuitement pendant 3 mois à l’achat d’AirPods Pro 3 Note de bas de page ∆, + Retours gratuits prolongés jusqu’au 08/01 Faites-vous aider pour l’achat. Chattez dès maintenant (s’ouvre dans une nouvelle fenêtre) ou appelez le 0800 046 046. Gravure gratuite Acheter des AirPods Pro 3 Maintenant avec la meilleure Réduction active du bruit intra-auriculaire au monde Note de bas de page ¹, une toute nouvelle fonctionnalité de détection de la fréquence cardiaque Note de bas de page ² et jusqu’à 8 heures d’autonomie Note de bas de page ¹³. Personnalisation gratuite Ajouter une gravure Faites graver des emoji, des noms, des initiales et des chiffres. Vos AirPods Pro 3 seront à vous, rien qu’à vous. C’est gratuit et la livraison est tout aussi rapide. Gratuit Sans gravure Couverture AppleCare. Plusieurs options. Zéro souci‡. AppleCare+ Couvrir ce produit uniquement 1,99 €/mois par mois ou 19,99 €/an par an jusqu’à annulation Réparations illimitées en cas de chute ou de renversement de liquide accidentels Assistance prioritaire par les expertes et experts Apple Service de remplacement express : nous vous fournirons un appareil de remplacement pendant toute la durée des réparations Inclut la taxe sur les primes d’assurance au taux appli"
   },
   {
-   "url": "https://www.apple.com/fr/shop/product/mwu33zm/a/embouts-pour-airpods-pro-2-2-jeux-m",
-   "status": 200,
-   "final_url": "https://www.apple.com/fr/shop/product/mwu33zm/a/embouts-pour-airpods-pro-2-2-jeux-m",
-   "title": "Embouts pour AirPods Pro 2, 2 jeux - M - Apple (FR)",
-   "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
-    "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/product-recommendations?mainPart=MWU33ZM%2FA"
-   ],
-   "links": [],
-   "tiles": [],
-   "price_texts": [
-    "10,00 €",
-    "10,00 €",
-    "10,00 €",
-    "10,00 €",
-    "10,00 €",
-    "249,00 €",
-    "14,95 €",
-    "14,00 €"
-   ],
-   "items_by_source": {
-    "jsonld": 1,
-    "dom-price": 1
-   },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Accessoires Navigation locale menu Ouvrir Tout parcourir Embouts pour AirPods Pro 2, 2 jeux - M 10,00 € Taille XS S M L Ajouter au Panier Payer avec Apple Pay Vous avez besoin d’un temps de réflexion ? Faites une sélection de tous vos articles préférés en les enregistrant dans Votre sélection, puis revenez à tout moment et reprenez exactement là où vous en étiez. Enregistrer pour plus tard Faites-vous aider pour l’achat. Chattez dès maintenant (s’ouvre dans une nouvelle fenêtre) ou appelez le 0800 046 046. Compatibles avec les AirPods Pro (2ᵉ génération). Informations produit Présentation Embouts de remplacement, compatibles uniquement avec les AirPods Pro 2. Contenu du coffret Deux jeux d’embouts pour AirPods Pro 2. Choisissez votre taille : XS, S, M ou L. Conçus par Apple. Informations du fabricant Numéro de pièce Code UPC ou EAN : 195949506260 Compatibilité Recommandations pour vous Gravure gratuite AirPods Pro 3 249,00 € Kit de nettoyage Belkin pour AirPods 14,95 € Embouts pour AirPods Pro 2 - 4 paires 14,00 € Précédent Suivant Pied de page Notes de bas de page Pour connaître les solutions de réparation et de service après-vente pour nos produits, consultez le site support.apple.com/fr-fr (s’ouvre dans une nouvelle fenêtre) . Pour toute information technique concernant la conformité de ce produit à la législation française sur l’économie circulaire et aux aut"
-  },
-  {
    "url": "https://www.apple.com/fr/shop/product/mwu13zm/a/embouts-pour-airpods-pro-2-2-jeux-s",
    "status": 200,
    "final_url": "https://www.apple.com/fr/shop/product/mwu13zm/a/embouts-pour-airpods-pro-2-2-jeux-s",
    "title": "Embouts pour AirPods Pro 2, 2 jeux - S - Apple (FR)",
    "json_urls": [
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
     "https://www.apple.com/fr/shop/favoritesx/fetch",
-    "https://www.apple.com/fr/shop/product-recommendations?mainPart=MWU13ZM%2FA"
+    "https://www.apple.com/fr/shop/product-recommendations?mainPart=MWU13ZM%2FA",
+    "https://www.apple.com/fr/shop/fulfillment-messages?little=false&parts.0=MWU13ZM/A&mts.0=regular&fts=true"
    ],
    "links": [],
    "tiles": [],
@@ -958,7 +925,37 @@
     "jsonld": 1,
     "dom-price": 1
    },
-   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Accessoires Navigation locale menu Ouvrir Tout parcourir Embouts pour AirPods Pro 2, 2 jeux - S 10,00 € Taille XS S M L Ajouter au Panier Payer avec Apple Pay Vous avez besoin d’un temps de réflexion ? Faites une sélection de tous vos articles préférés en les enregistrant dans Votre sélection, puis revenez à tout moment et reprenez exactement là où vous en étiez. Enregistrer pour plus tard Faites-vous aider pour l’achat. Chattez dès maintenant (s’ouvre dans une nouvelle fenêtre) ou appelez le 0800 046 046. Compatibles avec les AirPods Pro (2ᵉ génération). Informations produit Présentation Embouts de remplacement, compatibles uniquement avec les AirPods Pro 2. Contenu du coffret Deux jeux d’embouts pour AirPods Pro 2. Choisissez votre taille : XS, S, M ou L. Conçus par Apple. Informations du fabricant Numéro de pièce Code UPC ou EAN : 195949506222 Compatibilité Recommandations pour vous Gravure gratuite AirPods Pro 3 249,00 € Kit de nettoyage Belkin pour AirPods 14,95 € Embouts pour AirPods Pro 2 - 4 paires 14,00 € Précédent Suivant Pied de page Notes de bas de page Pour connaître les solutions de réparation et de service après-vente pour nos produits, consultez le site support.apple.com/fr-fr (s’ouvre dans une nouvelle fenêtre) . Pour toute information technique concernant la conformité de ce produit à la législation française sur l’économie circulaire et aux aut"
+   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Accessoires Navigation locale menu Ouvrir Tout parcourir Embouts pour AirPods Pro 2, 2 jeux - S 10,00 € Taille XS S M L Livraison : En stock Livraison gratuite Afficher les dates de livraison Retrait : Vérifier la disponibilité Embouts pour AirPods Pro 2, 2 jeux - S Ajouter au Panier Payer avec Apple Pay Vous avez besoin d’un temps de réflexion ? Faites une sélection de tous vos articles préférés en les enregistrant dans Votre sélection, puis revenez à tout moment et reprenez exactement là où vous en étiez. Enregistrer pour plus tard Faites-vous aider pour l’achat. Chattez dès maintenant (s’ouvre dans une nouvelle fenêtre) ou appelez le 0800 046 046. Compatibles avec les AirPods Pro (2ᵉ génération). Informations produit Présentation Embouts de remplacement, compatibles uniquement avec les AirPods Pro 2. Contenu du coffret Deux jeux d’embouts pour AirPods Pro 2. Choisissez votre taille : XS, S, M ou L. Conçus par Apple. Informations du fabricant Numéro de pièce Code UPC ou EAN : 195949506222 Compatibilité Recommandations pour vous Gravure gratuite AirPods Pro 3 249,00 € Kit de nettoyage Belkin pour AirPods 14,95 € Embouts pour AirPods Pro 2 - 4 paires 14,00 € Précédent Suivant Pied de page Notes de bas de page Pour connaître les solutions de réparation et de service après-vente pour nos produits, consultez le site support.apple.com/fr-fr (s’ouvre dans une nouvelle fen"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/product/mwu43zm/a/embouts-pour-airpods-pro-2-2-jeux-l",
+   "status": 200,
+   "final_url": "https://www.apple.com/fr/shop/product/mwu43zm/a/embouts-pour-airpods-pro-2-2-jeux-l",
+   "title": "Embouts pour AirPods Pro 2, 2 jeux - L - Apple (FR)",
+   "json_urls": [
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=fr_FR",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=fr_FR",
+    "https://www.apple.com/fr/shop/favoritesx/fetch",
+    "https://www.apple.com/fr/shop/product-recommendations?mainPart=MWU43ZM%2FA",
+    "https://www.apple.com/fr/shop/fulfillment-messages?little=false&parts.0=MWU43ZM/A&mts.0=regular&fts=true"
+   ],
+   "links": [],
+   "tiles": [],
+   "price_texts": [
+    "10,00 €",
+    "10,00 €",
+    "10,00 €",
+    "10,00 €",
+    "10,00 €",
+    "249,00 €",
+    "14,95 €",
+    "10,00 €"
+   ],
+   "items_by_source": {
+    "jsonld": 1,
+    "dom-price": 1
+   },
+   "text_sample": "Apple Store Mac iPad iPhone Watch Vision AirPods Maison Divertissements Accessoires Assistance 0 + Accessoires Navigation locale menu Ouvrir Tout parcourir Embouts pour AirPods Pro 2, 2 jeux - L 10,00 € Taille XS S M L Livraison : En stock Livraison gratuite Afficher les dates de livraison Retrait : Vérifier la disponibilité Embouts pour AirPods Pro 2, 2 jeux - L Ajouter au Panier Payer avec Apple Pay Vous avez besoin d’un temps de réflexion ? Faites une sélection de tous vos articles préférés en les enregistrant dans Votre sélection, puis revenez à tout moment et reprenez exactement là où vous en étiez. Enregistrer pour plus tard Faites-vous aider pour l’achat. Chattez dès maintenant (s’ouvre dans une nouvelle fenêtre) ou appelez le 0800 046 046. Compatibles avec les AirPods Pro (2ᵉ génération). Informations produit Présentation Embouts de remplacement, compatibles uniquement avec les AirPods Pro 2. Contenu du coffret Deux jeux d’embouts pour AirPods Pro 2. Choisissez votre taille : XS, S, M ou L. Conçus par Apple. Informations du fabricant Numéro de pièce Code UPC ou EAN : 195949506307 Compatibilité Recommandations pour vous Gravure gratuite AirPods Pro 3 249,00 € Kit de nettoyage Belkin pour AirPods 14,95 € Embouts pour AirPods Pro 3 - 2 jeux (L) 10,00 € Précédent Suivant Pied de page Notes de bas de page Pour connaître les solutions de réparation et de service après-vente pour nos produits, consultez le site support.apple.com/fr-fr (s’ouvre dans une nouvelle f"
   }
  ],
  "watchlist": {
@@ -993,12 +990,12 @@
    "https://www.apple.com/be-nl/shop/sitemaps/home.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/product.xml",
    "https://www.apple.com/be-nl/shop/sitemaps/refurbished.xml",
-   "https://www.apple.com/be-nl/shop/sitemaps/segment.xml",
    "https://www.apple.com/fr/shop/sitemap-index.xml",
    "https://www.apple.com/fr/shop/sitemaps/browse.xml",
    "https://www.apple.com/fr/shop/sitemaps/buy.xml",
    "https://www.apple.com/fr/shop/sitemaps/campaign.xml",
    "https://www.apple.com/fr/shop/sitemaps/category.xml",
+   "https://www.apple.com/fr/shop/sitemaps/filtercategory.xml",
    "https://www.apple.com/fr/shop/sitemaps/grid.xml",
    "https://www.apple.com/fr/shop/sitemaps/help.xml",
    "https://www.apple.com/fr/shop/sitemaps/home.xml",
@@ -1009,10 +1006,10 @@
    "https://www.apple.com/fr/shop/sitemaps/watchpdp.xml",
    "https://www.apple.com/shop/sitemap.xml"
   ],
-  "sitemap_urls": 3961,
+  "sitemap_urls": 5226,
   "visit": [
-   "https://www.apple.com/fr/shop/product/mwu33zm/a/embouts-pour-airpods-pro-2-2-jeux-m",
-   "https://www.apple.com/fr/shop/product/mwu13zm/a/embouts-pour-airpods-pro-2-2-jeux-s"
+   "https://www.apple.com/fr/shop/product/mwu13zm/a/embouts-pour-airpods-pro-2-2-jeux-s",
+   "https://www.apple.com/fr/shop/product/mwu43zm/a/embouts-pour-airpods-pro-2-2-jeux-l"
   ]
  },
  "raw_names": [
@@ -1102,10 +1099,9 @@
   "Coussinets pour AirPods Max - Minuit | 79.0 | jsonld",
   "EarPods (USB-C) | 19.0 | jsonld",
   "EarPods (connecteur Lightning) | 19.0 | jsonld",
-  "Embouts pour AirPods Pro 2, 2 jeux - M | 10.0 | dom-price",
+  "Embouts pour AirPods Pro 2, 2 jeux - L | 10.0 | dom-price",
   "Embouts pour AirPods Pro 2, 2 jeux - S | 10.0 | dom-price",
-  "Embouts pour AirPods Pro 2 - 4 paires | 14.0 | jsonld",
-  "Embouts pour AirPods Pro 2, 2 jeux - M | 10.0 | jsonld",
+  "Embouts pour AirPods Pro 2, 2 jeux - L | 10.0 | jsonld",
   "Embouts pour AirPods Pro 2, 2 jeux - S | 10.0 | jsonld",
   "Embouts pour AirPods Pro 3 - 2 jeux (XXS) | 10.0 | jsonld",
   "Embouts pour AirPods Pro 3 - 5 paires | 15.0 | jsonld",
@@ -1115,6 +1111,7 @@
   "Kit de coussinets Beats 360 – Coussinets UltraPlush pour écouteurs et  | 59.95 | jsonld",
   "Kit de coussinets Beats 360 – Coussinets en maille technique pour écou | 59.95 | jsonld",
   "Kit de nettoyage Belkin pour AirPods | 14.95 | jsonld",
+  "Lot de 2 lanières Tech21 | 19.95 | jsonld",
   "Powerbeats Fit – Écouteurs de sport sans fil parfaitement ajustés – Ro | 149.95 | jsonld",
   "Powerbeats Pro 2 – Écouteurs hautes performances – Orange électrique | 189.95 | jsonld",
   "Transmetteur Bluetooth AirFly Pro 2 Deluxe de Twelve South | 79.95 | jsonld",
