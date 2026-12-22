@@ -8,21 +8,36 @@
    "final_url": "https://www.oneplus.com/ro/store/phone",
    "title": "OnePlus Phone Store - OnePlus (România)",
    "json_urls": [
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877111651",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877111829",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877111888",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/wpt.json",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797897995138",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797897995354",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797897995362",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/wpt.json",
+    "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/config/fetch",
+    "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
+    "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
     "https://mallapi-eu.oneplus.com/v2/api/router"
    ],
    "links": [],
    "tiles": [],
    "price_texts": [],
    "items_by_source": {},
-   "text_sample": "Skip to main content Welcome to OnePlus {{errMsg}} You are visiting România (English/EUR) site. Switch to United States (English/USD) 【Important】Notice of OnePlus Business Adjustment >> OneTopia Community Support OnePlus Phone Store {{navItem.categoryName}} Home Phone Programs Link your OnePlus Devices Discount Program Affiliate Program OnePlus Trade-in Support Shopping FAQs Software Upgrade Repair Service User Manuals Contact Us Troubleshooting Accessibility Legea UE privind protecția datelor Company About OnePlus Community Red Cable Club OnePlus Store App OxygenOS Careers Sustainability Press Get Support From OnePlus Privacy Policy User Agreement Terms of Sale Security Response Center (OneSRC) Cookies Cookie Settings © 2013 - 2026 OnePlus. All Rights Reserved. România (English) Dragi prieteni OnePlus, Călătoria noastră din ultimii ani a fost incredibilă și ne-am bucurat de fiecare moment petrecut împreună. Chiar dacă OnePlus nu mai lansează noi produse în Europa, pasiunea de care am dat dovadă împreună rămâne neschimbată. Vrem să te asigurăm că vei beneficia în continuare de asistență, servicii de garanție, actualizări software și de securitate pentru dispozitivele OnePlus, la fel ca până acum. În același timp, te invităm să descoperi OPPO, un brand care împărtășește aceeași pasiune pentru tehnologie, produse inovatoare și o comunitate valoroasă. OPPO a pregătit beneficii dedicate comunității OnePlus, pentru a-ți face tranziția cât mai ușoară și mai plăcută. Vezi ben",
+   "text_sample": "Skip to main content You are visiting România (English/EUR) site. Switch to United States (English/USD) 【Important】Notice of OnePlus Business Adjustment >> OneTopia Community Support OnePlus Phone Store Store Phone Tablet Wearables Audio Cases & Protection Power & Cables Bundles Lifestyle Offers With Gift On Sale Rank by Recommended Uh-oh! Nothing is found. Try searching with different filters. Home Phone Programs Link your OnePlus Devices Discount Program Affiliate Program OnePlus Trade-in Support Shopping FAQs Software Upgrade Repair Service User Manuals Contact Us Troubleshooting Accessibility Legea UE privind protecția datelor Company About OnePlus Community Red Cable Club OnePlus Store App OxygenOS Careers Sustainability Press Get Support From OnePlus Privacy Policy User Agreement Terms of Sale Security Response Center (OneSRC) Cookies Cookie Settings © 2013 - 2026 OnePlus. All Rights Reserved. România (English) Dragi prieteni OnePlus, Călătoria noastră din ultimii ani a fost incredibilă și ne-am bucurat de fiecare moment petrecut împreună. Chiar dacă OnePlus nu mai lansează noi produse în Europa, pasiunea de care am dat dovadă împreună rămâne neschimbată. Vrem să te asigurăm că vei beneficia în continuare de asistență, servicii de garanție, actualizări software și de securitate pentru dispozitivele OnePlus, la fel ca până acum. În același timp, te invităm să descoperi OPPO, un brand care împărtășește aceeași pasiune pentru tehnologie, produse inovatoare și o c",
    "json_samples": [
     {
+     "url": "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/config/fetch",
+     "body": "{\"success\": true, \"data\": {\"categoryList\": [{\"categoryName\": \"Store\", \"categoryCode\": \"CAT00001010\", \"urlKey\": \"store/all\", \"categoryImage\": {\"whiteCategoryImage\": \"https://image01-eu.oneplus.net/ebp/202207/25/1-M00-53-95-rBpB6mLeodeAMO_oAABPSqotiPU128.svg\", \"blankCategoryImage\": \"https://image01-eu.oneplus.net/ebp/202207/25/1-M00-53-95-rBpB6mLeodeAMO_oAABPSqotiPU128.svg\"}, \"filterGroups\": [{\"groupName\": \"Offers\", \"groupType\": null, \"groupMutilSelect\": null, \"filterOptions\": [{\"storeViewCode\": null, \"optCode\": \"OFFER_BUY_WITH_GIFT\", \"optName\": \"With Gift\", \"optCatOrTagCodes\": null, \"optSort\": \"1\", \"displayRange\": null, \"priceRanges\": null, \"displayLabel\": \"\", \"defaultName\": \"With Gift\", \"customOpt\": null}, {\"storeViewCode\": null, \"optCode\": \"OFFER_DISCOUNTED\", \"optName\": \"On Sale\", \"optCatOrTagCodes\": null, \"optSort\": \"4\", \"displayRange\": null, \"priceRanges\": null, \"displayLabel\": \"\", \"defaultName\": \"On Sale\", \"customOpt\": null}], \"groupCode\": \"OFFER\", \"groupSortCode\": 1, \"customGroup\": null}], \"sortOptions\": [{\"storeViewCode\": null, \"optCode\": \"LATEST\", \"optName\": \"Newest\", \"optCatOrTagCodes\": null, \"optSort\": \"2\", \"displayRange\": null, \"priceRanges\": null, \"displayLabel\": null, \"defaultName\": \"Newest\", \"customOpt\": null}, {\"storeViewCode\": null, \"optCode\": \"PRICEL2H\", \"optName\": \"Price(Low to High)\", \"optCatOrTagCodes\": null, \"optSort\": \"3\", \"displayRange\": null, \"priceRanges\": null, \"displayLabel\": null, \"defaultName\": \"Price(Low to High)\", \"customOpt\": null}, {\"storeViewCode\": null, \"optCode\": \"PRICEH2L\", \"optName\": \"Price(High to Low)\", \"optCatOrTagCodes\": null, \"optSort\": \"4\", \"displayRange\": null, \"priceRanges\": null, \"displayLabel\": null, \"defaultName\": \"Price(High to Low)\", \"customOpt\": null}, {\"storeViewCode\": null, \"optCode\": \"DISCOUNT\", \"optName\": \"Discount Rate\", \"optCatOrTagCodes\": null, \"optSort\": \"5\", \"displayRange\": null, \"priceRanges\": null, \"displayLabel\": null, \"defaultName\": \"Discount Rate\", \"customOpt\": null}, {\"storeViewCode\": null, \"optCode\": \"RECOMMENDED\", \"optName\": \"Recommended\", \"optCatOrTagCodes\": null, \"optSort\": \"1\", \"displayRange\": null, \"priceRanges\": null, \"displayLabel\": null, \"defaultName\": \"Recommended\", \"customOpt\": null}], \"compareAction\": {\"type\": \"H5_INNER\", \"uri\": \"\", \"uriDesc\": null, \"appUri\": null, \"appUriDesc\": null, \"text\": null, \"img\": null, \"fontColor\": null, \"buttonColor\": null, \"backgroundColor\": null, \"eventKey\": null, \"eventParams\": null, \"params\": null, \"checkLogin\": false, \"show\": false, \"summeryText\": "
+    },
+    {
+     "url": "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
+     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"25d5fb23cbad1a771d81634fb5efa077-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": {\"totalRecord\": 0, \"totalPage\": 0, \"startRec\": 0, \"endRec\": 0, \"currentPage\": 1, \"pageSize\": 12}}"
+    },
+    {
+     "url": "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
+     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"18f6fe2f2bde70b541a30feaa5c8de1a-208\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
+    },
+    {
      "url": "https://mallapi-eu.oneplus.com/v2/api/router",
-     "body": "{\"success\": true, \"data\": null, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"c6a21bdc8f4b9c1f305bc149c66f1964-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
+     "body": "{\"success\": true, \"data\": null, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"4c0042f39bf816a0fead313b3be71ac8-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
     }
    ]
   },
@@ -32,11 +47,11 @@
    "final_url": "https://www.oneplus.com/ro/store/tablet",
    "title": "OnePlus Tablet Store - OnePlus (România)",
    "json_urls": [
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877132721",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797898023218",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797898023236",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797898023243",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/wpt.json",
     "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/config/fetch",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877132941",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877133005",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/wpt.json",
     "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
     "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
     "https://mallapi-eu.oneplus.com/v2/api/router"
@@ -53,15 +68,15 @@
     },
     {
      "url": "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
-     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"ac98ac47f21cbe11fe9ecc6b8067039d-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": {\"totalRecord\": 0, \"totalPage\": 0, \"startRec\": 0, \"endRec\": 0, \"currentPage\": 1, \"pageSize\": 12}}"
+     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"727cf6da5b99980fa957a90f0c25bfef-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": {\"totalRecord\": 0, \"totalPage\": 0, \"startRec\": 0, \"endRec\": 0, \"currentPage\": 1, \"pageSize\": 12}}"
     },
     {
      "url": "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
-     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"74a0623a07a0896364334a4b202eba9b-208\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
+     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"664891309bdb20effb4152a1bc3ece2b-208\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
     },
     {
      "url": "https://mallapi-eu.oneplus.com/v2/api/router",
-     "body": "{\"success\": true, \"data\": null, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"00539678e54abe55eb724e2ab3a8b477-208\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
+     "body": "{\"success\": true, \"data\": null, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"4f8c061102708ddafc76e47f07d1c815-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
     }
    ]
   },
@@ -71,14 +86,14 @@
    "final_url": "https://www.oneplus.com/ro/store/audio",
    "title": "OnePlus Audio Store - OnePlus (România)",
    "json_urls": [
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877153564",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877153754",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877153902",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797898053234",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797898053250",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797898053256",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/wpt.json",
     "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/config/fetch",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/wpt.json",
     "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
-    "https://mallapi-eu.oneplus.com/v2/api/router",
-    "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch"
+    "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
+    "https://mallapi-eu.oneplus.com/v2/api/router"
    ],
    "links": [],
    "tiles": [],
@@ -92,15 +107,15 @@
     },
     {
      "url": "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
-     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"580396bfea1f644d026eea140de16431-154\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": {\"totalRecord\": 0, \"totalPage\": 0, \"startRec\": 0, \"endRec\": 0, \"currentPage\": 1, \"pageSize\": 12}}"
-    },
-    {
-     "url": "https://mallapi-eu.oneplus.com/v2/api/router",
-     "body": "{\"success\": true, \"data\": null, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"d72745c873794360115334d270614b87-154\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
+     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"a1960a8ab3c3f8e50100f31d34a38fdf-154\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": {\"totalRecord\": 0, \"totalPage\": 0, \"startRec\": 0, \"endRec\": 0, \"currentPage\": 1, \"pageSize\": 12}}"
     },
     {
      "url": "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
-     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"ed1a7355cbb27b8f808164a2a4d2a4ec-154\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
+     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"cf18f54c04922285a29f51934ce2503c-154\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
+    },
+    {
+     "url": "https://mallapi-eu.oneplus.com/v2/api/router",
+     "body": "{\"success\": true, \"data\": null, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"f66ae44e2c312d0acf7e69c50e909382-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
     }
    ]
   },
@@ -110,12 +125,12 @@
    "final_url": "https://www.oneplus.com/ro/store/wearables",
    "title": "OnePlus Wearables Store - OnePlus (România)",
    "json_urls": [
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877175480",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877175674",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/prop.json?_=1797877175737",
-    "https://cdn0.forter.com/e38666f12941/df020db6c34940269bff881c2ee2ab50/wpt.json",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797898081008",
     "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/config/fetch",
     "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797898081224",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/prop.json?_=1797898081934",
+    "https://cdn0.forter.com/e38666f12941/bc420fc0c73145b89fed21f461d27b12/wpt.json",
     "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
     "https://mallapi-eu.oneplus.com/v2/api/router"
    ],
@@ -131,15 +146,15 @@
     },
     {
      "url": "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
-     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"e5732f9481b73b1710e9f64b5ba0c15c-230\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": {\"totalRecord\": 0, \"totalPage\": 0, \"startRec\": 0, \"endRec\": 0, \"currentPage\": 1, \"pageSize\": 12}}"
+     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"71ef768794f427add0563b9aa3347feb-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": {\"totalRecord\": 0, \"totalPage\": 0, \"startRec\": 0, \"endRec\": 0, \"currentPage\": 1, \"pageSize\": 12}}"
     },
     {
      "url": "https://mallapi-eu.oneplus.com/v2/api/rest/mallweb/category/goods/fetch",
-     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"dc37a42d5b34675995c93b0bb7d04bd7-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
+     "body": "{\"success\": true, \"data\": {\"productList\": null, \"recommendProductList\": null}, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"314fb840bd2a7a363ca867a4af94009a-154\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
     },
     {
      "url": "https://mallapi-eu.oneplus.com/v2/api/router",
-     "body": "{\"success\": true, \"data\": null, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"649548ea3029c7f438318a6db2a66545-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
+     "body": "{\"success\": true, \"data\": null, \"code\": \"000000\", \"subCode\": null, \"message\": null, \"responseId\": \"d5739283501632f5fa0d82c3662b9d22-117\", \"ret\": \"1\", \"errCode\": null, \"errMsg\": null, \"page\": null}"
     }
    ]
   }
