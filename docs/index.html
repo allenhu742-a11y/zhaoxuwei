@@ -33,7 +33,7 @@ input[type=search],select{background:var(--bg);color:var(--fg);border:1px solid 
 #cov td{white-space:normal;text-align:left;vertical-align:top}
 #cov .bar{display:inline-block;height:8px;border-radius:4px;background:var(--acc);vertical-align:middle}
 #cov .miss{display:inline-block;margin:1px 4px 1px 0;padding:0 6px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-size:12px}
-#cov .ok{display:inline-block;margin:1px 4px 1px 0;padding:0 6px;border-radius:10px;background:var(--down);color:var(--downfg);font-size:12px}
+#cov .ok{cursor:pointer;text-decoration:none;display:inline-block;margin:1px 4px 1px 0;padding:0 6px;border-radius:10px;background:var(--down);color:var(--downfg);font-size:12px}
 table.ladder{border-collapse:separate;border-spacing:0;table-layout:fixed}
 table.ladder th{color:#fff;font-size:15px;text-align:center;padding:6px 10px;width:200px;min-width:200px;max-width:200px}
 table.ladder td{width:200px;max-width:200px}
@@ -143,7 +143,7 @@ a{color:inherit}
 
   <div class="row" style="margin-top:20px">
     <label>区间 / Range <select id="range"><option value="7">7 天</option><option value="15" selected>15 天</option><option value="30">30 天</option><option value="9999">全部 / all</option></select></label>
-    <input type="search" id="q" placeholder="筛选表格 / filter grid…">
+    <input type="search" id="q" placeholder="搜索型号（含无调价的）/ search model…">
     <label title="默认只显示区间内有调价的 SKU；取消勾选可看全部"><input type="checkbox" id="onlyChanged" checked> 仅显示有价格变动 / only changed</label>
   </div>
   <div class="row" id="legend"><span class="meta">品牌 / Brand:</span></div>
@@ -296,13 +296,19 @@ function render() {
     if (offCat.has(cat)) continue;
     let rows = Object.entries(D.skus).filter(([k, m]) => m.category === cat && !off.has(m.brand) && dates.some(d => D.prices[k][d]))
       .filter(([k, m]) => !q || (m.brand + ' ' + m.model + ' ' + m.variant).toLowerCase().includes(q))
-      .filter(([k]) => !only || dates.some(d => chgByKD[k + '|' + d] && ['up', 'down'].includes(chgByKD[k + '|' + d].type)));
+      ;
+    const allRows = rows;
+    // a search always shows its matches, changed or not
+    if (only && !q) rows = rows.filter(([k]) => dates.some(d => chgByKD[k + '|' + d] && ['up', 'down'].includes(chgByKD[k + '|' + d].type)));
+    const hidden = allRows.filter(r => !rows.includes(r) && D.prices[r[0]][today]);
+    const byBrand = {}; hidden.forEach(([k, m]) => byBrand[m.brand] = (byBrand[m.brand] || 0) + 1);
+    const hiddenNote = hidden.length ? ` · 另有 <b>${hidden.length}</b> 个在售 SKU 区间内没有调价，已隐藏（${Object.entries(byBrand).map(([b, n]) => esc(b) + ' ' + n).join('、')}）<a href="#" class="showall">显示全部 / show all</a>` : '';
     rows.sort((a, b) => a[1].brand.localeCompare(b[1].brand) || a[1].model.localeCompare(b[1].model) || ((D.prices[a[0]][today] || [1e12])[0] - (D.prices[b[0]][today] || [1e12])[0]));
-    html += `<h2>${esc(label)}</h2><p class="meta">${rows.length} SKUs · ${dates[0] || ''} → ${today || ''}</p>`;
+    html += `<h2>${esc(label)}</h2><p class="meta">${rows.length} SKUs · ${dates[0] || ''} → ${today || ''}${hiddenNote}</p>`;
     if (!rows.length) {
       const live = Object.entries(D.skus).filter(([k, m]) => m.category === cat && !off.has(m.brand) && D.prices[k][today]).length;
       html += '<div class="scroll"><div class="empty">' + (only && live
-        ? `近 ${dates.length} 天没有调价，所以按"仅显示有价格变动"隐藏了 ${live} 个在售 SKU。<a href="#" class="showall">显示全部 / show all</a>`
+        ? `区间内没有调价，所以按"仅显示有价格变动"隐藏了 ${live} 个在售 SKU。<a href="#" class="showall">显示全部 / show all</a>`
         : '暂无数据 / no data') + '</div></div>';
       continue;
     }
@@ -368,7 +374,7 @@ function renderCoverage() {
       const n = x.found.length + x.missing.length; tf += x.found.length; tt += n;
       const why = !x.tracked ? '（该品牌在此国家未抓取 / not tracked here）' : D.status[b] && !D.status[b].count ? '（官网本次 0 个 SKU / store returned 0）' : '';
       html += `<tr><td class="l" style="width:130px"><b>${esc(b)}</b></td><td style="width:170px"><span class="bar" style="width:${Math.round(100 * x.found.length / n)}px"></span> ${x.found.length}/${n}</td>` +
-        `<td>${x.found.map(m => `<span class="ok">${esc(m)}</span>`).join('')}${x.missing.map(m => `<span class="miss">${esc(m)}</span>`).join('')} <span class="meta">${why}</span></td></tr>`;
+        `<td>${x.found.map(m => `<a class="ok" data-m="${esc(m)}" title="查看价格走势 / open trend">${esc(m)}</a>`).join('')}${x.missing.map(m => `<span class="miss">${esc(m)}</span>`).join('')} <span class="meta">${why}</span></td></tr>`;
     }
   }
   $('#cov').innerHTML = '<colgroup><col style="width:120px"><col style="width:150px"><col></colgroup>' + html;
