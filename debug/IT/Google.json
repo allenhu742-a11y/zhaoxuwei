@@ -2365,7 +2365,9 @@
    "status": 200,
    "final_url": "https://store.google.com/it/product/usb_type_c_usb_type_c?hl=it",
    "title": "Cavo USB da tipo C a tipo C - Google Store",
-   "json_urls": [],
+   "json_urls": [
+    "https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData"
+   ],
    "links": [
     "https://store.google.com/it/product/pixel_11_pro",
     "https://store.google.com/it/product/pixel_11",
@@ -2391,7 +2393,12 @@
    "price_texts": [],
    "items_by_source": {},
    "text_sample": "Salta navigazione Smartphone Smartwatch e tracker Auricolari Smart Home Accessori Offerte Supporto Accedi Cavo USB da tipo C a tipo C - Google Store Cavo Google da USB-C a USB-C A partire da 25 € Spedizione gratuita† Aggiungi al carrello 1 / 3 Veloce e potente. Connetti il tuo accessorio compatibile con USB-C™ per trasferire i dati e ricaricare i dispositivi¹. Questo cavo è disponibile in due misure (1 m e 2 m) per rispondere al meglio alle tue esigenze. Scegli una taglia 1,0 m 1,0 m 25 € 2,0 m 30 € 25 € 1 Aggiungi al carrello Dimensioni 1,0 m o 2,0 m Peso 1,0 m: 27,4 g 2,0 m: 52,3 g Colori Bianco Materiali TPE Connettori Da USB-C a USB-C Contenuto della confezione Cavo Google da USB-C a USB-C Requisiti Dispositivo o caricabatterie compatibile con lo standard USB-C Ricevi novità, offerte, promemoria del carrello, email personalizzate e sondaggi dal Google Store. Accedi e iscriviti 1 Realizzato in base alle specifiche USB 2.0: fino a 480 Mbps di velocità trasferimento dati e uscita fino a 3 A. La velocità di ricarica varia in funzione delle capacità della fonte di alimentazione e del dispositivo. ™ USB Type-C e USB-C sono marchi dell'USB Implementers Forum. † Tutti gli ordini che prevedono la spedizione senza costi aggiuntivi utilizzano l'opzione più economica, se non diversamente specificato. Tutti i resi senza costi aggiuntivi sono soggetti alle seguenti condizioni. In breve Informazioni sul Google Store Ordini Opzioni di consegna Disponibilità nei paesi e l",
-   "json_samples": []
+   "json_samples": [
+    {
+     "url": "https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData",
+     "body": "[null, null, null, null, null, null, null, null, null, null, 0]"
+    }
+   ]
   },
   {
    "url": "https://store.google.com/it/config/pixel_buds_2a?hl=it",
