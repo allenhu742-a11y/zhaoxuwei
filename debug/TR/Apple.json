@@ -9,10 +9,10 @@
    "title": "iPhone Satın Alın - Apple (TR)",
    "json_urls": [
     "https://www.apple.com/tr/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true",
-    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
     "https://www.apple.com/tr/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
-    "https://www.apple.com/shop/shld/work/v3/q?jr=30"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
+    "https://www.apple.com/shop/shld/work/v3/q?jr=30",
+    "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR"
    ],
    "links": [
     "https://www.apple.com/tr/shop/buy-iphone/iphone-duo",
@@ -40,19 +40,19 @@
    "json_samples": [
     {
      "url": "https://www.apple.com/tr/shop/api/digital-mat?path=library/step0_iphone/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"iPhone Duo\", \"tabDescriptionLabel\": \"Ekran Boyutu\", \"enableDarkTheme\": false, \"familyTypes\": [{\"primaryButton\": \"Satın Alın\", \"productLink\": {\"link\": {\"omnitureData\": {\"slotName\": \"digitalMat-1\", \"linkText\": \"iPhone Duo Main\", \"partNumber\": \"IPHONEDUO_MAIN\"}, \"dataVar\": {}, \"text\": \"iPhone Duo\", \"url\": \"https://www.apple.com/tr/shop/buy-iphone/iphone-duo\"}}, \"exploreLink\": {\"url\": \"https://www.apple.com/tr/iphone-duo\", \"text\": \"iPhone Duo’yu daha da yakından tanıyın\", \"dataVar\": {}, \"omnitureData\": {\"linkText\": \"iPhone Duo’yu daha da yakından tanıyın\", \"commitCodeId\": 0}, \"newTab\": false, \"isLinkAsButton\": false, \"link\": \"https://www.apple.com/tr/iphone-duo\", \"deeplink\": []}, \"colorGallery\": {\"galleryTitle\": \"Mevcut renkler:\", \"gallery\": {\"size\": 2, \"items\": [{\"index\": 1, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-finish-select-star-white-202609_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=L2FnUkNTRm43ZDRCREFsdzlaeThka1hsOUZkQmZFRkQ2eEh0dEM0bVFwV0RCVThHSlpRL3NHVUhWc2RYV3p6Si94Y0ZNTE5FNCtPbFc2QlRLbTNaSmFkYzJyNDZucEFPaGl5YjJKbWpsa01aTGl2MGYxNHBUL3l0SWF1MjFHN0VmbW94YnYxc1YvNXZ4emJGL0IxNFp3\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Yıldız Rengi\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"iphone-duo-finish-select-star-white-202609_SW_COLOR\", \"originalImageName\": \"iphone-duo-finish-select-star-white-202609_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MK2D4TU/A\"}, \"colorText\": \"Yıldız Rengi\"}}, {\"index\": 2, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-finish-select-night-sky-202609_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=L2FnUkNTRm43ZDRCREFsdzlaeThkZ3h0LzRVb3pVcDdFRFlBZW9LdlZnUGZGTlpiUHlCWGdUYmFvOFJKSkxDU2lFN3lUb0NWUXZTcExoS1A0cEp2eFV1RGVGY05iMGVCVXhlTE1BQUZjMDB6b1QvQTkxakViYU1VMUhabDBHYXo\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Gece Rengi\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"iphone-duo-finish-select-night-sky-202609_SW_COLOR\", \"originalImageName\": \"iphone-duo-finish-select-night-sky-202609_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MK2E4TU/A\"}, \"colorText\": \"Gece Rengi\"}}]}}, \"tabTitle\": \"iPhone Duo\", \"availableInText\": \"{count} farklı renk seçeneği\", \"valuePropsTitle\": "
-    },
-    {
-     "url": "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
-     "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"efe9efd0\", \"title\": \"Hızlı Bağlantılar\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"cb439f7a\", \"text\": \"Bir Mağaza Bulun\", \"url\": \"/tr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"749e2d74\", \"text\": \"Sipariş Durumu\", \"url\": \"/tr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"82789284\", \"text\": \"Ödeme Kolaylıkları\", \"url\": \"/tr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"2edc9e5d\", \"title\": \"Özel Mağazalardan Alışveriş Yapın\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"a5831c32\", \"text\": \"Eğitim\", \"url\": \"/tr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"26962b0e\", \"text\": \"İş Dünyası\", \"url\": \"/tr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"34a90a07\", \"title\": \"Alışveriş Yapın\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"748af4cf\", \"text\": \"Hediye Satın Alın\", \"url\": \"/tr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"ecda88f8\", \"text\": \"Mac\", \"url\": \"/tr/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"f82ba1fa\", \"text\": \"iPad\", \"url\": \"/tr/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"cc713ed0\", \"text\": \"iPhone\", \"url\": \"/tr/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"c2a9286e\", \"text\": \"Apple Watch\", \"url\": \"/tr/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ap"
-    },
-    {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
-     "body": "{\"id\": \"dJb3lugCQ_GoXltA5Wm57Q\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Hediye Satın Alın\", \"url\": \"https://www.apple.com/tr/shop/goto/store\"}, {\"label\": \"Bir Mağaza Bulun\", \"url\": \"https://www.apple.com/tr/retail/\"}, {\"label\": \"Hediye Kartları\", \"url\": \"https://www.apple.com/tr/shop/goto/giftcards\"}, {\"label\": \"AirPods\", \"url\": \"https://www.apple.com/tr/airpods/\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/tr/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"familyTypes\": [{\"availableInText\": \"{count} farklı renk seçeneği\", \"valuePropsTitle\": \"Apple Farkı\", \"valuePropsContent\": {\"items\": [{\"index\": 0, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n    <div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n        \\n<svg width=\\\"21\\\" height=\\\"25\\\" viewBox=\\\"0 0 21 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m18.5 5h-16a2.5 2.5 0 0 0 -2.5 2.5v10a2.5 2.5 0 0 0 2.5 2.5h15.9958a2.5 2.5 0 0 0 2.5-2.5l.0042-10a2.5 2.5 0 0 0 -2.5-2.5zm-16 1h16a1.5017 1.5017 0 0 1 1.5 1.5v1.5h-19v-1.5a1.5017 1.5017 0 0 1 1.5-1.5zm15.9958 13h-15.9958a1.5017 1.5017 0 0 1 -1.5-1.5v-6.5h19v6.5a1.5053 1.5053 0 0 1 -1.5042 1.5zm-11.4958-5.0179v2.0358a.83.83 0 0 1 -.8.8571h-2.4a.83.83 0 0 1 -.8-.8571v-2.0358a.83.83 0 0 1 .8-.8571h2.4a.83.83 0 0 1 .8.8571z\\\" />\\n</svg>\\n    </div>\\n</div>\\n<div class=\\\"rf-digitalmat-valueprops-description\\\">\\n    <h3 class=\\\"rf-digitalmat-valueprops-header\\\">\\n        Ödeme kolaylıkları\\n    </h3>\\n    Aylık taksit seçenekleriyle kolayca ödeyin.\\n</div>\", \"position\": 1, \"last\": false, \"first\": true, \"even\": true}, {\"index\": 1, \"value\": \"\", \"position\": 2, \"last\": false, \"first\": false, \"even\": false}, {\"index\": 2, \"value\": \"<div class=\\\"rf-digitalmat-valueprops-icon\\\">\\n\\t<div class=\\\"as-svgicon-container dd-color-forest-green\\\">\\n\\t\\t\\n<svg width=\\\"23\\\" height=\\\"25\\\" viewBox=\\\"0 0 23 25\\\" class=\\\"dd-glyph-svg dd-glyph-reduced\\\" aria-hidden=\\\"true\\\">\\n  <path d=\\\"m22.4825 12.8467-2.9209-3.2085c-.4121-.4473-.8828-.6382-1.5752-.6382h-1.9863v-2.505c0-1.3807-1.1194-2.5-2.5-2.5h-11.0001c-1.3806 0-2.5 1.1194-2.5 2.5v9.75c0 1.3808 1.1194 2.5 2.5 2.5h.5479c.2258 1.2913 1.3462 2.275 2.7021 2.275s2.28-.7235 2.6721-2.0201h6.6808c.3199 1.1639 1.3814 2.02 2.647 2.02 1.3477 0 2.4639-.9707 2.6997-2.25h.7349c1.1367 0 1.8154-.6689 1.8154-1.7896v-2.8081c0-.498-.1914-.9849-.5176-1.3257zm-15.0562 5.8984c-.2087.7333-.8772 1.275-1.6763 1.275s-1.4675-.5417-1.6763-1.275c-.0432-.152-.0737-.3093-.0737-.475 0-.1841.0364-.3582.0894-.525.2246-.7075.8799-1.225 1.6606-1.225s1.436.5175 1.6606 1.225c.053.1668.0894.3409.0894.525 0 .1657-.0305.3229-.0737.475zm1.0208-.745c-.1238-1.3988-1.3582-2.4799-2.697-2.4799s-2.4517.9578-2.697 2.225h-.553c-.8271 0-1.5-.6729-1.5-1.5v-9.7502c0-.8271.6729-1.5 1.5-1.5h10.9999c.8271 0 1.5.6729 1.5 1.5v11.505h-6.553zm10.9714.7701c-.2168.7203-.8784 1.25-1.6685 1.25s-1.4517-.5297-1.6685-1.25c-.0479-.15"
     },
     {
      "url": "https://www.apple.com/tr/shop/bag/status?apikey=SJHJUH4YFCTTPD4F4",
      "body": "{\"items\": 0, \"ttl\": 180, \"api\": {\"flyout\": \"/%5Bstorefront%5D/shop/bag/flyout\", \"addToBag\": \"/%5Bstorefront%5D/shop/bag/add?product=%5Bpart%5D\"}}"
+    },
+    {
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
+     "body": "{\"id\": \"fpEnkAlNRkWa38nRm_3Kxg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Hediye Satın Alın\", \"url\": \"https://www.apple.com/tr/shop/goto/store\"}, {\"label\": \"Bir Mağaza Bulun\", \"url\": \"https://www.apple.com/tr/retail/\"}, {\"label\": \"Hediye Kartları\", \"url\": \"https://www.apple.com/tr/shop/goto/giftcards\"}, {\"label\": \"AirPods\", \"url\": \"https://www.apple.com/tr/airpods/\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/tr/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+    },
+    {
+     "url": "https://www.apple.com/shop/shld/work/v3/q?jr=30",
+     "body": "{\"challenge\": \"048fb2c1360efbff51293148d8fd66f2c58872e81310c966b70c945c1d2986bbd5be2d5bcc794d634881a4b117c96a20\", \"challenge_version\": 3, \"timeout\": 3000, \"signature\": \"7eedd6519ceff14f51890962b87fb27958ce55173d149563e37ddf352a837f48\", \"t\": 1798647497.504, \"X\": \"323ea1387d8e3f97fb52bc78f1941f14b12ba1612f18485a52431db296c8be2c\", \"salt\": \"fe03ee2be0cec9f95e3dddd80295ae03a7e7192c2fe06d00ad4d9e6e5a78ed4e70441a94e5c1cdfd07f800deb506235f\", \"algorithm\": \"SHA-384\"}"
     }
    ]
   },
@@ -94,11 +94,11 @@
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
-     "body": "{\"id\": \"dJb3lugCQ_GoXltA5Wm57Q\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Hediye Satın Alın\", \"url\": \"https://www.apple.com/tr/shop/goto/store\"}, {\"label\": \"Bir Mağaza Bulun\", \"url\": \"https://www.apple.com/tr/retail/\"}, {\"label\": \"Hediye Kartları\", \"url\": \"https://www.apple.com/tr/shop/goto/giftcards\"}, {\"label\": \"AirPods\", \"url\": \"https://www.apple.com/tr/airpods/\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/tr/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"fpEnkAlNRkWa38nRm_3Kxg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Hediye Satın Alın\", \"url\": \"https://www.apple.com/tr/shop/goto/store\"}, {\"label\": \"Bir Mağaza Bulun\", \"url\": \"https://www.apple.com/tr/retail/\"}, {\"label\": \"Hediye Kartları\", \"url\": \"https://www.apple.com/tr/shop/goto/giftcards\"}, {\"label\": \"AirPods\", \"url\": \"https://www.apple.com/tr/airpods/\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/tr/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
      "url": "https://www.apple.com/tr/shop/api/digital-mat?path=library/step0_ipad/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"tabDescriptionLabel\": \"Ekran Boyutu\", \"enableDarkTheme\": false, \"familyTypes\": [{\"complianceModel\": {}, \"basePart\": \"MDWK4\", \"productPrice\": {\"priceData\": {\"fullPrice\": {\"priceString\": \"Başlangıç fiyatı:<span> 85.999 TL</span>\", \"raw\": {\"price\": \"85999.00\"}}, \"refurbProduct\": false, \"priceFeeDisclaimer\": {\"priceString\": \"KDV ve yasal ücretler dahildir: Yaklaşık 16.105,00 TL.<as-footnote data-id=\\\"c797ec623451481bcb7b6f5ad02aa26a\\\" data-assigned=\\\"false\\\"><sup data-autom=\\\"footnote-sub\\\" class=\\\"as-footnote\\\"><span class=\\\"visuallyhidden\\\">&nbsp;Dipnot&nbsp;</span></sup></as-footnote>\"}}, \"templateId\": \"MONTHLY_IN_FINANCING_LINK\", \"staticAssets\": {\"priceSeparator\": \" \"}}, \"footer\": \"<ol>\\n    <li>Apple Intelligence, beta sürümünde kullanıma sunulmuştur. Bazı özellikler her bölgede veya her dilde kullanılamayabilir. Özelliklerin ve dillerin kullanılabilirliği ve sistem gereksinimleri için lütfen <a href=\\\"https://support.apple.com/tr-tr/121115\\\" target=\\\"_blank\\\">support.apple.com/tr-tr/121115<span class=\\\"a11y\\\">(Yeni pencerede açılır)</span></a> sayfasını inceleyin.</li>\\n    <li>Aygıtların ekranları yuvarlatılmış köşelere sahiptir. Dikdörtgen&nbsp;olarak ölçüldüğünde 13&nbsp;inç iPad&nbsp;Pro diyagonal&nbsp;olarak 13&nbsp;inç&nbsp;ve 11&nbsp;inç iPad&nbsp;Pro diyagonal&nbsp;olarak 11.1&nbsp;inçtir. Görüntülenebilen gerçek alan daha azdır.</li>\\n    \\n    <li>Aksesuarlar ayrı satılır&nbsp;ve stoklarla sınırlıdır.</li>\\n</ol>\", \"productName\": \"11 inç iPad Pro\", \"colorGallery\": {\"galleryTitle\": \"Mevcut renkler:\", \"gallery\": {\"size\": 2, \"items\": [{\"index\": 1, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-11-select-wifi-spaceblack-202405_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=cU5SNnZmTmg3VlFoaGg3dW5WUnQvOHpCNlo3Y2trYUx2VGtnRmoxbk1mQ2x3ZWY0OW00WVZYQ1NsNTlSc3FSeWlFN3lUb0NWUXZTcExoS1A0cEp2eFV1RGVGY05iMGVCVXhlTE1BQUZjMDJxMkZKNFpWZ1FTbDRJN3duS1U5a2Q\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Uzay Siyahı\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"ipad-pro-11-select-wifi-spaceblack-202405_SW_COLOR\", \"originalImageName\": \"ipad-pro-11-select-wifi-spaceblack-202405_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MDWK4TU/A\"}, \"colorText\": \"Uzay Siyahı\"}}, {\"index\": 2, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-ima"
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"productName\": \"iPad Pro\", \"tabDescriptionLabel\": \"Ekran Boyutu\", \"enableDarkTheme\": false, \"familyTypes\": [{\"productPrice\": {\"priceData\": {\"fullPrice\": {\"priceString\": \"Başlangıç fiyatı:<span> 85.999 TL</span>\", \"raw\": {\"price\": \"85999.00\"}}, \"refurbProduct\": false, \"priceFeeDisclaimer\": {\"priceString\": \"KDV ve yasal ücretler dahildir: Yaklaşık 16.105,00 TL.<as-footnote data-id=\\\"c797ec623451481bcb7b6f5ad02aa26a\\\" data-assigned=\\\"false\\\"><sup data-autom=\\\"footnote-sub\\\" class=\\\"as-footnote\\\"><span class=\\\"visuallyhidden\\\">&nbsp;Dipnot&nbsp;</span></sup></as-footnote>\"}}, \"templateId\": \"MONTHLY_IN_FINANCING_LINK\", \"staticAssets\": {\"priceSeparator\": \" \"}}, \"basePart\": \"MDWK4\", \"complianceModel\": {}, \"productLink\": {\"link\": {\"omnitureData\": {\"slotName\": \"digitalMat-1\", \"linkText\": \"11-inch iPad Pro (2025)\", \"partNumber\": \"IPADPRO_11_2025\"}, \"dataVar\": {}, \"text\": \"11 inç iPad Pro\", \"url\": \"/tr/shop/buy-ipad/ipad-pro\"}}, \"productImages\": {\"items\": [{\"index\": 0, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipadpro11-digitalmat-gallery-1-202404?wid=728&hei=666&fmt=png-alpha&.v=UXVFY3VaaTg1Y0ZJTnlIMXY0b1VhZlRhSXFkOFhqdTgvUmc4VitXa2VzZFJ4eU1GZzRtNm5oQnN2QW1zUW9UeFRnWXNaUGkzWFF6Q0FVUXZLQlA2QVJzajl1Z3B2NFRSeldmSW5hQ2dEQTFGL2IrS3hzc1FsY2pXLzZHM212TVI\", \"type\": \"image/png\"}], \"width\": \"364\", \"height\": \"333\", \"attrs\": \"\", \"imageName\": \"ipadpro11-digitalmat-gallery-1-202404\", \"originalImageName\": \"ipadpro11-digitalmat-gallery-1-202404\", \"alt\": \"İki renk seçeneğiyle iPad Pro, Uzay Siyahı, Gümüş Rengi, Pro Kamera Sistemi, tam ekran tasarımına sahip ön yüzey\", \"noImage\": false, \"deferSrc\": false, \"singleElementSources\": true, \"scaleFactor\": \"2X\"}, \"position\": 1, \"last\": false, \"first\": true, \"even\": true}, {\"index\": 1, \"value\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipadpro11-digitalmat-gallery-2-202404_GEO_TR?wid=728&hei=666&fmt=png-alpha&.v=UXVFY3VaaTg1Y0ZJTnlIMXY0b1VhZHp0bzhwRTZxYVNNMnVRTXVpMUZETEhocmQyOEl0WGc3ck5FblNCbllnS1dwS3BmOE5lS0dKc1dRREcrSXh5V01lcC9qYU9xUXZmS1NmbGxtTVBCNU9WRFoycGxxTlYwM2VzVlJ2VC85NUs\", \"type\": \"image/png\"}], \"width\": \"364\", \"height\": \"333\", \"attrs\": \"\", \"imageName\": \"ipadpro11-digitalmat-gallery-2-202404_GEO_TR\", \"originalImageName\": \"ipadpro11-digitalmat-gallery-2-202404_GEO_TR\", \"alt\": \"Magic Keyboard’a takılı, yatay pozisyonda iPad Pro, Beyaz\", \"noImage\": false, \"deferSrc\": "
     }
    ]
   },
@@ -109,8 +109,8 @@
    "title": "Apple Watch Satın Alın - Apple (TR)",
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
-    "https://www.apple.com/tr/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
+    "https://www.apple.com/tr/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true"
    ],
    "links": [
     "https://www.apple.com/tr/shop/buy-watch/apple-watch",
@@ -138,12 +138,12 @@
      "body": "[{\"name\": \"apple\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"apple home\"}], \"id\": \"3d39a8ff\"}, {\"name\": \"store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"store\"}, {\"name\": \"data-analytics-element-engagement\", \"value\": \"hover - store\"}], \"baseGroups\": [{\"id\": \"efe9efd0\", \"title\": \"Hızlı Bağlantılar\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"quick links - store\"}], \"baseLinks\": [{\"id\": \"cb439f7a\", \"text\": \"Bir Mağaza Bulun\", \"url\": \"/tr/retail/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"find a store\"}], \"ariaLabel\": \"\"}, {\"id\": \"749e2d74\", \"text\": \"Sipariş Durumu\", \"url\": \"/tr/shop/goto/order/list\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"order status\"}], \"ariaLabel\": \"\"}, {\"id\": \"82789284\", \"text\": \"Ödeme Kolaylıkları\", \"url\": \"/tr/shop/goto/ww/financing\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"financing\"}], \"ariaLabel\": \"\"}]}, {\"id\": \"2edc9e5d\", \"title\": \"Özel Mağazalardan Alışveriş Yapın\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"shop special stores\"}], \"baseLinks\": [{\"id\": \"a5831c32\", \"text\": \"Eğitim\", \"url\": \"/tr/shop/goto/educationrouting\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"education\"}], \"ariaLabel\": \"\"}, {\"id\": \"26962b0e\", \"text\": \"İş Dünyası\", \"url\": \"/tr/retail/business/\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"business\"}], \"ariaLabel\": \"\"}]}], \"elevatedGroups\": [{\"id\": \"34a90a07\", \"title\": \"Alışveriş Yapın\", \"analyticsAttributes\": [{\"name\": \"data-analytics-region\", \"value\": \"explore shop\"}], \"elevatedLinks\": [{\"id\": \"748af4cf\", \"text\": \"Hediye Satın Alın\", \"url\": \"/tr/shop/goto/store\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"shop gifts\"}], \"ariaLabel\": \"\"}, {\"id\": \"ecda88f8\", \"text\": \"Mac\", \"url\": \"/tr/shop/goto/buy_mac\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"mac\"}], \"ariaLabel\": \"\"}, {\"id\": \"f82ba1fa\", \"text\": \"iPad\", \"url\": \"/tr/shop/goto/buy_ipad\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ipad\"}], \"ariaLabel\": \"\"}, {\"id\": \"cc713ed0\", \"text\": \"iPhone\", \"url\": \"/tr/shop/goto/buy_iphone\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"iphone\"}], \"ariaLabel\": \"\"}, {\"id\": \"c2a9286e\", \"text\": \"Apple Watch\", \"url\": \"/tr/shop/goto/buy_watch\", \"analyticsAttributes\": [{\"name\": \"data-analytics-title\", \"value\": \"ap"
     },
     {
-     "url": "https://www.apple.com/tr/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true",
-     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"familyTypes\": [{\"productPrice\": {\"staticAssets\": {\"priceSeparator\": \" \"}, \"priceData\": {\"fullPrice\": {\"priceString\": \"Başlangıç fiyatı: <span class=\\\"nowrap\\\">27.999 TL</span>\", \"raw\": {\"price\": \"27999.00\"}}, \"refurbProduct\": false}, \"templateId\": \"MONTHLY_IN_FINANCING_LINK\"}, \"colorGallery\": {\"galleryTitle\": \"Mevcut renkler:\", \"gallery\": {\"size\": 9, \"items\": [{\"index\": 1, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-42-aluminum-darkbronze-cell-s12_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=Tmx5N2FJN2lxM3QwMWlJbWNYWU5zcVhxWG4zWHptS3BubVNzMHpQa25qcjhEOE5tOUZxUHhJeUR3bVNXSWtnQi94Y0ZNTE5FNCtPbFc2QlRLbTNaSmFkYzJyNDZucEFPaGl5YjJKbWpsa01NLy9wSDMrQzl6L1p5NjlDaFExMllmbW94YnYxc1YvNXZ4emJGL0IxNFp3\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Koyu Bronz\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"watch-case-42-aluminum-darkbronze-cell-s12_SW_COLOR\", \"originalImageName\": \"watch-case-42-aluminum-darkbronze-cell-s12_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MJJG4TU/A\"}, \"colorText\": \"Koyu Bronz\"}}, {\"index\": 2, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-46-aluminum-lightgold-cell-s12_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=ZkpvU2VZQXB3RnNRVENEZS9Wb2Y3K0VUeEVkek1mVzQ2Wk1VYk4xU05BS3FMWjh5UFc1M1k1cFVuUDNmaHRFMGlFN3lUb0NWUXZTcExoS1A0cEp2eFV1RGVGY05iMGVCVXhlTE1BQUZjMDJUWXNuYTJrMTNjdG42a0xya1I3cVk\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Uçuk Altın Rengi\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"watch-case-46-aluminum-lightgold-cell-s12_SW_COLOR\", \"originalImageName\": \"watch-case-46-aluminum-lightgold-cell-s12_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MJJK4TU/A\"}, \"colorText\": \"Uçuk Altın Rengi\"}}, {\"index\": 3, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-42-titanium-radiantgold-cell-s12_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=MWF5bnRSQ0xkL2IyaVkvcXV5Rmd4b3F4ZzFudWxqZUJVais3Q09adjY5V1p0SndPb0NBZ1JjVmZESVdHd3pEZTlsaEJPWElIOUhDNTY1c0x6M3EzWHh4RXRyTW5LclZTcFZDRnlzM3kwUWxEcG84b3JCeHpOYlRRaVorR1lhSVYvdW5uSjR2YkZNVkdPa3lzQzROY3h3\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Parlak Altın\", \"width\": \"16\", "
+     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
+     "body": "{\"id\": \"fpEnkAlNRkWa38nRm_3Kxg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Hediye Satın Alın\", \"url\": \"https://www.apple.com/tr/shop/goto/store\"}, {\"label\": \"Bir Mağaza Bulun\", \"url\": \"https://www.apple.com/tr/retail/\"}, {\"label\": \"Hediye Kartları\", \"url\": \"https://www.apple.com/tr/shop/goto/giftcards\"}, {\"label\": \"AirPods\", \"url\": \"https://www.apple.com/tr/airpods/\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/tr/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     },
     {
-     "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
-     "body": "{\"id\": \"dJb3lugCQ_GoXltA5Wm57Q\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Hediye Satın Alın\", \"url\": \"https://www.apple.com/tr/shop/goto/store\"}, {\"label\": \"Bir Mağaza Bulun\", \"url\": \"https://www.apple.com/tr/retail/\"}, {\"label\": \"Hediye Kartları\", \"url\": \"https://www.apple.com/tr/shop/goto/giftcards\"}, {\"label\": \"AirPods\", \"url\": \"https://www.apple.com/tr/airpods/\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/tr/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "url": "https://www.apple.com/tr/shop/api/digital-mat?path=library/step0_watch/digitalmat&fae=true",
+     "body": "{\"head\": {\"status\": \"200\", \"data\": {}}, \"body\": {\"digitalMat\": [{\"enableDarkTheme\": false, \"familyTypes\": [{\"priceString\": \"Başlangıç fiyatı: <nobr></nobr>27.999 TL\", \"complianceModel\": {}, \"basePart\": \"MJE74\", \"productPrice\": {\"priceData\": {\"fullPrice\": {\"priceString\": \"Başlangıç fiyatı: <span class=\\\"nowrap\\\">27.999 TL</span>\", \"raw\": {\"price\": \"27999.00\"}}, \"refurbProduct\": false}, \"templateId\": \"MONTHLY_IN_FINANCING_LINK\", \"staticAssets\": {\"priceSeparator\": \" \"}}, \"productName\": \"Apple Watch Series 12\", \"colorGallery\": {\"galleryTitle\": \"Mevcut renkler:\", \"gallery\": {\"size\": 9, \"items\": [{\"index\": 1, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-42-aluminum-darkbronze-cell-s12_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=Tmx5N2FJN2lxM3QwMWlJbWNYWU5zcVhxWG4zWHptS3BubVNzMHpQa25qcjhEOE5tOUZxUHhJeUR3bVNXSWtnQi94Y0ZNTE5FNCtPbFc2QlRLbTNaSmFkYzJyNDZucEFPaGl5YjJKbWpsa01NLy9wSDMrQzl6L1p5NjlDaFExMllmbW94YnYxc1YvNXZ4emJGL0IxNFp3\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Koyu Bronz\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"watch-case-42-aluminum-darkbronze-cell-s12_SW_COLOR\", \"originalImageName\": \"watch-case-42-aluminum-darkbronze-cell-s12_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MJJG4TU/A\"}, \"colorText\": \"Koyu Bronz\"}}, {\"index\": 2, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-46-aluminum-lightgold-cell-s12_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=ZkpvU2VZQXB3RnNRVENEZS9Wb2Y3K0VUeEVkek1mVzQ2Wk1VYk4xU05BS3FMWjh5UFc1M1k1cFVuUDNmaHRFMGlFN3lUb0NWUXZTcExoS1A0cEp2eFV1RGVGY05iMGVCVXhlTE1BQUZjMDJUWXNuYTJrMTNjdG42a0xya1I3cVk\", \"type\": \"image/png\"}], \"singleElementSources\": true, \"attrs\": \"\", \"alt\": \"Uçuk Altın Rengi\", \"width\": \"16\", \"height\": \"16\", \"imageName\": \"watch-case-46-aluminum-lightgold-cell-s12_SW_COLOR\", \"originalImageName\": \"watch-case-46-aluminum-lightgold-cell-s12_SW_COLOR\", \"scaleFactor\": \"2x\", \"noImage\": false, \"deferSrc\": false, \"baseIdentifier\": \"MJJK4TU/A\"}, \"colorText\": \"Uçuk Altın Rengi\"}}, {\"index\": 3, \"value\": {\"image\": {\"sources\": [{\"srcSet\": \"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-42-titanium-radiantgold-cell-s12_SW_COLOR?wid=32&hei=32&fmt=png-alpha&.v=MWF5bnRSQ0xkL2IyaVkvcXV5Rmd4b3F4ZzFudWxqZUJVais3Q09adjY5V1p0SndPb0NBZ1JjVmZESVdHd3pEZTlsaEJPWElIOUhDNTY1c0x6M3EzWHh4RXRyTW5LclZTcFZDRnlzM3"
     }
    ]
   },
@@ -199,7 +199,7 @@
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
-     "body": "{\"id\": \"dJb3lugCQ_GoXltA5Wm57Q\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Hediye Satın Alın\", \"url\": \"https://www.apple.com/tr/shop/goto/store\"}, {\"label\": \"Bir Mağaza Bulun\", \"url\": \"https://www.apple.com/tr/retail/\"}, {\"label\": \"Hediye Kartları\", \"url\": \"https://www.apple.com/tr/shop/goto/giftcards\"}, {\"label\": \"AirPods\", \"url\": \"https://www.apple.com/tr/airpods/\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/tr/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"fpEnkAlNRkWa38nRm_3Kxg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Hediye Satın Alın\", \"url\": \"https://www.apple.com/tr/shop/goto/store\"}, {\"label\": \"Bir Mağaza Bulun\", \"url\": \"https://www.apple.com/tr/retail/\"}, {\"label\": \"Hediye Kartları\", \"url\": \"https://www.apple.com/tr/shop/goto/giftcards\"}, {\"label\": \"AirPods\", \"url\": \"https://www.apple.com/tr/airpods/\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/tr/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     }
    ]
   },
@@ -224,7 +224,7 @@
     },
     {
      "url": "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
-     "body": "{\"id\": \"dJb3lugCQ_GoXltA5Wm57Q\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Hediye Satın Alın\", \"url\": \"https://www.apple.com/tr/shop/goto/store\"}, {\"label\": \"Bir Mağaza Bulun\", \"url\": \"https://www.apple.com/tr/retail/\"}, {\"label\": \"Hediye Kartları\", \"url\": \"https://www.apple.com/tr/shop/goto/giftcards\"}, {\"label\": \"AirPods\", \"url\": \"https://www.apple.com/tr/airpods/\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/tr/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
+     "body": "{\"id\": \"fpEnkAlNRkWa38nRm_3Kxg\", \"results\": [{\"sectionName\": \"quickLinks\", \"sectionResults\": [{\"label\": \"Hediye Satın Alın\", \"url\": \"https://www.apple.com/tr/shop/goto/store\"}, {\"label\": \"Bir Mağaza Bulun\", \"url\": \"https://www.apple.com/tr/retail/\"}, {\"label\": \"Hediye Kartları\", \"url\": \"https://www.apple.com/tr/shop/goto/giftcards\"}, {\"label\": \"AirPods\", \"url\": \"https://www.apple.com/tr/airpods/\"}, {\"label\": \"Apple Intelligence\", \"url\": \"https://www.apple.com/tr/apple-intelligence/\"}]}, {\"sectionName\": \"suggestions\", \"sectionResults\": []}]}"
     }
    ]
   },
@@ -235,9 +235,9 @@
    "title": "iPhone Duo satın alın - Apple (TR)",
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=7eeb045c429e3261c42dd6721e1699f31a74258ae2fb6d603e7935c1f501c11761d0593c616505bc28a2cbcdd1ff34810129f1f49032bb78c",
     "https://www.apple.com/tr/shop/favoritesx/fetch",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=f76d8953fed7fff34c3a21235456c41ccb4add41310479c5f30a813877d5098a0ec797916b438653e2f1241a5342e0189678c597fd3ca9085"
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR"
    ],
    "links": [
     "https://www.apple.com/tr/shop/buy-iphone/iphone-duo",
@@ -286,9 +286,9 @@
    "title": "iPhone 18 Pro ve iPhone 18 Pro Max satın alın - Apple (TR)",
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=e36c47d926c2616ec17c9b9a0d33b650b9cd378a371c54a729b67f1ffc0c5ec7ff4c4bd39678b503fa94e9c17b443229f8c9eaa1b1a5e3714",
-    "https://www.apple.com/tr/shop/favoritesx/fetch"
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=ede2ef1b91b1905cc5c990c86741115d3b234476a0f6dcd136543addce90a9fed327ffc5295931a36e53091d6da9539f0398d5804a37cf9f2",
+    "https://www.apple.com/tr/shop/favoritesx/fetch",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR"
    ],
    "links": [
     "https://www.apple.com/tr/shop/buy-iphone/iphone-18-pro",
@@ -339,10 +339,10 @@
    "final_url": "https://www.apple.com/tr/shop/buy-iphone/iphone-air",
    "title": "iPhone Air satın alın - Apple (TR)",
    "json_urls": [
-    "https://www.apple.com/tr/shop/favoritesx/fetch",
-    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=51893d86c0abea0d345eb80cfcbc707887a519bc3c01c4b54a0112c8a8381780b85df80ed8344810ead7886ac1bcd23cf4aee32bbe7d94145"
+    "https://www.apple.com/tr/shop/favoritesx/fetch",
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=cd46397312d4c103080b1e6914366b9c93138df4cfddaef1e48aa3ef0cff696a80e72eaa52b5f2bc6ffac030e09636b72ea816e663bdc05c0",
+    "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR"
    ],
    "links": [
     "https://www.apple.com/tr/shop/buy-iphone/iphone-air",
@@ -394,8 +394,8 @@
    "title": "iPhone 17 satın alın - Apple (TR)",
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=59663cb222cd7ffa1911f79d220e1aa09407f596c92a16aa4d139bcbdc94ac2292a5324fa2ee2a37f9d6662ca914c3d0367428ec17092af4d",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=ef8655658850d27edafb181723938fe0fb13eb26b841762ac38f56ddd451f730e7cee6b78a8bf872267103dfd55705f7ed1154506aa75433c",
     "https://www.apple.com/tr/shop/favoritesx/fetch"
    ],
    "links": [
@@ -447,7 +447,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
     "https://www.apple.com/tr/shop/favoritesx/fetch",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=1c3e81cc819101f90b2ddc6efae3cd9f11ee90a060a84ae3de297f9ac9bde089e07aa1bad51c0181cb24f9d61afe51a40beacd5e99228cef3"
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=f614b2f3dafcd0681195a68938c8929d70cbd89343d21e29a5fcd4ae3678c429b62c383994ec4f1c0fa2f5e1a13d51fab55950c47f606c1e9"
    ],
    "links": [
     "https://www.apple.com/tr/shop/buy-iphone/iphone-17e",
@@ -491,11 +491,11 @@
    "final_url": "https://www.apple.com/tr/shop/buy-iphone/iphone-16",
    "title": "iPhone 16 satın alın - Apple (TR)",
    "json_urls": [
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=d0ac228f275a88820837cfc6bd24dc6dedc8bff1ec188e1218dff26be8fca71121eb9d038e94d3d8a3d688ef8b4ca5894412c064498d42f51",
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
+    "https://www.apple.com/tr/shop/favoritesx/fetch",
     "https://www.apple.com/tr/shop/api/product-gallery?fae=true&node=home%2Fshop_iphone%2Ffamily%2Fiphone_16%2Fselect&dm.dimensionScreensize=6_1inch",
-    "https://www.apple.com/tr/shop/favoritesx/fetch"
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=cb7e15784c2e92db50e72cb182ceb339d7b02ca52fd051c53c09168980d1f427ddeec95c55da3c84f7632654beb10b54cdcf939fa21f2745a"
    ],
    "links": [
     "https://www.apple.com/tr/shop/buy-iphone/iphone-16",
@@ -536,7 +536,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
     "https://www.apple.com/tr/shop/favoritesx/fetch",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=b1d8c5dca78960849c873f3919b0d745807994c7434465c5898ae5493d685bfa27b5c8841444570ea644802eb78f3faa46c8a5b6b1ef3a290",
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=3ee9b4cbb6c1db0902eb48e8e3a1f591dfc0bced2d41efdd61a5626a62081f32f6aa7a220201219ba4d62633cb409b7b38edba11d969e334e",
     "https://www.apple.com/tr/shop/engrave/json?fae=true&product=MX2D3ZE%2FA"
    ],
    "links": [
@@ -580,7 +580,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
     "https://www.apple.com/tr/shop/favoritesx/fetch",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=ef10aafefab843105028f81540cf6317d428b4008e3c6038d9c6692c1c432e3af031d14d6925c53ef562cd2769064f257898619fefbec5962",
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=bb8f0dc65d16cd10794888c5dd67de0d109e52029bbf8b05ad8dff6eaec2a13429888fdc5eaa6a506489f86624a62537a4a39cba44b1f6829",
     "https://www.apple.com/tr/shop/engrave/json?fae=true&product=MX2D3ZE%2FA"
    ],
    "links": [
@@ -634,7 +634,7 @@
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
     "https://www.apple.com/tr/shop/favoritesx/fetch",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=e8f2ae6ded713b09b983c7e8442ae4bfb66871d840d480d0c160d9d91e20d026ff00f6fbe35287459480891844e9f104ee6096d5f4c8d92d9"
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=95eb5a6d6c5e4a62e513465340877517ee017ccbae35c4b77b55429487a1579ff84ef0cd0e8f00f9d9063a2d55e671c1f64f8a2cefd0a81f1"
    ],
    "links": [
     "https://www.apple.com/tr/shop/buy-ipad/ipad",
@@ -686,8 +686,8 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=4e889c602ade1c932cd386e324efe87e3abf98163816b5188781fd93fe42fbf591ff0890dd1702c85026e7ac2bdf3e002733ad6bd75f5a873",
     "https://www.apple.com/tr/shop/favoritesx/fetch",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=afacffc8a1bf01187880d11e62c4493af2e097633a898b8544fdd284eb1a3df833e335e1c95ba478fd89e5f36100724553304e45cef6005d5",
     "https://www.apple.com/tr/shop/engrave/json?fae=true&product=MX2D3ZE%2FA"
    ],
    "links": [
@@ -729,7 +729,7 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=fc6427274b5d2c1e36d5e357c37ad7439e1bbafbfda831d4f5e5bcab647dea086e19cd30e96701f705959fe79078076a21a30a7c3190c26f4",
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=9101933d727e00cdab5a2e4d236b2826167cc5d6623d432f0746128f271eb780b23570632211a1f0c66e5a8dd31e7c2e8b1b745e5a4fe0232",
     "https://www.apple.com/tr/shop/favoritesx/fetch"
    ],
    "links": [
@@ -794,7 +794,7 @@
    "json_urls": [
     "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts?locale=tr_TR",
     "https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=tr_TR",
-    "https://www.apple.com/tr/shop/sba/d/init?fnode=541f0081c9b86d0f54255112501e2dc4c902de315cf6bd12042d62905cb28f2c778d296653513baf2d751880d643b0dcef1bb4b318381d98c",
+    "https://www.apple.com/tr/shop/sba/d/init?fnode=70cb760c7a257b9cbdc0621589c508c9d00179265128b16912ed4fdee800bdd9c620a6092363d7d3cb967bedc400a3ee6289a07d3747363dd",
     "https://www.apple.com/tr/shop/api/kit-product-gallery?fae=true&node=home%2Fshop_watch%2Ffamily%2Fapple_watch_se%2Fselect&dm.watch_bands-dimensionBandStyle=sport",
     "https://www.apple.com/tr/shop/favoritesx/fetch"
    ],
@@ -903,7 +903,7 @@
    "items_by_source": {
     "jsonld": 1
    },
-   "text_sample": "wzlhp Store Mac iPad iPhone Watch AirPods Ev Eğlence Aksesuarlar Destek 0 + AirPods 4 Yeni Yıl Hediyeleri Aksesuar Türü Uyumluluk 1 filters active Marka Sıfırla Sıralama Ölçütü: Öne Çıkanlar Önceki Resim - AirPods 5 için Tech21 EvoClear Kılıf - Şeffaf Sonraki Resim - AirPods 5 için Tech21 EvoClear Kılıf - Şeffaf AirPods 5 için Tech21 EvoClear Kılıf - Şeffaf 1.989,00 TL Aksesuarlar Ürüne Göre Alışveriş Yapın iPhone iPad Mac Apple Watch AirPods AirTag Ev Beats Kategoriye göre Alışveriş Yapın Şarj Aygıtları ve Adaptörler Fareler ve Klavyeler Oyun Yazılım Akıllı Ev Aksesuarları (RED) Koleksiyonu Sabit Sürücüler ve Depolama Birimleri Sağlık ve Fitness Kulaklıklar ve Hoparlörler Kılıflar ve Koruyucu Ürünler İçerik Oluşturma Ofis Aksesuarları Daha fazla aksesuar keşfedin Üniversite İçin Vazgeçilmezler Yeni Ürünler Apple Tasarımı Ürünler Erişilebilirlik Alt Bilgi dipnotlar Fiyatlara KDV (%20) dahildir, ancak aksi belirtilmediği sürece teslim ücretleri dahil değildir. Seçtiğiniz ürünlerin KDV’si sipariş formunda gösterilir. Apple Tüm Aksesuarlar Yeni Yıl Hediyeleri Alışveriş ve Detaylı Bilgi Store Mac iPad iPhone Watch AirPods TV ve Ev AirTag Aksesuarlar Hesap Apple Hesabı’nızı Yönetin Apple Store Hesabı iCloud.com Eğlence Apple Music Apple Arcade Apple Podcasts Apple Books App Store Apple Store Mağaza Bulun Genius Bar Today at Apple Apple Yaz Kampı Apple Store Uygulaması Ödeme Kolaylıkları Apple Geri Dönüşüm Programı Sipariş Durumu Alışveriş Yardımı Kurumsal Müşteriler İçin Apple"
+   "text_sample": "wzlhp Store Mac iPad iPhone Watch AirPods Ev Eğlence Aksesuarlar Destek 0 + AirPods 4 Yeni Yıl Hediyeleri Aksesuar Türü Uyumluluk 1 filters active Marka Sıfırla Sıralama Ölçütü: Öne Çıkanlar Önceki Resim - AirPods 5 için Tech21 EvoClear Kılıf - Şeffaf Sonraki Resim - AirPods 5 için Tech21 EvoClear Kılıf - Şeffaf AirPods 5 için Tech21 EvoClear Kılıf - Şeffaf 1.989,00 TL Aksesuarlar Ürüne Göre Alışveriş Yapın iPhone iPad Mac Apple Watch AirPods AirTag Ev Beats Kategoriye göre Alışveriş Yapın (RED) Koleksiyonu İçerik Oluşturma Sağlık ve Fitness Kulaklıklar ve Hoparlörler Fareler ve Klavyeler Sabit Sürücüler ve Depolama Birimleri Akıllı Ev Aksesuarları Kılıflar ve Koruyucu Ürünler Ofis Aksesuarları Oyun Yazılım Şarj Aygıtları ve Adaptörler Daha fazla aksesuar keşfedin Üniversite İçin Vazgeçilmezler Yeni Ürünler Apple Tasarımı Ürünler Erişilebilirlik Alt Bilgi dipnotlar Fiyatlara KDV (%20) dahildir, ancak aksi belirtilmediği sürece teslim ücretleri dahil değildir. Seçtiğiniz ürünlerin KDV’si sipariş formunda gösterilir. Apple Tüm Aksesuarlar Yeni Yıl Hediyeleri Alışveriş ve Detaylı Bilgi Store Mac iPad iPhone Watch AirPods TV ve Ev AirTag Aksesuarlar Hesap Apple Hesabı’nızı Yönetin Apple Store Hesabı iCloud.com Eğlence Apple Music Apple Arcade Apple Podcasts Apple Books App Store Apple Store Mağaza Bulun Genius Bar Today at Apple Apple Yaz Kampı Apple Store Uygulaması Ödeme Kolaylıkları Apple Geri Dönüşüm Programı Sipariş Durumu Alışveriş Yardımı Kurumsal Müşteriler İçin Apple"
   },
   {
    "url": "https://www.apple.com/tr/shop/accessories/all/magsafe/airpods-4",
@@ -923,7 +923,7 @@
    "items_by_source": {
     "jsonld": 1
    },
-   "text_sample": "wzlhp Store Mac iPad iPhone Watch AirPods Ev Eğlence Aksesuarlar Destek 0 + AirPods 4 MagSafe Aksesuar Türü Uyumluluk 1 filters active Marka Renk Malzeme Yalnızca Apple’da Sıfırla Sıralama Ölçütü: Öne Çıkanlar Önceki Resim - Belkin BoostCharge Pro Magnetic Charging Power Bank 10K + Kablo Sonraki Resim - Belkin BoostCharge Pro Magnetic Charging Power Bank 10K + Kablo Belkin BoostCharge Pro Magnetic Charging Power Bank 10K + Kablo 5.249,00 TL Aksesuarlar Ürüne Göre Alışveriş Yapın iPhone iPad Mac Apple Watch AirPods AirTag Ev Beats Kategoriye göre Alışveriş Yapın Şarj Aygıtları ve Adaptörler Fareler ve Klavyeler Oyun Yazılım Akıllı Ev Aksesuarları (RED) Koleksiyonu Sabit Sürücüler ve Depolama Birimleri Sağlık ve Fitness Kulaklıklar ve Hoparlörler Kılıflar ve Koruyucu Ürünler İçerik Oluşturma Ofis Aksesuarları Daha fazla aksesuar keşfedin Üniversite İçin Vazgeçilmezler Yeni Ürünler Apple Tasarımı Ürünler Erişilebilirlik Alt Bilgi dipnotlar Fiyatlara KDV (%20) dahildir, ancak aksi belirtilmediği sürece teslim ücretleri dahil değildir. Seçtiğiniz ürünlerin KDV’si sipariş formunda gösterilir. Apple Tüm Aksesuarlar MagSafe Alışveriş ve Detaylı Bilgi Store Mac iPad iPhone Watch AirPods TV ve Ev AirTag Aksesuarlar Hesap Apple Hesabı’nızı Yönetin Apple Store Hesabı iCloud.com Eğlence Apple Music Apple Arcade Apple Podcasts Apple Books App Store Apple Store Mağaza Bulun Genius Bar Today at Apple Apple Yaz Kampı Apple Store Uygulaması Ödeme Kolaylıkları Apple Geri Dönüşüm Programı Si"
+   "text_sample": "wzlhp Store Mac iPad iPhone Watch AirPods Ev Eğlence Aksesuarlar Destek 0 + AirPods 4 MagSafe Aksesuar Türü Uyumluluk 1 filters active Marka Renk Malzeme Yalnızca Apple’da Sıfırla Sıralama Ölçütü: Öne Çıkanlar Önceki Resim - Belkin BoostCharge Pro Magnetic Charging Power Bank 10K + Kablo Sonraki Resim - Belkin BoostCharge Pro Magnetic Charging Power Bank 10K + Kablo Belkin BoostCharge Pro Magnetic Charging Power Bank 10K + Kablo 5.249,00 TL Aksesuarlar Ürüne Göre Alışveriş Yapın iPhone iPad Mac Apple Watch AirPods AirTag Ev Beats Kategoriye göre Alışveriş Yapın (RED) Koleksiyonu İçerik Oluşturma Sağlık ve Fitness Kulaklıklar ve Hoparlörler Fareler ve Klavyeler Sabit Sürücüler ve Depolama Birimleri Akıllı Ev Aksesuarları Kılıflar ve Koruyucu Ürünler Ofis Aksesuarları Oyun Yazılım Şarj Aygıtları ve Adaptörler Daha fazla aksesuar keşfedin Üniversite İçin Vazgeçilmezler Yeni Ürünler Apple Tasarımı Ürünler Erişilebilirlik Alt Bilgi dipnotlar Fiyatlara KDV (%20) dahildir, ancak aksi belirtilmediği sürece teslim ücretleri dahil değildir. Seçtiğiniz ürünlerin KDV’si sipariş formunda gösterilir. Apple Tüm Aksesuarlar MagSafe Alışveriş ve Detaylı Bilgi Store Mac iPad iPhone Watch AirPods TV ve Ev AirTag Aksesuarlar Hesap Apple Hesabı’nızı Yönetin Apple Store Hesabı iCloud.com Eğlence Apple Music Apple Arcade Apple Podcasts Apple Books App Store Apple Store Mağaza Bulun Genius Bar Today at Apple Apple Yaz Kampı Apple Store Uygulaması Ödeme Kolaylıkları Apple Geri Dönüşüm Programı Si"
   }
  ],
  "watchlist": {
@@ -973,7 +973,7 @@
    "https://www.apple.com/tr/shop/sitemaps/splitter.xml",
    "https://www.apple.com/tr/shop/sitemaps/watchpdp.xml"
   ],
-  "sitemap_urls": 7163,
+  "sitemap_urls": 7162,
   "visit": [
    "https://www.apple.com/tr/shop/accessories/all/gifts/airpods-4",
    "https://www.apple.com/tr/shop/accessories/all/magsafe/airpods-4"
@@ -1092,6 +1092,7 @@
   "13 inç iPad Pro Wi‑Fi + Cellular 2 TB ve standart cam - Uzay Siyahı | 198999.0 | jsonld",
   "13 inç iPad Pro Wi‑Fi + Cellular 512 GB ve standart cam - Gümüş Rengi | 135999.0 | jsonld",
   "13 inç iPad Pro Wi‑Fi + Cellular 512 GB ve standart cam - Uzay Siyahı | 135999.0 | jsonld",
+  "AirPods Max (Lightning Konnektörü) Kulaklık Yastıkları - Siyah | 3499.0 | jsonld",
   "AirPods Pro 3 Satın Alın | 17499.0 | dom-price",
   "AirPods Pro 3 ve Bilek Askısı (RED) satın alın | 18699.0 | dom-price",
   "AirPods Pro 3 | 17499.0 | jsonld",
@@ -1100,7 +1101,6 @@
   "AirPods 5 | 9999.0 | jsonld",
   "AirPods Max 2 - Gümüş Rengi (RED) | 39999.0 | jsonld",
   "AirPods Max Kulaklık Yastıkları - Gece Yarısı | 3499.0 | jsonld",
-  "AirPods Pro 2 için Kulaklık Ucu - 2 çift (S) | 549.0 | jsonld",
   "AirPods Pro 2 için Kulaklık Uçları - 4 çift | 749.0 | jsonld",
   "AirPods Pro 3 ve Bilek Askısı (RED) | 18699.0 | jsonld",
   "AirPods Pro 3 için Kulaklık Uçları - 2 çift (L) | 549.0 | jsonld",
