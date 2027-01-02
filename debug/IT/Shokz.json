@@ -5,16 +5,24 @@
  "shopify": [
   {
    "url": "https://it.shokz.com/products.json?limit=250&page=1",
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  {
-   "url": "https://shokz.com/it/products.json?limit=250&page=1",
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  {
-   "url": "https://www.shokz.com/it/products.json?limit=250&page=1",
-   "error": "Expecting value: line 1 column 1 (char 0)"
+   "status": 200,
+   "products": 20
   }
  ],
- "raw_names": []
+ "raw_names": [
+  "Carrying Case Bianco | 19.99 | jsonld",
+  "Carrying Case Nero | 19.99 | jsonld",
+  "OPENDOTS ONE | 199.0 | jsonld",
+  "OPENMOVE | 89.95 | jsonld",
+  "OPENRUN | 139.0 | jsonld",
+  "OPENSWIM PRO | 229.0 | jsonld",
+  "OpenDots 2 | 199.0 | jsonld",
+  "OpenDots Air | 139.0 | jsonld",
+  "OpenFit 2 | 189.0 | jsonld",
+  "OpenFit 2+ | 199.0 | jsonld",
+  "OpenFit Air 2 | 139.0 | jsonld",
+  "OpenFit Air | 109.0 | jsonld",
+  "OpenFit Pro | 249.0 | jsonld",
+  "OpenRun Pro 2 | 199.0 | jsonld"
+ ]
 }
